@@ -26,7 +26,7 @@ ROMie is a ROM Manager app built using Electron with Vue.js and TypeScript. Its 
 - **Language:** TypeScript
 - **UI Components:** PrimeVue 4.x
 - **State Management:** Pinia
-- **Storage:** LowDB (JSON-based local database)
+- **Storage:** SQLite via better-sqlite3 and Drizzle ORM (`src/main/db/`). LowDB is only kept to migrate old `roms.json` libraries
 - **Build Tool:** Vite 8 via Electron Forge 8
 
 ## Development Setup
@@ -77,7 +77,7 @@ src/
 ├── data/                   # Static data
 │   └── ra/                 # RetroAchievements game database (JSON files)
 ├── packages/               # Internal packages (workspace packages)
-│   └── device-profiles/    # Device profile definitions (Onion, muOS, Knulli)
+│   └── device-profiles/    # Device profile definitions (Onion, muOS, Knulli, RetroArch)
 ├── assets/                 # Static assets (fonts, app icons)
 └── errors/                 # Error definitions
 ```
@@ -138,7 +138,7 @@ const props = defineProps<{
 
 ### Device Profiles
 
-Device profiles map system codes to target directories on SD cards. Located in `src/data/device-profiles/`. Profiles define:
+Device profiles map system codes to target directories on SD cards. Located in `src/packages/device-profiles/src/profiles/`; users can also upload custom profiles. Profiles define:
 
 - System folder mappings
 - File organization structure
