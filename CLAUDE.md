@@ -21,13 +21,13 @@ ROMie is a ROM Manager app built using Electron with Vue.js and TypeScript. Its 
 
 ## Tech Stack
 
-- **Runtime:** Electron 37.x
+- **Runtime:** Electron 45.x
 - **Frontend:** Vue 3 with Composition API (`<script setup lang="ts">`)
 - **Language:** TypeScript
 - **UI Components:** PrimeVue 4.x
 - **State Management:** Pinia
 - **Storage:** LowDB (JSON-based local database)
-- **Build Tool:** Vite
+- **Build Tool:** Vite 8 via Electron Forge 8
 
 ## Development Setup
 
