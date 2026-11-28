@@ -32,13 +32,18 @@ jobs:
   build:
     needs: validate
     strategy:
+      # Let every platform finish so one failure doesn't hide problems on the others
+      fail-fast: false
       matrix:
         include:
           - os: macos-latest
             artifact: release-macos
           - os: windows-latest
             artifact: release-windows
-          - os: ubuntu-latest
+          # Pinned to 24.04: rpm 4.20+ (ubuntu-26.04) breaks electron-installer-redhat's
+          # spec ("cp: cannot stat 'usr/*'"). Unpin once this lands and Forge picks it up:
+          # https://github.com/electron-userland/electron-installer-redhat/pull/347
+          - os: ubuntu-24.04
             artifact: release-linux-x64
           - os: ubuntu-24.04-arm
             artifact: release-linux-arm64
