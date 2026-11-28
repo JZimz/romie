@@ -40,7 +40,7 @@ const createWindow = () => {
     // Hide the menu bar in windows and linux
     autoHideMenuBar: true,
     webPreferences: {
-      preload: path.join(__dirname, 'preload.js'),
+      preload: path.join(__dirname, 'preload.cjs'),
     },
   });
 
