@@ -31,6 +31,8 @@ ROMie is a ROM Manager app built using Electron with Vue.js and TypeScript. Its 
 
 ## Development Setup
 
+Requires Node 26 LTS (see `.nvmrc`; `nvm use`, `fnm use`, or `mise use node@26`). `npm install` refuses other versions via `engine-strict` in `.npmrc`, and CI reads the same `.nvmrc`.
+
 ```bash
 # Install dependencies
 npm install
