@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite';
 import { fileURLToPath, URL } from 'node:url';
+import { sentryPlugins } from './vite.sentry.mjs';
 
 // https://vitejs.dev/config
 export default defineConfig({
@@ -11,4 +12,5 @@ export default defineConfig({
   build: {
     sourcemap: true,
   },
+  plugins: [...sentryPlugins()],
 });
