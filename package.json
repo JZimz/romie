@@ -57,6 +57,9 @@
     "email": "jzimz.tv@gmail.com"
   },
   "license": "MIT",
+  "engines": {
+    "node": ">=26 <27"
+  },
   "devDependencies": {
     "@commitlint/cli": "^20.5.3",
     "@commitlint/config-conventional": "^20.5.3",
