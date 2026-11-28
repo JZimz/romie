@@ -2,6 +2,14 @@
 
 ROMie runs on macOS, Windows and Linux. Download the latest release from the [GitHub releases page](https://github.com/JZimz/romie/releases) and grab the right file for your system.
 
+## System requirements
+
+- **macOS**: 13 (Ventura) or later, on Apple Silicon or Intel
+- **Windows**: 10 or later, 64-bit
+- **Linux**: 64-bit (x64 or ARM64) on a recent distribution, such as Ubuntu 24.04, Debian 13, or Fedora 39 and newer
+
+## Downloads
+
 **macOS**: download the `.dmg` file, open it, and drag ROMie to your Applications folder.
 
 **Windows**: download the `.exe` installer and run it.
