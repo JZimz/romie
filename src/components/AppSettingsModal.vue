@@ -113,19 +113,8 @@
                 size="small"
               >
                 <template #icon>
-                  <Avatar
-                    v-if="connectionStatus.value === 'connected' && raProfile?.userPic"
-                    :image="`https://media.retroachievements.org${raProfile.userPic}`"
-                    shape="circle"
-                  />
-                  <i
-                    v-else
-                    :class="{
-                      'pi pi-spin pi-check': connectionStatus.value === 'connected',
-                      'pi pi-spin pi-spinner': connectionStatus.value === 'loading',
-                      'pi pi-times': connectionStatus.value === 'error',
-                    }"
-                  ></i>
+                  <Avatar v-if="raAvatarUrl" :image="raAvatarUrl" shape="circle" />
+                  <i v-else :class="connectionIconClass"></i>
                 </template>
                 <span>{{ connectionStatus.label }}</span>
               </Message>
@@ -344,6 +333,20 @@ const connectionStatus = ref<{
   value: 'loading' | 'connected' | 'error' | 'invalid';
   severity: 'success' | 'danger' | 'warn' | 'secondary';
 } | null>(null);
+
+const raAvatarUrl = computed(() => {
+  if (connectionStatus.value?.value !== 'connected' || !raProfile.value?.userPic) return null;
+  return `https://media.retroachievements.org${raProfile.value.userPic}`;
+});
+
+const connectionIconClass = computed(() => {
+  const status = connectionStatus.value?.value;
+  return {
+    'pi pi-spin pi-check': status === 'connected',
+    'pi pi-spin pi-spinner': status === 'loading',
+    'pi pi-times': status === 'error',
+  };
+});
 
 onMounted(() => {
   loadSettings();
