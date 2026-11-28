@@ -50,10 +50,11 @@ export default {
       'drizzle',
     ],
   },
-  // Rebuilds better-sqlite3 for Electron's Node.js version
+  // Skip @electron/rebuild entirely: better-sqlite3 (v13+) and node-rcheevos both
+  // ship N-API prebuilds that load in any Electron version, and node-rcheevos
+  // fails to compile from source against recent Electron headers.
   rebuildConfig: {
-    onlyModules: ['better-sqlite3'],
-    force: true,
+    onlyModules: [],
   },
   hooks: {
     // Note: This hook is needed because @electron-forge/plugin-vite doesn't package
