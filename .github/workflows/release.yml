@@ -82,6 +82,23 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # Stable releases upload source maps to Sentry during the Vite build
+      # (see vite.sentry.mjs), so the Debug IDs land in the files we ship.
+      # Pre-releases leave SENTRY_AUTH_TOKEN empty, which disables the plugin.
+      - name: Configure Sentry source map upload
+        if: steps.prerelease.outputs.is_prerelease == 'false'
+        shell: bash
+        env:
+          TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
+          ORG: ${{ secrets.SENTRY_ORG }}
+          PROJECT: ${{ secrets.SENTRY_PROJECT }}
+        run: |
+          {
+            echo "SENTRY_AUTH_TOKEN=$TOKEN"
+            echo "SENTRY_ORG=$ORG"
+            echo "SENTRY_PROJECT=$PROJECT"
+          } >> "$GITHUB_ENV"
+
       - name: Import code signing certificates
         if: runner.os == 'macOS'
         uses: apple-actions/import-codesign-certs@v7
@@ -151,7 +168,9 @@ jobs:
           body_path: CHANGELOG.md
           prerelease: ${{ needs.build.outputs.is_prerelease == 'true' }}
 
-      - name: Create Sentry release
+      # Source maps were already uploaded by each build job; this associates
+      # commits, records the production deploy, and finalizes the release.
+      - name: Finalize Sentry release
         if: needs.build.outputs.is_prerelease == 'false'
         uses: getsentry/action-release@v3
         env:
@@ -160,5 +179,4 @@ jobs:
           SENTRY_PROJECT: ${{ secrets.SENTRY_PROJECT }}
         with:
           environment: production
-          sourcemaps: .vite/build .vite/renderer/main_window/assets
           release: 'ROMie@${{ env.RELEASE_VERSION }}'
