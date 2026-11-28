@@ -27,6 +27,6 @@ features:
     details: See achievement counts and your progress for any game right inside ROMie. No need to switch apps.
   - title: Multiple Devices
     details: Save profiles for different devices and firmware setups. Switching between your MiyooMini+ and RG35XX is just a dropdown.
-  - title: Works on macOS & Windows
+  - title: Works on macOS, Windows & Linux
     details: ROMie is a native desktop app. No browser, no cloud, no subscription, your library stays on your machine.
 ---

@@ -2,7 +2,7 @@
 
 ## How it works
 
-Click **Import ROMs** and select a folder. ROMie scans it recursively, so if your ROMs are organized into subfolders by system, that works fine. It looks at each file, identifies the system based on the file extension, and attempts to match it against the RetroAchievements game database to pull in the game's name and metadata.
+Click **Import** in the sidebar and select a folder. ROMie scans it recursively, so if your ROMs are organized into subfolders by system, that works fine. It looks at each file, identifies the system based on the file extension, and attempts to match it against the RetroAchievements game database to pull in the game's name and metadata.
 
 Games that match get a display name and achievement data. Games that don't match still get added. They'll just show their filename as the title.
 
@@ -18,4 +18,4 @@ If you move your ROMs to a different drive or folder, use **Refresh Library** to
 
 ## Removing games
 
-To remove a game from your library, open it and hit **Remove**. This removes it from ROMie's database but doesn't touch the actual file on disk.
+To remove a game from your library, open it and hit **Delete**. By default this only removes it from ROMie's database and leaves the file on disk alone. Tick **Also delete from disk** in the confirmation dialog if you want the file gone too.

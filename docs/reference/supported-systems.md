@@ -2,32 +2,34 @@
 
 These are the systems ROMie can identify and organize. Whether a system can be synced to your device depends on your firmware profile, check [Supported Devices](/devices/supported-devices) for per-device details.
 
-| System                                       | Formats                                                       |
-| -------------------------------------------- | ------------------------------------------------------------- |
-| NES / Famicom                                | `.nes`, `.zip`, `.7z`                                         |
-| SNES / Super Famicom                         | `.sfc`, `.snes`, `.zip`, `.7z`                                |
-| Nintendo 64                                  | `.n64`, `.z64`, `.v64`, `.zip`, `.7z`                         |
-| Game Boy                                     | `.gb`, `.gbc`, `.dmg`, `.zip`, `.7z`                          |
-| Game Boy Color                               | `.gbc`, `.gb`, `.zip`, `.7z`                                  |
-| Game Boy Advance                             | `.gba`, `.bin`, `.zip`, `.7z`                                 |
-| Nintendo DS                                  | `.nds`, `.zip`, `.7z`                                         |
-| Nintendo DSi                                 | `.nds`, `.dsi`, `.srl`, `.zip`, `.7z`                         |
-| PlayStation                                  | `.cue`, `.iso`, `.chd`, `.pbp`, `.zip`, `.7z`                 |
-| PlayStation Portable                         | `.iso`, `.zip`, `.7z`                                         |
-| Sega Genesis / Mega Drive                    | `.md`, `.gen`, `.smd`, `.zip`, `.7z`                          |
-| Sega Master System                           | `.sms`, `.zip`, `.7z`                                         |
-| Game Gear                                    | `.gg`, `.zip`, `.7z`                                          |
-| Atari 2600                                   | `.a26`, `.bin`, `.zip`, `.7z`                                 |
-| Atari Lynx                                   | `.lnx`, `.zip`, `.7z`                                         |
-| Neo Geo Pocket / Neo Geo Pocket Color        | `.ngp`, `.ngc`, `.zip`, `.7z`                                 |
-| Virtual Boy                                  | `.vb`, `.zip`, `.7z`                                          |
-| PC Engine / TurboGrafx-16                    | `.pce`, `.zip`, `.7z`                                         |
-| MSX / MSX2                                   | `.dsk`, `.mx1`, `.mx2`, `.rom`, `.cas`, `.m3u`, `.zip`, `.7z` |
-| WonderSwan / WonderSwan Color / Swan Cristal | `.ws`, `.wsc`, `.zip`, `.7z`                                  |
-| Arcade                                       | `.zip`, `.7z`                                                 |
+| System                                | Formats                                        |
+| ------------------------------------- | ---------------------------------------------- |
+| NES / Famicom                         | `.nes`                                         |
+| SNES / Super Famicom                  | `.sfc`, `.snes`, `.smc`                        |
+| Nintendo 64                           | `.n64`, `.z64`, `.v64`                         |
+| GameCube                              | `.iso`, `.rvz`, `.gcm`                         |
+| Game Boy                              | `.gb`, `.dmg`                                  |
+| Game Boy Color                        | `.gbc`                                         |
+| Game Boy Advance                      | `.gba`                                         |
+| Nintendo DS                           | `.nds`                                         |
+| Nintendo DSi                          | `.nds`, `.dsi`, `.srl`                         |
+| Virtual Boy                           | `.vb`                                          |
+| PlayStation Portable                  | `.iso`                                         |
+| Sega Genesis / Mega Drive             | `.md`, `.gen`, `.smd`                          |
+| Sega Master System                    | `.sms`                                         |
+| Game Gear                             | `.gg`                                          |
+| Atari 2600                            | `.a26`, `.bin`                                 |
+| Atari Lynx                            | `.lnx`                                         |
+| Neo Geo Pocket / Neo Geo Pocket Color | `.ngp`, `.ngc`                                 |
+| PC Engine / TurboGrafx-16             | `.pce`                                         |
+| MSX / MSX2                            | `.dsk`, `.mx1`, `.mx2`, `.rom`, `.cas`, `.m3u` |
+| WonderSwan / WonderSwan Color         | `.ws`, `.wsc`                                  |
+| Arcade                                | `.zip`, `.bin`                                 |
 
 ## Notes
 
-Compressed formats (`.zip`, `.7z`) are supported for most systems. Whether the handheld firmware can read compressed ROMs depends on the emulator, if a game doesn't load on your device, try the uncompressed format.
+Any of these can also be imported inside a `.zip` or `.7z` archive, as long as the archive holds a single ROM. Archives are copied to your device as-is, so whether a game loads depends on the emulator. If a compressed game doesn't load on your device, try the uncompressed file.
 
-Nintendo DS hashing for RetroAchievements identification is currently limited. DS games will still import, but may not match against the RA database.
+**PlayStation** isn't supported yet. Most PlayStation games are multi-file (`.cue` + `.bin`) or multi-disc, which ROMie can't import correctly yet. [Track progress →](https://github.com/JZimz/romie/issues/130)
+
+**Nintendo DS** hashing for RetroAchievements identification is currently turned off. DS games still import, but won't be matched against the RA database.

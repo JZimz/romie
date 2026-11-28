@@ -8,9 +8,11 @@
 
 ## Privacy
 
-ROMie only talks to the RetroAchievements API to look up game info and your achievement data. Your ROM files are never uploaded anywhere. Everything stays on your machine.
+ROMie only sends the RetroAchievements API what it needs to look up game info and your achievement data. Your ROM files are never uploaded anywhere.
 
-Your API key is stored locally using your operating system's secure credential storage (Keychain on macOS, Credential Manager on Windows). ROMie never stores it in plain text.
+Your API key is encrypted with your operating system's secure storage (Keychain on macOS, DPAPI on Windows, and the Secret Service or KWallet on Linux) before it's saved. ROMie never stores it in plain text.
+
+For everything else ROMie connects to, see [Where does ROMie store its data?](/reference/faq#where-does-romie-store-its-data)
 
 ## Setting it up
 

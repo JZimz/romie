@@ -14,10 +14,8 @@ Click any game in your library to open its detail view.
 
 **Achievement info**: if you're connected to RetroAchievements and the game has achievements, you'll see the total achievement count and your current progress. See [RetroAchievements](/retroachievements/overview) for how to set that up.
 
-## Editing a game
-
-You can update the display name of any game if the auto-detected name isn't right. Just click the name and edit it.
+You'll also see the file's size, region, filename, and when you imported it.
 
 ## Removing a game
 
-Hit **Remove** to delete the game from ROMie. This only removes it from your library. The actual ROM file on disk is not touched.
+Hit **Delete** to remove the game from ROMie. By default this only removes it from your library and leaves the ROM file on disk alone. Tick **Also delete from disk** in the confirmation dialog to delete the file as well.

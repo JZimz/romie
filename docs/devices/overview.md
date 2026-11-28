@@ -22,8 +22,8 @@ ROMie ships with built-in profiles for the most popular firmwares:
 - **Knulli**: for a range of Anbernic and other ARM handhelds
 - **RetroArch**: generic profile for any device running standard RetroArch
 
-You can also create a custom profile if your device's folder layout doesn't match any of the built-ins. See [Supported Devices](/devices/supported-devices) for details on each.
+If your device's folder layout doesn't match any of the built-ins, you can upload a custom profile. See [Supported Devices](/devices/supported-devices) for details on each.
 
 ## Multiple devices
 
-You can add as many devices as you want. Each one has its own name, profile, and SD card path. Switching between your MiyooMini+ and your RG35XX is just picking from the device list before you sync.
+You can add as many devices as you want. Each one has its own name, profile, and SD card path. Switching between your MiyooMini+ and your RG35XX is just picking a different device in the sidebar before you sync.
