@@ -4,18 +4,18 @@
 
 1. Make sure your SD card is plugged in.
 2. Open your device from the **Devices** section.
-3. Select one or more tags to sync, these are the games that will be copied.
-4. Click **Sync**.
+3. Under **Tags to Sync**, select one or more tags, these are the games that will be copied.
+4. Click **Start Sync**.
 
-ROMie shows live progress as it copies files. You can cancel mid-sync if needed and it'll stop cleanly.
+ROMie shows live progress as it copies files. You can cancel mid-sync if needed and it'll stop cleanly. When it's done, ROMie also cleans up macOS junk files (`.DS_Store`, `._*`) on the card.
 
 ## Sync options
 
-**Clean destination**: deletes all existing ROMs on the SD card before copying. Use this if you want the SD card to exactly match your selected tags with no leftover files. Leave it off if you just want to add new games without touching what's already there.
+**Clean destination before sync**: deletes everything in your profile's ROM folder on the SD card (shown next to the option, e.g. `/Roms/` for Onion) before copying. Use this if you want the SD card to exactly match your selected tags with no leftover files. Leave it off if you just want to add new games without touching what's already there.
 
-**Verify files**: after copying each file, ROMie checks the copy against the original to make sure it transferred correctly. Slower, but catches any bad copies. Good to run occasionally or if you're using a finicky SD card.
+**Simplify filenames**: copies files using the game's display name instead of the original filename. So instead of `Super Metroid (Japan, USA) (En,Ja).sfc` you'd get `Super Metroid.sfc`. Purely cosmetic, this only affects how the name looks in your device's menu.
 
-**Clean filenames**: renames files on the SD card to match the game's display name instead of the original filename. So instead of `Super_Mario_Bros_(U)_[!].nes` you'd get `Super Mario Bros.nes`. Purely cosmetic, this only affects how the name looks in your device's menu.
+**Verify files after copy**: after copying each file, ROMie checks the copy against the original to make sure it transferred correctly. Slower, but catches any bad copies. Good to run occasionally or if you're using a finicky SD card.
 
 ## Understanding sync results
 

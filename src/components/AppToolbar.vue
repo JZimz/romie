@@ -49,7 +49,7 @@
             icon="pi pi-cog"
             size="small"
             severity="secondary"
-            aria-label="Filters"
+            aria-label="Settings"
             @click="settingsModal.show()"
           />
         </slot>

@@ -7,7 +7,7 @@ ROMie matches games by hashing the file and looking it up in the RetroAchievemen
 - The ROM is a patched, hacked, or regional variant that isn't in the RA database
 - The file was renamed or modified
 
-The game still gets added to your library with the filename as the title. You can manually edit the display name by opening the game and clicking the title.
+The game still gets added to your library with the filename as the title. Editing display names isn't supported yet.
 
 ## Some games were skipped during sync, why?
 
@@ -20,7 +20,7 @@ Check the sync results summary for the skip reason. Common ones:
 
 ## My SD card path changed, what do I do?
 
-Open the device in ROMie, click edit, and update the mount path to the new location. This happens sometimes on Windows when a drive letter changes, or on macOS after a restart.
+Editing a device isn't supported yet, so add the SD card again as a new device at its new location. This happens sometimes on Windows when a drive letter changes, or on macOS after a restart.
 
 ## Can I use ROMie with multiple SD cards for the same device?
 
@@ -32,14 +32,18 @@ Only if you enable the **Clean destination** option before syncing. With that of
 
 ## Can I back up my library?
 
-Yes. Go to **Settings → Database** and click **Export Backup**. This saves a `.zip` file with your full library database including tags, device profiles, and settings. To restore it later, use **Import Backup** from the same screen. ROMie will restart and load your backed-up data.
+Yes. Open **Settings** and, under **Database Management**, click **Export** next to **Export Backup**. This saves a `.zip` file with your full library database including tags, devices, and settings. To restore it later, click **Restore** next to **Restore Backup** on the same screen. ROMie will restart and load your backed-up data.
 
 ## Where does ROMie store its data?
 
-ROMie keeps everything in a local database on your machine. Nothing is sent to a cloud service. The only external connections ROMie makes are to the RetroAchievements API (for game metadata and achievements, if you've set that up) and to GitHub to check for app updates.
+ROMie keeps your library in a local database on your machine. Your ROM files and library never leave it. ROMie makes these external connections:
+
+- **RetroAchievements API**: game metadata and achievements, only if you've set that up
+- **romie.jzimz.com**: checking for and downloading app updates (macOS and Windows)
+- **Sentry**: crash and error reports, plus performance data, so bugs can be found and fixed. Reports include technical details about the error and your system, your IP address, and a random ID generated for your install. If a file path or game name is part of the error, it can show up in the report, but your library and ROM files are never uploaded.
 
 ## ROMie won't start / something is broken
 
-Try **Settings → Database → Reset Database** as a last resort. This clears your library and settings but won't touch your actual ROM files. If you have a backup, you can restore it immediately after.
+As a last resort, open **Settings** and click **Reset** next to **Reset Database** (you'll be asked to type `DELETE` to confirm). This clears your library and settings but won't touch your actual ROM files. If you have a backup, you can restore it immediately after.
 
 If something is consistently broken, please [open an issue on GitHub](https://github.com/JZimz/romie/issues) with details about what happened.

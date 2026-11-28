@@ -11,10 +11,10 @@ If you don't have a RetroAchievements account, you can [create one for free](htt
 
 ## Connect in ROMie
 
-1. Open **Settings** in ROMie
-2. Go to the **RetroAchievements** section
+1. Open **Settings** in ROMie (the gear icon in the toolbar)
+2. In the **RetroAchievements** section, turn on **Enable Integration**
 3. Enter your username and paste your API key
-4. Click **Save**
+4. Click **Save RetroAchievements**
 
 ROMie will verify the credentials and show your profile if everything checks out.
 
@@ -24,4 +24,4 @@ Once connected, opening any game in your library will show its achievement stats
 
 ## Disconnecting
 
-To remove your RetroAchievements account from ROMie, go to **Settings → RetroAchievements** and click **Remove**. Your API key is deleted from secure storage and ROMie stops making requests to the API. Your library and ROM files are not affected.
+To remove your RetroAchievements account from ROMie, go to **Settings → RetroAchievements** and turn off **Enable Integration**. Your saved username and API key are deleted and ROMie stops making requests to the API. Your library and ROM files are not affected.
