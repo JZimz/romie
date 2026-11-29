@@ -24,11 +24,12 @@ import 'primeicons/primeicons.css';
 
 const app = createApp(App);
 
-if (process.env.NODE_ENV !== 'development') {
+// The preload tells us whether the main process started Sentry (off in development
+// and when the user has opted out in Settings)
+if (window.crashReporting?.enabled) {
   Sentry.init({
     app,
     dsn: SENTRY_DSN,
-    sendDefaultPii: true,
     integrations: [Sentry.browserTracingIntegration()],
     tracesSampleRate: SENTRY_SAMPLE_RATE,
   });

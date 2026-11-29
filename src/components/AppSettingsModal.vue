@@ -125,6 +125,31 @@
 
       <Divider />
 
+      <!-- Privacy Section -->
+      <div class="settings-section">
+        <h3 class="settings-section__title">Privacy</h3>
+        <div class="settings-section__content">
+          <div class="setting-item">
+            <div class="setting-item__info">
+              <label class="setting-item__label" for="crash-reporting">Send crash reports</label>
+              <p class="setting-item__description">
+                Send crash, error and performance reports to help find and fix bugs. Your library
+                and ROM files are never uploaded. Takes effect after restarting ROMie.
+              </p>
+            </div>
+            <div class="setting-item__control">
+              <ToggleSwitch
+                v-model="crashReporting"
+                input-id="crash-reporting"
+                @change="handleCrashReportingChange"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <Divider />
+
       <!-- Database Management Section -->
       <div class="settings-section">
         <h3 class="settings-section__title">Database Management</h3>
@@ -321,6 +346,9 @@ const themeOptions = ref<Array<{ label: string; value: AppTheme }>>([
   { label: 'Dark', value: 'dark' },
 ]);
 
+// Privacy Settings
+const crashReporting = ref(true);
+
 // RetroAchievements Settings
 const raEnabled = ref(false);
 const hasUnsavedChanges = ref(false);
@@ -353,10 +381,11 @@ onMounted(() => {
 });
 
 async function loadSettings() {
-  const { theme } = await window.settings.get();
+  const { theme, crashReporting: crashReportingSetting } = await window.settings.get();
   const raConfig = await window.ra.getConfig();
 
   darkMode.value = theme;
+  crashReporting.value = crashReportingSetting ?? true;
   raEnabled.value = !!raConfig;
   if (raConfig) {
     raUsername.value = raConfig.username;
@@ -379,6 +408,10 @@ async function handleDarkModeChange() {
   }
 
   window.settings.update({ theme: darkMode.value });
+}
+
+function handleCrashReportingChange() {
+  window.settings.update({ crashReporting: crashReporting.value });
 }
 
 async function saveRaConfig() {

@@ -21,12 +21,13 @@ import type {
 import type { Rom } from '@/types/rom';
 import type { Device } from '@/types/device';
 import type { AppSettings, RetroAchievementsConfig } from '@/types/settings';
-import { SENTRY_DSN } from './sentry.config';
+import { SENTRY_DSN, crashReportingEnabledFromArgv } from './sentry.config';
 
-if (process.env.NODE_ENV !== 'development') {
+const crashReportingEnabled = crashReportingEnabledFromArgv(process.argv);
+
+if (crashReportingEnabled) {
   init({
     dsn: SENTRY_DSN,
-    sendDefaultPii: true,
   });
 }
 
@@ -141,5 +142,6 @@ contextBridge.exposeInMainWorld('settings', settingsApi);
 contextBridge.exposeInMainWorld('db', dbApi);
 contextBridge.exposeInMainWorld('diagnostics', diagnosticsApi);
 contextBridge.exposeInMainWorld('ra', retroAchievementsApi);
+contextBridge.exposeInMainWorld('crashReporting', { enabled: crashReportingEnabled });
 
 // Note: Global Window interface is declared in src/types/electron.d.ts

@@ -18,6 +18,8 @@ export interface AppSettings {
   theme: AppTheme;
   windowState?: WindowState;
   systemOrder?: SystemCode[];
+  /** Send crash and error reports to Sentry. Defaults to on; takes effect after restart. */
+  crashReporting?: boolean;
 }
 
 export interface RetroAchievementsConfig {

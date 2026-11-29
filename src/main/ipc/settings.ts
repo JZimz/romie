@@ -3,6 +3,7 @@ import { addRetroAchievementsConfig } from '@main/roms/romDatabase';
 import { settings, integrations } from '@main/db/queries';
 import { getUserProfile, getGameInfoAndUserProgress } from '@main/retroachievements';
 import { AppSettings, RetroAchievementsConfig } from '@/types/settings';
+import { CRASH_REPORTING_SETTING_KEY } from '@/sentry.config';
 
 function parseSystemOrder(raw: string | undefined): AppSettings['systemOrder'] {
   if (!raw) return undefined;
@@ -17,11 +18,12 @@ function parseSystemOrder(raw: string | undefined): AppSettings['systemOrder'] {
 }
 
 function getUiSettings() {
-  const { theme, systemOrder } = settings.getAll();
+  const all = settings.getAll();
 
   return {
-    theme: (theme as AppSettings['theme']) || 'system',
-    systemOrder: parseSystemOrder(systemOrder),
+    theme: (all.theme as AppSettings['theme']) || 'system',
+    systemOrder: parseSystemOrder(all.systemOrder),
+    crashReporting: all[CRASH_REPORTING_SETTING_KEY] !== 'false',
   };
 }
 
@@ -31,6 +33,9 @@ export function registerSettingsIpc() {
     const next: Partial<Record<keyof AppSettings, string>> = {};
     if (update.theme) next.theme = update.theme;
     if (update.systemOrder) next.systemOrder = JSON.stringify(update.systemOrder);
+    if (typeof update.crashReporting === 'boolean') {
+      next[CRASH_REPORTING_SETTING_KEY] = String(update.crashReporting);
+    }
     settings.setMany(next);
 
     return getUiSettings();

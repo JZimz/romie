@@ -4,8 +4,9 @@ import path from 'node:path';
 import started from 'electron-squirrel-startup';
 import { init, setUser } from '@sentry/electron/main';
 import { registerAllIpc } from '@main/ipc';
-import { SENTRY_DSN, SENTRY_SAMPLE_RATE } from './sentry.config';
+import { SENTRY_DSN, SENTRY_SAMPLE_RATE, CRASH_REPORTING_ARG } from './sentry.config';
 import { getInstanceId } from '@main/analytics';
+import { readCrashReportingEnabled } from '@main/analytics/crashReporting';
 import { initializeTheme } from '@main/themes';
 import { initializeUpdater } from '@main/updater';
 import { initializeDatabase } from '@main/db';
@@ -13,8 +14,13 @@ import { initializeMenu } from '@main/menu';
 import { loadWindowState, trackWindowState } from '@main/window';
 import { checkRomAvailability } from '@main/roms/romValidation';
 
+// Crash reporting can be turned off in Settings. The choice is read straight from
+// the database because Sentry has to be initialized before the app is ready.
+// Changes take effect after a restart.
+const crashReportingEnabled = process.env.NODE_ENV !== 'development' && readCrashReportingEnabled();
+
 // Initialize sentry for error tracking
-if (process.env.NODE_ENV !== 'development') {
+if (crashReportingEnabled) {
   init({
     dsn: SENTRY_DSN,
     tracesSampleRate: SENTRY_SAMPLE_RATE,
@@ -41,6 +47,8 @@ const createWindow = () => {
     autoHideMenuBar: true,
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),
+      // Tell the preload and renderer whether to start Sentry
+      additionalArguments: [`${CRASH_REPORTING_ARG}=${crashReportingEnabled ? 'on' : 'off'}`],
     },
   });
 
@@ -112,9 +120,13 @@ app
     );
 
     // Set up anonymous user tracking for analytics
-    const instanceId = await getInstanceId();
-    setUser({ id: instanceId });
-    log.debug(`Analytics instance ID: ${instanceId}`);
+    if (crashReportingEnabled) {
+      const instanceId = await getInstanceId();
+      setUser({ id: instanceId });
+      log.debug(`Analytics instance ID: ${instanceId}`);
+    } else {
+      log.info('Crash reporting is disabled');
+    }
 
     // Initialize app services
     await initializeDatabase();
