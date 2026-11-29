@@ -41,7 +41,8 @@
     "dateModified": "2023-04-21 15:59:45",
     "forumTopicId": 14173,
     "hashes": [
-      "29abb6671fc4a4217473cd955cb76ae8"
+      "29abb6671fc4a4217473cd955cb76ae8",
+      "f3f3b9579ba48f6f9d4dbf5bc1991363"
     ]
   },
   {
@@ -181,11 +182,11 @@
     ]
   },
   {
-    "title": "~Homebrew~ Mega Man 2 [Subset - Bonus]",
+    "title": "~Homebrew~ Mega Man 2 [Subset - Mr. Perfect]",
     "id": 18643,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/053667.png",
+    "imageIcon": "/Images/159209.png",
     "numAchievements": 6,
     "numLeaderboards": 0,
     "points": 400,
@@ -253,6 +254,21 @@
     "forumTopicId": 14174,
     "hashes": [
       "12c9cb92855185a15b315435ec8eadf7"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Strife Sisters",
+    "id": 33551,
+    "consoleId": 8,
+    "consoleName": "PC Engine/TurboGrafx-16",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6f4cec84af5dfa3f8ffc7de66a69df0b"
     ]
   },
   {
@@ -374,21 +390,6 @@
     "forumTopicId": null,
     "hashes": [
       "9561486f27c94d8a326f0d321ad4f65b"
-    ]
-  },
-  {
-    "title": "~Unlicensed~ ~Demo~ Strife Sisters",
-    "id": 33551,
-    "consoleId": 8,
-    "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "aacf2cc8f0766ccbd2739837da972c22"
     ]
   },
   {
@@ -700,8 +701,34 @@
     ]
   },
   {
-    "title": "~Z~ No Hash 28011",
+    "title": "~Z~ Deprecated - Ten no Koe Bank",
+    "id": 33552,
+    "consoleId": 8,
+    "consoleName": "PC Engine/TurboGrafx-16",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": []
+  },
+  {
+    "title": "~Z~ Deprecated Page 28011",
     "id": 28011,
+    "consoleId": 8,
+    "consoleName": "PC Engine/TurboGrafx-16",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": []
+  },
+  {
+    "title": "~Z~ Deprecated Page 33535",
+    "id": 33535,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
     "imageIcon": "/Images/000001.png",
@@ -777,7 +804,7 @@
     "id": 2269,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/060216.png",
+    "imageIcon": "/Images/154110.png",
     "numAchievements": 22,
     "numLeaderboards": 2,
     "points": 478,
@@ -881,7 +908,7 @@
     ]
   },
   {
-    "title": "Aoi Blink | Blue Blink",
+    "title": "Aoi Blink",
     "id": 2146,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
@@ -1111,21 +1138,6 @@
     ]
   },
   {
-    "title": "Blodia | Timeball",
-    "id": 2334,
-    "consoleId": 8,
-    "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "5ea85e345f3970ec6edf45da758121a0"
-    ]
-  },
-  {
     "title": "Bloody Wolf",
     "id": 2275,
     "consoleId": 8,
@@ -1134,7 +1146,7 @@
     "numAchievements": 53,
     "numLeaderboards": 1,
     "points": 494,
-    "dateModified": "2025-11-26 16:04:45",
+    "dateModified": "2026-04-12 11:43:55",
     "forumTopicId": 9051,
     "hashes": [
       "f19869d1823a28e8472452baf697cf56"
@@ -1171,21 +1183,6 @@
       "453807383295c0871db04ec47179f2f9",
       "795321485b7d58701cd5b661d6ad636a",
       "f1cf6a5ab58a417aa7d5403d1a138ac2"
-    ]
-  },
-  {
-    "title": "Bomberman '93 [Subset - Special Version (Multi)]",
-    "id": 33535,
-    "consoleId": 8,
-    "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/112948.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "8930d24e64be677b898423a295b2bde0"
     ]
   },
   {
@@ -1325,7 +1322,7 @@
     ]
   },
   {
-    "title": "Bubblegum Crash!: Knight Sabers 2034",
+    "title": "Bubblegum Crash! Knight Sabers 2034",
     "id": 12906,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
@@ -1527,10 +1524,10 @@
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
     "imageIcon": "/Images/100923.png",
-    "numAchievements": 0,
+    "numAchievements": 18,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 185,
+    "dateModified": "2026-03-22 19:21:24",
     "forumTopicId": 32561,
     "hashes": [
       "32a6a97aa9e69fa8091bfda374609922",
@@ -1620,12 +1617,12 @@
     "id": 22751,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/073294.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/159203.png",
+    "numAchievements": 21,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 140,
+    "dateModified": "2026-09-04 10:50:56",
+    "forumTopicId": 37409,
     "hashes": [
       "cbc880d19c5a996d58d8a8d9c468d31b"
     ]
@@ -1836,10 +1833,10 @@
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
     "imageIcon": "/Images/086397.png",
-    "numAchievements": 0,
+    "numAchievements": 11,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 88,
+    "dateModified": "2026-02-12 03:38:29",
     "forumTopicId": 34184,
     "hashes": [
       "ac5290f448ee230ff9337b437557af52"
@@ -2009,7 +2006,7 @@
     "numAchievements": 38,
     "numLeaderboards": 0,
     "points": 265,
-    "dateModified": "2022-03-23 17:49:23",
+    "dateModified": "2026-02-18 02:03:49",
     "forumTopicId": 9961,
     "hashes": [
       "a07c43bea439c8c904bc4908737af5c5"
@@ -2338,7 +2335,7 @@
     "id": 7193,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/079207.png",
+    "imageIcon": "/Images/124148.png",
     "numAchievements": 37,
     "numLeaderboards": 2,
     "points": 257,
@@ -2380,7 +2377,7 @@
     ]
   },
   {
-    "title": "Galaga '88 | Galaga '90",
+    "title": "Galaga '88",
     "id": 2298,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
@@ -2399,7 +2396,7 @@
     "id": 22764,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171447.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2450,7 +2447,7 @@
     "numAchievements": 29,
     "numLeaderboards": 0,
     "points": 275,
-    "dateModified": "2024-06-13 23:58:28",
+    "dateModified": "2026-02-10 00:50:44",
     "forumTopicId": 25817,
     "hashes": [
       "c3357cc104feb0686ede96b099a2de2d"
@@ -2588,7 +2585,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38559,
     "hashes": [
       "7f242f75ac7a737b77b3cb388fce52e9"
     ]
@@ -2750,7 +2747,7 @@
     "id": 22080,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/152913.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2827,7 +2824,7 @@
     "id": 22771,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/092831.png",
+    "imageIcon": "/Images/126355.png",
     "numAchievements": 11,
     "numLeaderboards": 1,
     "points": 127,
@@ -2889,9 +2886,9 @@
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
     "imageIcon": "/Images/110359.png",
-    "numAchievements": 54,
+    "numAchievements": 49,
     "numLeaderboards": 0,
-    "points": 675,
+    "points": 595,
     "dateModified": "2024-12-04 09:11:23",
     "forumTopicId": 5876,
     "hashes": [
@@ -2908,7 +2905,7 @@
     "numAchievements": 19,
     "numLeaderboards": 0,
     "points": 125,
-    "dateModified": "2024-06-14 17:06:58",
+    "dateModified": "2026-02-13 11:31:37",
     "forumTopicId": 25353,
     "hashes": [
       "42d164b0ae86ae4dab3fdb7ca9f3bdb2"
@@ -3244,7 +3241,7 @@
     "numAchievements": 59,
     "numLeaderboards": 0,
     "points": 550,
-    "dateModified": "2024-11-27 04:46:18",
+    "dateModified": "2026-04-05 14:45:48",
     "forumTopicId": 15072,
     "hashes": [
       "03d0442df107c97bb04c32de7cb7f5bc",
@@ -3541,6 +3538,21 @@
     ]
   },
   {
+    "title": "NHK Okaasan to Issho: Niko Niko Pun",
+    "id": 22789,
+    "consoleId": 8,
+    "consoleName": "PC Engine/TurboGrafx-16",
+    "imageIcon": "/Images/124778.png",
+    "numAchievements": 14,
+    "numLeaderboards": 6,
+    "points": 75,
+    "dateModified": "2026-02-24 18:23:58",
+    "forumTopicId": 34612,
+    "hashes": [
+      "29c04086539f0e7b2a3b251e2290dc51"
+    ]
+  },
+  {
     "title": "NHK Taiga Drama: Taiheiki",
     "id": 22788,
     "consoleId": 8,
@@ -3568,21 +3580,6 @@
     "forumTopicId": null,
     "hashes": [
       "e658e63f886560e9c388e2a9ee2eb349"
-    ]
-  },
-  {
-    "title": "Niko Niko Pun",
-    "id": 22789,
-    "consoleId": 8,
-    "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "29c04086539f0e7b2a3b251e2290dc51"
     ]
   },
   {
@@ -3762,9 +3759,9 @@
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
     "imageIcon": "/Images/092822.png",
-    "numAchievements": 32,
+    "numAchievements": 24,
     "numLeaderboards": 3,
-    "points": 313,
+    "points": 204,
     "dateModified": "2024-07-13 04:21:10",
     "forumTopicId": 2214,
     "hashes": [
@@ -3997,7 +3994,7 @@
     ]
   },
   {
-    "title": "Psychosis | Paranoia",
+    "title": "Psychosis",
     "id": 2319,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
@@ -4160,7 +4157,7 @@
     "id": 33550,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124625.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4205,7 +4202,7 @@
     "id": 6379,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/017174.png",
+    "imageIcon": "/Images/165399.png",
     "numAchievements": 39,
     "numLeaderboards": 1,
     "points": 395,
@@ -4773,21 +4770,6 @@
     ]
   },
   {
-    "title": "Ten no Koe Bank",
-    "id": 33552,
-    "consoleId": 8,
-    "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "e0047b06dc84cb242cced8c5fa7efafe"
-    ]
-  },
-  {
     "title": "Tenseiryuu: Saint Dragon",
     "id": 18750,
     "consoleId": 8,
@@ -4926,6 +4908,21 @@
     ]
   },
   {
+    "title": "Timeball",
+    "id": 2334,
+    "consoleId": 8,
+    "consoleName": "PC Engine/TurboGrafx-16",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5ea85e345f3970ec6edf45da758121a0"
+    ]
+  },
+  {
     "title": "Titan",
     "id": 22812,
     "consoleId": 8,
@@ -5021,12 +5018,12 @@
     "id": 2336,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/124087.png",
+    "numAchievements": 23,
+    "numLeaderboards": 11,
+    "points": 170,
+    "dateModified": "2026-02-27 07:34:00",
+    "forumTopicId": 34264,
     "hashes": [
       "52d40c4e0a8435308c22c69a54e4baae"
     ]
@@ -5326,12 +5323,12 @@
     "id": 2342,
     "consoleId": 8,
     "consoleName": "PC Engine/TurboGrafx-16",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/168038.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-08 05:29:50",
+    "forumTopicId": 38221,
     "hashes": [
       "8aaad7004680ebede55b2c39af87bb3b"
     ]

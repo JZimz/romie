@@ -5,11 +5,11 @@
     "consoleId": 28,
     "consoleName": "Virtual Boy",
     "imageIcon": "/Images/118448.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 20,
+    "numLeaderboards": 4,
+    "points": 184,
+    "dateModified": "2026-11-01 12:56:20",
+    "forumTopicId": 38138,
     "hashes": [
       "d20ab7aba4a4e629a8ec647db6260a26"
     ]
@@ -169,14 +169,14 @@
     "id": 28194,
     "consoleId": 28,
     "consoleName": "Virtual Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/162876.png",
+    "numAchievements": 20,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 214,
+    "dateModified": "2026-09-26 22:51:06",
+    "forumTopicId": 37714,
     "hashes": [
-      "82328b43c370a09d6fe36d6c9eb6d35c"
+      "e4792303fcba7998285b666327a30039"
     ]
   },
   {
@@ -323,7 +323,7 @@
     "imageIcon": "/Images/121140.png",
     "numAchievements": 15,
     "numLeaderboards": 3,
-    "points": 143,
+    "points": 123,
     "dateModified": "2025-12-01 17:35:44",
     "forumTopicId": 33390,
     "hashes": [
@@ -335,12 +335,12 @@
     "id": 34102,
     "consoleId": 28,
     "consoleName": "Virtual Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/126053.png",
+    "numAchievements": 16,
+    "numLeaderboards": 2,
+    "points": 157,
+    "dateModified": "2026-03-24 13:10:32",
+    "forumTopicId": 34770,
     "hashes": [
       "7209a6bd5d788f12e97b9247d28197ce"
     ]
@@ -373,6 +373,36 @@
     "forumTopicId": null,
     "hashes": [
       "1cb7b3c61855944807c20b3a7a5a20a4"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Virtual Ghosts",
+    "id": 49638,
+    "consoleId": 28,
+    "consoleName": "Virtual Boy",
+    "imageIcon": "/Images/172152.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 38515,
+    "hashes": [
+      "7f3177f527d8245299e6e8633f7deb42"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Virtual Picross",
+    "id": 41151,
+    "consoleId": 28,
+    "consoleName": "Virtual Boy",
+    "imageIcon": "/Images/146012.png",
+    "numAchievements": 7,
+    "numLeaderboards": 5,
+    "points": 31,
+    "dateModified": "2026-07-15 19:58:25",
+    "forumTopicId": 36677,
+    "hashes": [
+      "bd7e84b0b175bf427e615e3710726d3f"
     ]
   },
   {
@@ -470,14 +500,29 @@
     "id": 12719,
     "consoleId": 28,
     "consoleName": "Virtual Boy",
-    "imageIcon": "/Images/044131.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/124086.png",
+    "numAchievements": 36,
     "numLeaderboards": 17,
-    "points": 0,
-    "dateModified": "2026-01-13 21:33:03",
+    "points": 326,
+    "dateModified": "2026-04-14 02:15:45",
     "forumTopicId": 33607,
     "hashes": [
       "ecf1218706e9b547eab9e4be58d54e21"
+    ]
+  },
+  {
+    "title": "Dragon Hopper",
+    "id": 41276,
+    "consoleId": 28,
+    "consoleName": "Virtual Boy",
+    "imageIcon": "/Images/154218.png",
+    "numAchievements": 33,
+    "numLeaderboards": 2,
+    "points": 222,
+    "dateModified": "2026-10-26 00:59:37",
+    "forumTopicId": 37117,
+    "hashes": [
+      "07f13d2f9e0618d2a6c1460c10a71fd3"
     ]
   },
   {
@@ -564,11 +609,11 @@
     "id": 12861,
     "consoleId": 28,
     "consoleName": "Virtual Boy",
-    "imageIcon": "/Images/055719.png",
+    "imageIcon": "/Images/168645.png",
     "numAchievements": 28,
     "numLeaderboards": 0,
     "points": 331,
-    "dateModified": "2025-10-26 12:19:19",
+    "dateModified": "2026-03-25 01:16:17",
     "forumTopicId": 7086,
     "hashes": [
       "38ecc2c5a745a80d32eb9e8e413358c4"
@@ -802,6 +847,21 @@
     "forumTopicId": 15150,
     "hashes": [
       "110a83bc070559c5cc5634a8b5cae274"
+    ]
+  },
+  {
+    "title": "Zero Racers",
+    "id": 41297,
+    "consoleId": 28,
+    "consoleName": "Virtual Boy",
+    "imageIcon": "/Images/158826.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7daa75112c3e9385e9546cd4d8f1c37f"
     ]
   }
 ]

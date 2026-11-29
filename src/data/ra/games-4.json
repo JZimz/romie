@@ -18,6 +18,21 @@
     ]
   },
   {
+    "title": "~Hack~ Baldi's Basics in Education and Learning",
+    "id": 41299,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "ddaa77d3e326fd194ddfb65542eaeeab"
+    ]
+  },
+  {
     "title": "~Hack~ Castlevania: The Adventure - Quick Fix",
     "id": 2492,
     "consoleId": 4,
@@ -37,7 +52,7 @@
     "id": 9797,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/049663.png",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -48,15 +63,32 @@
     ]
   },
   {
+    "title": "~Hack~ Embers of Mana",
+    "id": 38064,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/125185.png",
+    "numAchievements": 51,
+    "numLeaderboards": 0,
+    "points": 334,
+    "dateModified": "2026-04-15 03:42:32",
+    "forumTopicId": 34635,
+    "hashes": [
+      "4277d652ae603923cd46bb8535a0e1f9",
+      "c7e0daf97c6c94a121d80a29e7630b86",
+      "2bade7342d26974b8adcc7748ae398a6"
+    ]
+  },
+  {
     "title": "~Hack~ Kanto Expansion Pak",
     "id": 28237,
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/112087.png",
-    "numAchievements": 0,
+    "numAchievements": 100,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 777,
+    "dateModified": "2026-03-15 09:55:07",
     "forumTopicId": 24999,
     "hashes": [
       "185500ff85bd1ea1e87048c14de3b3e4",
@@ -86,7 +118,7 @@
     "imageIcon": "/Images/038521.png",
     "numAchievements": 89,
     "numLeaderboards": 0,
-    "points": 89,
+    "points": 250,
     "dateModified": "2021-04-12 17:22:17",
     "forumTopicId": 10421,
     "hashes": [
@@ -276,6 +308,21 @@
     ]
   },
   {
+    "title": "~Hack~ Pokémon Pink Version",
+    "id": 41184,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/151245.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7965e43107bdc8f55b2d9e498610c787"
+    ]
+  },
+  {
     "title": "~Hack~ Pokémon Professor Oak Challenge",
     "id": 32928,
     "consoleId": 4,
@@ -296,7 +343,7 @@
     "id": 32009,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/111520.png",
+    "imageIcon": "/Images/126520.png",
     "numAchievements": 77,
     "numLeaderboards": 0,
     "points": 618,
@@ -311,7 +358,10 @@
       "bd69d9c06fe77707c5b3ad1fe6f26041",
       "3abfdb86bde17c9cc50d1b1b295de8e7",
       "fb81050af0248b3f451944eb52fb9a14",
-      "3d78ba61d68f59bd23727fc2c402fa7b"
+      "3d78ba61d68f59bd23727fc2c402fa7b",
+      "3883544ce3f7043201d0a2c905c8534b",
+      "d9c5624053d9927b253361cf2abc6914",
+      "77704ca2ac89c1630ea87cd2ffe4533e"
     ]
   },
   {
@@ -343,6 +393,22 @@
     "forumTopicId": null,
     "hashes": [
       "9b2206bf9829f7d486e466ccc8dca9ca"
+    ]
+  },
+  {
+    "title": "~Hack~ Pokémon Red++",
+    "id": 38145,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/149581.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "371ca8999e1dc0d04b6935b07582fa49",
+      "aa74d623585627a71d76411f2f5f8d5c"
     ]
   },
   {
@@ -402,7 +468,7 @@
     "imageIcon": "/Images/109967.png",
     "numAchievements": 151,
     "numLeaderboards": 302,
-    "points": 3385,
+    "points": 3365,
     "dateModified": "2024-12-09 20:16:07",
     "forumTopicId": 19093,
     "hashes": [
@@ -423,6 +489,21 @@
     "forumTopicId": null,
     "hashes": [
       "b63b3639e9e6afc801cbde54a246f3d7"
+    ]
+  },
+  {
+    "title": "~Hack~ Pokémon Scientist",
+    "id": 41183,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/151829.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1595386ac36efe3e6840959f3ba37b60"
     ]
   },
   {
@@ -447,7 +528,7 @@
     "id": 33384,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/149867.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -522,7 +603,7 @@
     "id": 12799,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/111857.png",
+    "imageIcon": "/Images/126552.png",
     "numAchievements": 76,
     "numLeaderboards": 1,
     "points": 600,
@@ -597,7 +678,7 @@
     "id": 24702,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/112863.png",
+    "imageIcon": "/Images/126551.png",
     "numAchievements": 106,
     "numLeaderboards": 1,
     "points": 605,
@@ -630,7 +711,7 @@
     "id": 18660,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/102748.png",
+    "imageIcon": "/Images/154631.png",
     "numAchievements": 17,
     "numLeaderboards": 1,
     "points": 102,
@@ -695,7 +776,7 @@
     "numAchievements": 81,
     "numLeaderboards": 0,
     "points": 573,
-    "dateModified": "2025-09-18 21:31:58",
+    "dateModified": "2026-02-15 17:31:16",
     "forumTopicId": 31510,
     "hashes": [
       "305b47e934fd8b731f79403e16c13691"
@@ -752,17 +833,17 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/120604.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 60,
+    "numLeaderboards": 1,
+    "points": 426,
+    "dateModified": "2026-04-04 15:58:43",
     "forumTopicId": 32892,
     "hashes": [
-      "e7367b989d24ddf092094a43ee68ab6e",
-      "a8148ef353e535a605e414282263b528",
-      "88524c5854dc72fd072bbf7fdee91107",
-      "ccbc1209c96c7e90f8ebf70e07b7b668",
-      "61f38d528828167fe532c1275be51527"
+      "e26319c7d5b15047a686008cb5b9588c",
+      "450fd39c5a2d8f3ae5dd9c87d12b811c",
+      "eeda73918d947e71a1290b626ad97ea9",
+      "32c00e04ff0e253c5c5cf55a2fccaf8e",
+      "2728ad63067e07ca11273a147be8e7f6"
     ]
   },
   {
@@ -771,17 +852,17 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/121322.png",
-    "numAchievements": 0,
+    "numAchievements": 151,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2026-01-03 03:25:24",
+    "points": 1062,
+    "dateModified": "2026-04-14 23:29:35",
     "forumTopicId": 33460,
     "hashes": [
-      "a8a4349c892b92670d8010eba5670eab",
-      "8fba3d5e9ac0963a7be390ab963067d3",
-      "f05516ed503d23a979cdc940e18dd375",
-      "ff62d2c03c92befa396d5a92a3dad6f6",
-      "15e3e3e041feebb118124e0b72e3a99c"
+      "64d2e3dd5b33d3c8a61ab762c962683b",
+      "d4efcd2da823484f7ade154858415208",
+      "c7f9854029de65757b4b42ba4ee31b66",
+      "2307287d1a5ea5e49bc80d5e4599f43c",
+      "86ace1f244eb1b352981bb22213c70bd"
     ]
   },
   {
@@ -819,7 +900,7 @@
     "id": 14178,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/024807.png",
+    "imageIcon": "/Images/162570.png",
     "numAchievements": 20,
     "numLeaderboards": 2,
     "points": 299,
@@ -834,7 +915,7 @@
     "id": 32927,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/107766.png",
+    "imageIcon": "/Images/162573.png",
     "numAchievements": 16,
     "numLeaderboards": 2,
     "points": 170,
@@ -849,7 +930,7 @@
     "id": 14179,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/024808.png",
+    "imageIcon": "/Images/162568.png",
     "numAchievements": 30,
     "numLeaderboards": 2,
     "points": 266,
@@ -865,7 +946,7 @@
     "id": 12975,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/045259.png",
+    "imageIcon": "/Images/162569.png",
     "numAchievements": 27,
     "numLeaderboards": 2,
     "points": 241,
@@ -880,7 +961,7 @@
     "id": 20083,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/074331.png",
+    "imageIcon": "/Images/162574.png",
     "numAchievements": 17,
     "numLeaderboards": 2,
     "points": 238,
@@ -895,7 +976,7 @@
     "id": 14223,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/024494.png",
+    "imageIcon": "/Images/162571.png",
     "numAchievements": 24,
     "numLeaderboards": 2,
     "points": 299,
@@ -915,7 +996,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 36529,
     "hashes": [
       "5b93a029cee83d40490006beb9025d39"
     ]
@@ -925,7 +1006,7 @@
     "id": 7411,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/087982.png",
+    "imageIcon": "/Images/162572.png",
     "numAchievements": 14,
     "numLeaderboards": 2,
     "points": 254,
@@ -955,12 +1036,12 @@
     "id": 20298,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/159445.png",
+    "numAchievements": 25,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 278,
+    "dateModified": "2026-09-05 15:53:20",
+    "forumTopicId": 37428,
     "hashes": [
       "99013103818a32bf0241bbca83c2774a"
     ]
@@ -1129,6 +1210,21 @@
     "forumTopicId": 28654,
     "hashes": [
       "583ff1d2f95c6237fc0929dad27f5e2d"
+    ]
+  },
+  {
+    "title": "~Homebrew~ ~Demo~ Resident Evil",
+    "id": 9459,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/129637.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "31ec772586614cc233332fba9fbd3824"
     ]
   },
   {
@@ -1336,7 +1432,7 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": "2025-08-24 00:56:22",
+    "dateModified": "2026-11-26 05:26:55",
     "forumTopicId": 31927,
     "hashes": [
       "5260156eac899d719ae073b7142e3053"
@@ -1370,21 +1466,6 @@
     "forumTopicId": null,
     "hashes": [
       "8fd20a4769bd040f74212ebe49407ba7"
-    ]
-  },
-  {
-    "title": "~Homebrew~ Among Us",
-    "id": 26471,
-    "consoleId": 4,
-    "consoleName": "Game Boy",
-    "imageIcon": "/Images/114502.png",
-    "numAchievements": 20,
-    "numLeaderboards": 13,
-    "points": 54,
-    "dateModified": "2025-07-13 01:40:25",
-    "forumTopicId": 30605,
-    "hashes": [
-      "d3bfde5d973230ba15078e4f5ca78ad5"
     ]
   },
   {
@@ -1482,7 +1563,7 @@
     "id": 32820,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/154420.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1557,7 +1638,7 @@
     "id": 7419,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/111711.png",
+    "imageIcon": "/Images/136659.png",
     "numAchievements": 6,
     "numLeaderboards": 0,
     "points": 10,
@@ -1581,6 +1662,21 @@
     "forumTopicId": 12294,
     "hashes": [
       "15db12b81db55364a5c0b064b22e569f"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Breaking the Bank: GB Edition",
+    "id": 46267,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a620f7e09cfda325036160782a80cd74"
     ]
   },
   {
@@ -1649,7 +1745,7 @@
     "id": 30926,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/117297.png",
+    "imageIcon": "/Images/138355.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1657,6 +1753,21 @@
     "forumTopicId": null,
     "hashes": [
       "9b58b56c449f0b541a7032ab8f443379"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Call of Duty: Black Ops GB",
+    "id": 38630,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d535623652baf9f8eca2fedf34af04aa"
     ]
   },
   {
@@ -1672,6 +1783,21 @@
     "forumTopicId": 22617,
     "hashes": [
       "1625b54bab62ff4d7f6878e76c5d09c7"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Car Go Vroom!!!",
+    "id": 43105,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1eb8f234246fafa08ad9279435be12ae"
     ]
   },
   {
@@ -1745,7 +1871,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 34916,
     "hashes": [
       "505cfa1ebfb2257e62fd424d41856e8a"
     ]
@@ -1876,7 +2002,7 @@
     "id": 28392,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/089170.png",
+    "imageIcon": "/Images/128974.png",
     "numAchievements": 7,
     "numLeaderboards": 1,
     "points": 23,
@@ -1896,7 +2022,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35986,
     "hashes": [
       "b920efd0d74e6a1f57a5237f4ff0c361"
     ]
@@ -2098,11 +2224,26 @@
     ]
   },
   {
+    "title": "~Homebrew~ Dollynho: The Great Adventure",
+    "id": 49039,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/170555.png",
+    "numAchievements": 23,
+    "numLeaderboards": 6,
+    "points": 120,
+    "dateModified": "2026-11-16 01:09:36",
+    "forumTopicId": 38425,
+    "hashes": [
+      "56b44fcf8640e85b751e096cbfa1d2ab"
+    ]
+  },
+  {
     "title": "~Homebrew~ Don't Call Me Mama But Yes I Am Your Mama",
     "id": 6438,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/073848.png",
+    "imageIcon": "/Images/154683.png",
     "numAchievements": 25,
     "numLeaderboards": 0,
     "points": 120,
@@ -2185,6 +2326,21 @@
     "forumTopicId": null,
     "hashes": [
       "b802ae46439040cb346cdbfa8dc1cb65"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Dovvee's ReQuest",
+    "id": 49234,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/170666.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 38439,
+    "hashes": [
+      "4797457bedb15c2e7443f2456c031ae0"
     ]
   },
   {
@@ -2383,6 +2539,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Flooder",
+    "id": 41239,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/154632.png",
+    "numAchievements": 6,
+    "numLeaderboards": 1,
+    "points": 33,
+    "dateModified": "2026-08-14 07:30:58",
+    "forumTopicId": 37052,
+    "hashes": [
+      "b58acfd448cb0eb4732da50e3a5a8f5f"
+    ]
+  },
+  {
     "title": "~Homebrew~ Fly O'Clock",
     "id": 27270,
     "consoleId": 4,
@@ -2413,6 +2584,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Friend Of The Void",
+    "id": 41178,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/150508.png",
+    "numAchievements": 6,
+    "numLeaderboards": 0,
+    "points": 20,
+    "dateModified": "2026-07-29 23:24:36",
+    "forumTopicId": 36871,
+    "hashes": [
+      "a35f069f57eac92b4289b6cb45376963"
+    ]
+  },
+  {
     "title": "~Homebrew~ Frog Detective -1",
     "id": 32487,
     "consoleId": 4,
@@ -2432,12 +2618,12 @@
     "id": 37076,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/156532.png",
+    "numAchievements": 12,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 85,
+    "dateModified": "2026-09-03 21:31:37",
+    "forumTopicId": 37256,
     "hashes": [
       "119d2364ec0507fbb228d216beac4957"
     ]
@@ -2493,13 +2679,28 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/069322.png",
-    "numAchievements": 7,
+    "numAchievements": 6,
     "numLeaderboards": 0,
-    "points": 26,
-    "dateModified": "2024-11-10 00:22:31",
+    "points": 16,
+    "dateModified": "2026-03-14 02:14:52",
     "forumTopicId": 15212,
     "hashes": [
       "aa05bfdc3b5655d4cf6694f54a6262b0"
+    ]
+  },
+  {
+    "title": "~Homebrew~ GB Dash",
+    "id": 38047,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/124678.png",
+    "numAchievements": 6,
+    "numLeaderboards": 0,
+    "points": 46,
+    "dateModified": "2026-02-21 17:06:09",
+    "forumTopicId": 34576,
+    "hashes": [
+      "7d38f43df5cd5613fa1256de1d351d33"
     ]
   },
   {
@@ -2508,10 +2709,10 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/080899.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 24,
+    "numLeaderboards": 1,
+    "points": 64,
+    "dateModified": "2026-06-10 07:25:23",
     "forumTopicId": 27597,
     "hashes": [
       "c6ae0dee7a42b51caeae2c7e3d20eb9b"
@@ -2545,21 +2746,6 @@
     "forumTopicId": null,
     "hashes": [
       "a95ef483162d0ca6824a08a5e68f90b0"
-    ]
-  },
-  {
-    "title": "~Homebrew~ Ghost of the Arcade",
-    "id": 29761,
-    "consoleId": 4,
-    "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "7d66c7afad2a454926a4d835276bf0ec"
     ]
   },
   {
@@ -2722,10 +2908,10 @@
     "numAchievements": 19,
     "numLeaderboards": 1,
     "points": 123,
-    "dateModified": "2025-12-23 18:22:41",
+    "dateModified": "2026-03-08 17:13:37",
     "forumTopicId": 33643,
     "hashes": [
-      "971f0a72513a4bb18d19f761f9e40fec"
+      "30e8f62dc1aceabdf14229a59d6853c0"
     ]
   },
   {
@@ -2748,11 +2934,11 @@
     "id": 23801,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/070472.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/147053.png",
+    "numAchievements": 20,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 21,
+    "dateModified": "2026-05-22 01:43:34",
     "forumTopicId": 20989,
     "hashes": [
       "9a7359abaaddedb18902fbaaf3e25db7"
@@ -2831,6 +3017,21 @@
     "forumTopicId": 26882,
     "hashes": [
       "d051557317b202cfb9b6667fc64a5426"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Jane in the Jungle",
+    "id": 38632,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "48c32dce8fbd6af3fef42a787ef7aa17"
     ]
   },
   {
@@ -2984,7 +3185,7 @@
     ]
   },
   {
-    "title": "~Homebrew~ Life is 2-D - Episode 1 - Chrysalis",
+    "title": "~Homebrew~ Life is 2-D: Episode 1 - Chrysalis",
     "id": 25862,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -3192,6 +3393,21 @@
     "forumTopicId": null,
     "hashes": [
       "0e142d46356ee6818c8fd35654eb5732"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Mortal Coil",
+    "id": 45174,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/165189.png",
+    "numAchievements": 14,
+    "numLeaderboards": 0,
+    "points": 62,
+    "dateModified": "2026-10-13 11:37:23",
+    "forumTopicId": 37973,
+    "hashes": [
+      "f9bba2eb6e79512dbf387cfb8a8f25ae"
     ]
   },
   {
@@ -3405,6 +3621,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Phoenix Wright: Ace Attorney - Case 1",
+    "id": 38196,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9abd99f8cc8405c21bbde59911676f71"
+    ]
+  },
+  {
     "title": "~Homebrew~ Pilgrim's Peril",
     "id": 25611,
     "consoleId": 4,
@@ -3447,6 +3678,36 @@
     "forumTopicId": 13233,
     "hashes": [
       "53d59905f1000de11478eb245257313b"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Pirate's Folly",
+    "id": 45794,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "eb36805c200d71a69a13be7e4f0850fe"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Piratekisser and the OLD GOLD",
+    "id": 46272,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7e66e45cda96f830f0c713afa9b6a783"
     ]
   },
   {
@@ -3525,6 +3786,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Poke Mission 97",
+    "id": 38125,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a501d68d760162c6db6d6dd3dfe995ca"
+    ]
+  },
+  {
     "title": "~Homebrew~ Poopster",
     "id": 33465,
     "consoleId": 4,
@@ -3600,6 +3876,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Project Trap: The Radio Event",
+    "id": 41281,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/154403.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a236dcb71e198ca6b35671cf2b10c352"
+    ]
+  },
+  {
     "title": "~Homebrew~ Q-Dash Mission",
     "id": 37851,
     "consoleId": 4,
@@ -3645,26 +3936,11 @@
     ]
   },
   {
-    "title": "~Homebrew~ Resident Evil",
-    "id": 9459,
-    "consoleId": 4,
-    "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "31ec772586614cc233332fba9fbd3824"
-    ]
-  },
-  {
     "title": "~Homebrew~ Retro Adventure",
     "id": 22401,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/067380.png",
+    "imageIcon": "/Images/170827.png",
     "numAchievements": 23,
     "numLeaderboards": 0,
     "points": 6,
@@ -4192,7 +4468,7 @@
     "id": 27398,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/132876.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4295,6 +4571,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Tower of Hanoi",
+    "id": 39051,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3fc426ca2907b73a43c9ff63f78e1105"
+    ]
+  },
+  {
     "title": "~Homebrew~ Transmissions",
     "id": 6478,
     "consoleId": 4,
@@ -4342,6 +4633,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ TRICK TACTICS",
+    "id": 38337,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6ada34632ecc8856dfa569a8b679a4c5"
+    ]
+  },
+  {
     "title": "~Homebrew~ Trogday Micro Game",
     "id": 19273,
     "consoleId": 4,
@@ -4372,6 +4678,36 @@
     ]
   },
   {
+    "title": "~Homebrew~ Unfair Flips: Unofficial Pocket Edition",
+    "id": 41261,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/167647.png",
+    "numAchievements": 8,
+    "numLeaderboards": 1,
+    "points": 25,
+    "dateModified": "2026-08-14 20:03:41",
+    "forumTopicId": 37067,
+    "hashes": [
+      "1212019d533b9238f1af8d348b1c1e05"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Unown Message",
+    "id": 45048,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/163486.png",
+    "numAchievements": 7,
+    "numLeaderboards": 0,
+    "points": 7,
+    "dateModified": "2026-10-01 06:32:06",
+    "forumTopicId": 37805,
+    "hashes": [
+      "e51575af9a823e28b0b9078d00eef377"
+    ]
+  },
+  {
     "title": "~Homebrew~ UNPAN",
     "id": 33115,
     "consoleId": 4,
@@ -4391,12 +4727,12 @@
     "id": 37082,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/124392.png",
+    "numAchievements": 8,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 18,
+    "dateModified": "2026-03-28 18:00:50",
+    "forumTopicId": 34477,
     "hashes": [
       "8f86db5ca5019627325f722761db3015"
     ]
@@ -4447,14 +4783,29 @@
     ]
   },
   {
+    "title": "~Homebrew~ Word-O",
+    "id": 45319,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/166052.png",
+    "numAchievements": 8,
+    "numLeaderboards": 1,
+    "points": 45,
+    "dateModified": "2026-10-19 03:27:20",
+    "forumTopicId": 38037,
+    "hashes": [
+      "2863835c2f892c3b0f34b8591415178a"
+    ]
+  },
+  {
     "title": "~Homebrew~ Wordyl",
     "id": 21929,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/103574.png",
-    "numAchievements": 9,
+    "imageIcon": "/Images/158212.png",
+    "numAchievements": 8,
     "numLeaderboards": 0,
-    "points": 45,
+    "points": 35,
     "dateModified": "2024-10-26 10:12:51",
     "forumTopicId": 27610,
     "hashes": [
@@ -4542,7 +4893,7 @@
     "id": 27432,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/085870.png",
+    "imageIcon": "/Images/169625.png",
     "numAchievements": 12,
     "numLeaderboards": 1,
     "points": 13,
@@ -4557,12 +4908,12 @@
     "id": 33385,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/163949.png",
+    "numAchievements": 11,
+    "numLeaderboards": 1,
+    "points": 60,
+    "dateModified": "2026-10-04 09:41:38",
+    "forumTopicId": 37860,
     "hashes": [
       "97b6eb86385cc51fed8f65c6db04548a"
     ]
@@ -4572,14 +4923,44 @@
     "id": 33386,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/164166.png",
+    "numAchievements": 16,
+    "numLeaderboards": 1,
+    "points": 89,
+    "dateModified": "2026-10-24 00:59:52",
+    "forumTopicId": 37880,
     "hashes": [
       "b814eb1064975392a2db18b5f410abf7"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Yurivania 2: Josette's Quest",
+    "id": 45078,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/164238.png",
+    "numAchievements": 15,
+    "numLeaderboards": 1,
+    "points": 90,
+    "dateModified": "2026-10-08 03:48:29",
+    "forumTopicId": 37884,
+    "hashes": [
+      "bea053b0d658d549444a2f3e71a3e135"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Yurivania 3: Circle of the Polycule",
+    "id": 45082,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/165310.png",
+    "numAchievements": 29,
+    "numLeaderboards": 1,
+    "points": 185,
+    "dateModified": "2026-10-16 04:45:33",
+    "forumTopicId": 37903,
+    "hashes": [
+      "9e679016b9d0e1e5a5039343b36a0a4d"
     ]
   },
   {
@@ -4610,6 +4991,21 @@
     "forumTopicId": 21474,
     "hashes": [
       "8b4d9ea149c4cd156bd4ce0db1127943"
+    ]
+  },
+  {
+    "title": "~Prototype~ 10-Pin Bowling",
+    "id": 39926,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7616285ddcb0a1834770cacd20c2b2fe"
     ]
   },
   {
@@ -4658,6 +5054,21 @@
     ]
   },
   {
+    "title": "~Prototype~ Death Track",
+    "id": 39927,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "440e6ef612c2ff60511550ca4ff7e023"
+    ]
+  },
+  {
     "title": "~Prototype~ Diablo",
     "id": 9026,
     "consoleId": 4,
@@ -4673,18 +5084,78 @@
     ]
   },
   {
+    "title": "~Prototype~ Dr. Franken 3",
+    "id": 38960,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "8e027062ca63072336eca6010efd0e84"
+    ]
+  },
+  {
+    "title": "~Prototype~ Dungeon Warrior",
+    "id": 40035,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "486143fef63cbc535deb928eeade5555"
+    ]
+  },
+  {
+    "title": "~Prototype~ Eddie's Puzzle Time",
+    "id": 44807,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0e18f103fa102dafdcd695a9208770c5"
+    ]
+  },
+  {
     "title": "~Prototype~ John Madden Football",
     "id": 32578,
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/119559.png",
-    "numAchievements": 0,
+    "numAchievements": 16,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2025-10-23 01:44:42",
+    "points": 176,
+    "dateModified": "2026-04-07 21:21:37",
     "forumTopicId": 32944,
     "hashes": [
       "e76328b0795af8cd85a70e84c1ef4722"
+    ]
+  },
+  {
+    "title": "~Prototype~ Mick & Mack as the Global Gladiators",
+    "id": 38678,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/130860.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a774e4d7c2e05d0dbbde260ec807bb59"
     ]
   },
   {
@@ -4778,6 +5249,21 @@
     ]
   },
   {
+    "title": "~Unlicensed~ Caihong Zhanshi: Rainbow Prince",
+    "id": 39802,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "ed236aafb435db5624611939e9581894"
+    ]
+  },
+  {
     "title": "~Unlicensed~ Crazy Burger",
     "id": 7408,
     "consoleId": 4,
@@ -4853,6 +5339,21 @@
     ]
   },
   {
+    "title": "~Unlicensed~ Joshua & the Battle of Jericho",
+    "id": 41290,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2c07caee51a1f0c91c72c7c6f380b0f6"
+    ]
+  },
+  {
     "title": "~Unlicensed~ King James Bible",
     "id": 7405,
     "consoleId": 4,
@@ -4861,7 +5362,7 @@
     "numAchievements": 10,
     "numLeaderboards": 3,
     "points": 21,
-    "dateModified": "2021-12-03 23:29:23",
+    "dateModified": "2026-01-31 23:50:22",
     "forumTopicId": 14682,
     "hashes": [
       "ba2ac3587b3e1b36de52e740274071b0"
@@ -4940,6 +5441,37 @@
     "forumTopicId": null,
     "hashes": [
       "6fb9c74b7a59a01b36a1240967c16d16"
+    ]
+  },
+  {
+    "title": "~Z~ ~Homebrew~ Among Us",
+    "id": 26471,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/114502.png",
+    "numAchievements": 0,
+    "numLeaderboards": 13,
+    "points": 0,
+    "dateModified": "2025-07-13 01:40:25",
+    "forumTopicId": 30605,
+    "hashes": [
+      "d3bfde5d973230ba15078e4f5ca78ad5"
+    ]
+  },
+  {
+    "title": "~Z~ ~Homebrew~ Ghost of the Arcade",
+    "id": 29761,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "325ae325a17554abdb9015fc6f9c8c36",
+      "0a60eb6a91c63d2991822d4ecc330b77"
     ]
   },
   {
@@ -5400,6 +5932,47 @@
     ]
   },
   {
+    "title": "~Z~ Arcade Classic No. 1: Asteroids + Missile Command",
+    "id": 7821,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/071443.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2024-07-18 13:21:07",
+    "forumTopicId": 9391,
+    "hashes": [
+      "25ec0916ff6f24a1878a9f30991d301d"
+    ]
+  },
+  {
+    "title": "~Z~ Deprecated Page 28590",
+    "id": 28590,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2025-05-06 16:49:03",
+    "forumTopicId": null,
+    "hashes": []
+  },
+  {
+    "title": "~Z~ Deprecated Page 7798",
+    "id": 7798,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2024-07-18 15:53:03",
+    "forumTopicId": null,
+    "hashes": []
+  },
+  {
     "title": "~Z~ Konami GB Collection",
     "id": 37186,
     "consoleId": 4,
@@ -5422,37 +5995,11 @@
     ]
   },
   {
-    "title": "~Z~ No Hash 28590",
-    "id": 28590,
-    "consoleId": 4,
-    "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2025-05-06 16:49:03",
-    "forumTopicId": null,
-    "hashes": []
-  },
-  {
-    "title": "~Z~ No Hash 7798",
-    "id": 7798,
-    "consoleId": 4,
-    "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2024-07-18 15:53:03",
-    "forumTopicId": null,
-    "hashes": []
-  },
-  {
     "title": "~Z~ Pocket Monsters Midori",
     "id": 8467,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/078335.png",
+    "imageIcon": "/Images/126480.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5463,7 +6010,7 @@
     ]
   },
   {
-    "title": "3 Choume no Tama - Tama and Friends - 3 Choume Obake Panic!!",
+    "title": "3 Choume no Tama: Tama and Friends - 3 Choume Obake Panic!!",
     "id": 9172,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -5482,12 +6029,12 @@
     "id": 10950,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/110395.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/128940.png",
+    "numAchievements": 6,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 8,
+    "dateModified": "2026-05-07 00:05:23",
+    "forumTopicId": 35790,
     "hashes": [
       "d4ebf9cf10dda19dd2bafd1c1673d762"
     ]
@@ -5513,12 +6060,12 @@
     "id": 24449,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/129416.png",
+    "numAchievements": 28,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 199,
+    "dateModified": "2026-05-17 18:25:27",
+    "forumTopicId": 35777,
     "hashes": [
       "71feb6c7d5b764d5192c28efe74d13c6"
     ]
@@ -5573,7 +6120,7 @@
     "id": 4486,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/103586.png",
+    "imageIcon": "/Images/159830.png",
     "numAchievements": 51,
     "numLeaderboards": 0,
     "points": 262,
@@ -5750,7 +6297,6 @@
     "forumTopicId": 6201,
     "hashes": [
       "138c5fea51e0c9b3ab9075370582717c",
-      "72c44e5ac726ed8f23efbc6c30e60f1b",
       "91128778a332495f77699eaf3a37fe30",
       "981087f288bac171e3ca183fbe2d273b"
     ]
@@ -5783,7 +6329,8 @@
     "dateModified": "2021-12-22 19:27:54",
     "forumTopicId": 2239,
     "hashes": [
-      "d8326bfee457ccb2c0afb8dd6ac11db2"
+      "d8326bfee457ccb2c0afb8dd6ac11db2",
+      "58dd9396ca73e6e5e94b3dfb5b3c00a0"
     ]
   },
   {
@@ -5806,7 +6353,7 @@
     "id": 685,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/080368.png",
+    "imageIcon": "/Images/153627.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5814,6 +6361,36 @@
     "forumTopicId": null,
     "hashes": [
       "9148245e7196c286506ad6b8bef73e35"
+    ]
+  },
+  {
+    "title": "America Oudan Ultra Quiz Part 3: Champion Taikai",
+    "id": 39158,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "ef84a328b1c87d22448accdb713a2329"
+    ]
+  },
+  {
+    "title": "America Oudan Ultra Quiz Part 4",
+    "id": 39159,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6f32e45cc1829ab2fc3048634b68d749"
     ]
   },
   {
@@ -5836,14 +6413,14 @@
     "id": 7808,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/113871.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/149348.png",
+    "numAchievements": 16,
+    "numLeaderboards": 6,
+    "points": 119,
+    "dateModified": "2026-07-25 16:16:17",
+    "forumTopicId": 36733,
     "hashes": [
-      "54cead768696a61b7cd31f91c0c58021"
+      "ecddc5d1fc1322b647ca9df260fca225"
     ]
   },
   {
@@ -5908,22 +6485,7 @@
     ]
   },
   {
-    "title": "Arcade Classic No. 1: Asteroids + Missile Command",
-    "id": 7821,
-    "consoleId": 4,
-    "consoleName": "Game Boy",
-    "imageIcon": "/Images/071443.png",
-    "numAchievements": 37,
-    "numLeaderboards": 4,
-    "points": 205,
-    "dateModified": "2024-07-18 13:21:07",
-    "forumTopicId": 9391,
-    "hashes": [
-      "25ec0916ff6f24a1878a9f30991d301d"
-    ]
-  },
-  {
-    "title": "Arcade Classic No. 2: Centipede | Millipede",
+    "title": "Arcade Classic No. 2: Centipede & Millipede",
     "id": 7823,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -5954,7 +6516,7 @@
     ]
   },
   {
-    "title": "Arcade Classic No. 4: Defender | Joust",
+    "title": "Arcade Classic No. 4: Defender & Joust",
     "id": 691,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -6094,12 +6656,12 @@
     "id": 27342,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/126589.png",
+    "numAchievements": 13,
+    "numLeaderboards": 6,
+    "points": 164,
+    "dateModified": "2026-04-07 11:05:01",
+    "forumTopicId": 35048,
     "hashes": [
       "13749826df12da4574e34ccb6d9c780d"
     ]
@@ -6181,6 +6743,25 @@
     "hashes": [
       "501de1b6056bee7aeb0c2bcbb8b3d806",
       "8f3095c4d98694f19270d8c2788d5e46"
+    ]
+  },
+  {
+    "title": "Baby T-Rex",
+    "id": 4089,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/043338.png",
+    "numAchievements": 42,
+    "numLeaderboards": 0,
+    "points": 370,
+    "dateModified": "2021-04-20 09:05:19",
+    "forumTopicId": 1742,
+    "hashes": [
+      "1d63b86c857ea92d23ca6d261cfeec68",
+      "b9df0bb1f84333a1e5ab4af563525cdc",
+      "c0d8ed063b30614c71d15d4d0ff08ffe",
+      "c7697c8db218bcb35aa37d43e4278376",
+      "c8bab3886324f6aec60b65d8584453a1"
     ]
   },
   {
@@ -6310,7 +6891,7 @@
     "id": 683,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/048944.png",
+    "imageIcon": "/Images/161832.png",
     "numAchievements": 20,
     "numLeaderboards": 2,
     "points": 135,
@@ -6370,7 +6951,7 @@
     "id": 2566,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/023176.png",
+    "imageIcon": "/Images/127687.png",
     "numAchievements": 40,
     "numLeaderboards": 4,
     "points": 396,
@@ -6628,7 +7209,7 @@
     "id": 32645,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/133875.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6722,7 +7303,7 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": "2025-04-13 19:16:32",
+    "dateModified": "2026-04-01 04:35:06",
     "forumTopicId": 7796,
     "hashes": [
       "b5a6254b1711edfaf89830bcfff09d38"
@@ -6795,7 +7376,7 @@
     "id": 6436,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130512.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6843,10 +7424,10 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/080534.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 29,
+    "numLeaderboards": 100,
+    "points": 211,
+    "dateModified": "2026-10-05 20:08:09",
     "forumTopicId": 7781,
     "hashes": [
       "5e3005e18f030f58e8b919d35cb297d7"
@@ -6876,7 +7457,7 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-11-18 01:32:50",
     "forumTopicId": 5508,
     "hashes": [
       "b3be58ae099ab2a695cfebe9881c7461"
@@ -6919,7 +7500,7 @@
     "id": 6440,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/041314.png",
+    "imageIcon": "/Images/148548.png",
     "numAchievements": 48,
     "numLeaderboards": 19,
     "points": 460,
@@ -6939,7 +7520,7 @@
     "numAchievements": 36,
     "numLeaderboards": 8,
     "points": 233,
-    "dateModified": "2024-07-21 13:53:48",
+    "dateModified": "2026-03-15 02:27:50",
     "forumTopicId": 24660,
     "hashes": [
       "79d6e6515905ec3fbcbd9e50ff469000"
@@ -7012,9 +7593,9 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/060231.png",
-    "numAchievements": 49,
+    "numAchievements": 48,
     "numLeaderboards": 110,
-    "points": 464,
+    "points": 463,
     "dateModified": "2024-12-04 10:39:56",
     "forumTopicId": 4247,
     "hashes": [
@@ -7113,7 +7694,7 @@
     ]
   },
   {
-    "title": "Bubble Bobble Part 2 | Bubble Bobble Junior",
+    "title": "Bubble Bobble Part 2",
     "id": 13290,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -7196,7 +7777,7 @@
     "numAchievements": 39,
     "numLeaderboards": 4,
     "points": 650,
-    "dateModified": "2022-11-26 03:25:48",
+    "dateModified": "2026-03-30 22:02:18",
     "forumTopicId": 7791,
     "hashes": [
       "dd5aa6e85827a3ce6e4b7500e75a3262"
@@ -7434,7 +8015,7 @@
     "id": 5013,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/070459.png",
+    "imageIcon": "/Images/130025.png",
     "numAchievements": 45,
     "numLeaderboards": 1,
     "points": 515,
@@ -7449,7 +8030,7 @@
     "id": 5137,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/071507.png",
+    "imageIcon": "/Images/131021.png",
     "numAchievements": 49,
     "numLeaderboards": 22,
     "points": 694,
@@ -7465,7 +8046,7 @@
     "id": 689,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/069975.png",
+    "imageIcon": "/Images/130024.png",
     "numAchievements": 28,
     "numLeaderboards": 2,
     "points": 445,
@@ -7522,7 +8103,7 @@
     ]
   },
   {
-    "title": "Chachamaru Boukenki 3 - Abyss no Tou",
+    "title": "Chachamaru Boukenki 3: Abyss no Tou",
     "id": 7041,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -7628,6 +8209,21 @@
     ]
   },
   {
+    "title": "Chibi Maruko-chan: Maruko Deluxe Theater",
+    "id": 39160,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "648770b4fe55dbcd0d834536bb8685b0"
+    ]
+  },
+  {
     "title": "Chibi Maruko-chan: Okozukai Daisakusen",
     "id": 7718,
     "consoleId": 4,
@@ -7718,7 +8314,7 @@
     ]
   },
   {
-    "title": "Chou Mashin Eiyuuden Wataru - Mazekko Monster",
+    "title": "Chou Mashin Eiyuuden Wataru: Mazekko Monster",
     "id": 9366,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -7733,7 +8329,7 @@
     ]
   },
   {
-    "title": "Chou Mashin Eiyuuden Wataru - Mazekko Monster 2",
+    "title": "Chou Mashin Eiyuuden Wataru: Mazekko Monster 2",
     "id": 9796,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -7903,7 +8499,7 @@
     "id": 7320,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/125765.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8088,13 +8684,13 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37443,
     "hashes": [
       "7c9cef32db758d3f6b8a8a23b6902e2d"
     ]
   },
   {
-    "title": "Dai-2-ji Super Robot Taisen G | The 2nd Super Robot Wars Gleam",
+    "title": "Dai-2-ji Super Robot Taisen G",
     "id": 18775,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -8189,11 +8785,11 @@
     "id": 6444,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/086790.png",
+    "imageIcon": "/Images/159779.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 2,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-09-10 11:22:55",
     "forumTopicId": 5119,
     "hashes": [
       "81f7dee7546e630de075a3397349efb8"
@@ -8249,7 +8845,7 @@
     "id": 7837,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129125.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8400,7 +8996,7 @@
     "id": 693,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/107042.png",
+    "imageIcon": "/Images/159831.png",
     "numAchievements": 56,
     "numLeaderboards": 0,
     "points": 308,
@@ -8415,7 +9011,7 @@
     "id": 694,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/107026.png",
+    "imageIcon": "/Images/160320.png",
     "numAchievements": 28,
     "numLeaderboards": 0,
     "points": 350,
@@ -8431,7 +9027,7 @@
     "id": 695,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/107027.png",
+    "imageIcon": "/Images/160321.png",
     "numAchievements": 43,
     "numLeaderboards": 0,
     "points": 400,
@@ -8463,11 +9059,11 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/050733.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 28,
+    "numLeaderboards": 19,
+    "points": 199,
+    "dateModified": "2026-07-04 12:09:25",
+    "forumTopicId": 36492,
     "hashes": [
       "20b436fc3c9621eb4ee82bc3ef3687fb"
     ]
@@ -8477,7 +9073,7 @@
     "id": 9856,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/163712.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8485,6 +9081,96 @@
     "forumTopicId": null,
     "hashes": [
       "852c764440f29205099716c4500ce222"
+    ]
+  },
+  {
+    "title": "Doraemon no Study Boy 1: Shou 1 Kokugo Kanji",
+    "id": 39161,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/164979.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c3fbe689e57e493d9e5eb8340c4efb29"
+    ]
+  },
+  {
+    "title": "Doraemon no Study Boy 2: Shou 1 Sansuu Keisan",
+    "id": 39162,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/164467.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a78457ae06f670c5ec173f8d2ca605d5"
+    ]
+  },
+  {
+    "title": "Doraemon no Study Boy 3: Ku Ku Master",
+    "id": 39163,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/164475.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "05f5f5534c0d7e8100edf07a494f16e8"
+    ]
+  },
+  {
+    "title": "Doraemon no Study Boy 4: Shou ni Kokugo Kanji",
+    "id": 39164,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/164476.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "79444f0a72363167fc340060eb02301c"
+    ]
+  },
+  {
+    "title": "Doraemon no Study Boy 5: Shou 2 Sansuu Keisan",
+    "id": 39165,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/164595.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4f0349eca35c2dbb3b810e2ca9c9c94b"
+    ]
+  },
+  {
+    "title": "Doraemon no Study Boy 6: Gakushuu Kanji Master 1006",
+    "id": 39166,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/164593.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5f2ee96647b5274d343db91f4561c628"
     ]
   },
   {
@@ -8674,17 +9360,18 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/074449.png",
-    "numAchievements": 69,
+    "numAchievements": 67,
     "numLeaderboards": 3,
-    "points": 398,
+    "points": 363,
     "dateModified": "2024-12-04 11:43:32",
     "forumTopicId": 10085,
     "hashes": [
-      "0281fd8061d82472e242954513805196"
+      "0281fd8061d82472e242954513805196",
+      "f62c3729220e8ac7d9558ceadc1b95a2"
     ]
   },
   {
-    "title": "Dragon Ball Z: Gokuu Gekitouden",
+    "title": "Dragon Ball Z: Goku Gekitouden",
     "id": 3693,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -8699,18 +9386,20 @@
     ]
   },
   {
-    "title": "Dragon Ball Z: Gokuu Hishouden",
+    "title": "Dragon Ball Z: Goku Hishouden",
     "id": 3694,
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/112944.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 34,
+    "numLeaderboards": 4,
+    "points": 191,
+    "dateModified": "2026-05-17 14:57:32",
     "forumTopicId": 7296,
     "hashes": [
-      "3d4537f6a0542f781e408bd5440d23dd"
+      "3d4537f6a0542f781e408bd5440d23dd",
+      "ef3df5f544c31b74dc6ecfa7a562917b",
+      "9f95ba738b04685e093e5a2c9ac77a23"
     ]
   },
   {
@@ -8992,6 +9681,51 @@
     ]
   },
   {
+    "title": "Family Jockey 2: Meiba no Kettou",
+    "id": 39167,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b172d8b9954d1dcf374ef99fc7cc2716"
+    ]
+  },
+  {
+    "title": "Famista 2",
+    "id": 39168,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6f94ad4f3761bf5c6f85f28fe4ff0ed6"
+    ]
+  },
+  {
+    "title": "Famista 3",
+    "id": 39169,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c24fab661012d1cf62e030bc31cd1f69"
+    ]
+  },
+  {
     "title": "Fastest Lap",
     "id": 8155,
     "consoleId": 4,
@@ -9012,7 +9746,7 @@
     "id": 3606,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/066500.png",
+    "imageIcon": "/Images/124430.png",
     "numAchievements": 27,
     "numLeaderboards": 1,
     "points": 118,
@@ -9124,7 +9858,8 @@
     "dateModified": "2025-12-03 04:10:54",
     "forumTopicId": 7148,
     "hashes": [
-      "24cd3bdf490ef2e1aa6a8af380eccd78"
+      "24cd3bdf490ef2e1aa6a8af380eccd78",
+      "17f81a2f027eb006aebea338b82ef918"
     ]
   },
   {
@@ -9269,6 +10004,38 @@
     ]
   },
   {
+    "title": "Football International",
+    "id": 39179,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e84971b95d5dbb25efaf4ea89564a1a9",
+      "1f406d44b61098883bbaafc076e994e9"
+    ]
+  },
+  {
+    "title": "Foreman for Real",
+    "id": 39170,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/168402.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2026-11-08 21:53:07",
+    "forumTopicId": 38265,
+    "hashes": [
+      "f6c52e1dc73cffcbcbd9958008f6db06",
+      "e273c01531adf757ce6b3bc6d17afec2"
+    ]
+  },
+  {
     "title": "Fortified Zone",
     "id": 4215,
     "consoleId": 4,
@@ -9360,6 +10127,21 @@
     ]
   },
   {
+    "title": "G Arms: Operation Gundam",
+    "id": 38456,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/128519.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7d8e0dc0cc90b414488fe7df3d9151e5"
+    ]
+  },
+  {
     "title": "Game & Watch Gallery",
     "id": 680,
     "consoleId": 4,
@@ -9428,7 +10210,7 @@
     "numAchievements": 24,
     "numLeaderboards": 5,
     "points": 311,
-    "dateModified": "2026-01-16 17:53:09",
+    "dateModified": "2026-02-05 17:04:47",
     "forumTopicId": 33852,
     "hashes": [
       "3e35ece810eaa26bb027a18f58cf6dba"
@@ -9558,22 +10340,6 @@
     ]
   },
   {
-    "title": "Gargoyle's Quest II: The Demon Darkness",
-    "id": 6200,
-    "consoleId": 4,
-    "consoleName": "Game Boy",
-    "imageIcon": "/Images/047334.png",
-    "numAchievements": 42,
-    "numLeaderboards": 0,
-    "points": 395,
-    "dateModified": "2025-07-05 03:53:34",
-    "forumTopicId": 3240,
-    "hashes": [
-      "3574c3ae7c83faeb018cb1c05950c25d",
-      "de731a5f2f4e7d16bcdc4b5953ddcc12"
-    ]
-  },
-  {
     "title": "Gargoyle's Quest: Ghosts 'n Goblins",
     "id": 2411,
     "consoleId": 4,
@@ -9619,6 +10385,36 @@
     ]
   },
   {
+    "title": "GB Pachi-Slot Hisshouhou! Jr",
+    "id": 39173,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7fed5d5e548d9a4c1f61a47f1a6692a9"
+    ]
+  },
+  {
+    "title": "GBKiss Mini Games",
+    "id": 41163,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5eb0cc0785adbc6ad8c1dfa09fe4a692"
+    ]
+  },
+  {
     "title": "Gear Works",
     "id": 5736,
     "consoleId": 4,
@@ -9631,6 +10427,21 @@
     "forumTopicId": 25343,
     "hashes": [
       "16af858484041d572299b501ead2b788"
+    ]
+  },
+  {
+    "title": "Gegege no Kitarou: Youkai Souzoushu Arawaru!",
+    "id": 39174,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d76ca0b687c813464743967c26b03278"
     ]
   },
   {
@@ -9661,6 +10472,21 @@
     "forumTopicId": null,
     "hashes": [
       "b90369597fe5e986af4c1c31ad655f86"
+    ]
+  },
+  {
+    "title": "Genki Bakuhatsu Gambaruger",
+    "id": 39175,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "837f3b25d5864b631dff52e0f2b8cbd3"
     ]
   },
   {
@@ -9695,7 +10521,22 @@
     ]
   },
   {
-    "title": "Ginga - Card and Puzzle Collection",
+    "title": "GI King!: Sanbiki no Yosouya",
+    "id": 39177,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "894dc0498b1527deddf7c6fcc75a6b25"
+    ]
+  },
+  {
+    "title": "Ginga: Card and Puzzle Collection",
     "id": 7872,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -9722,6 +10563,21 @@
     "forumTopicId": null,
     "hashes": [
       "d6665854fdfe6d6d34c03b56d641d193"
+    ]
+  },
+  {
+    "title": "Go! Go! Hitchhike",
+    "id": 39332,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "25693d62f14011ed543a273e34e92ce5"
     ]
   },
   {
@@ -9752,6 +10608,21 @@
     "forumTopicId": null,
     "hashes": [
       "009aea0ac7f214ff6f3c8c070d4a6421"
+    ]
+  },
+  {
+    "title": "God Medicine: Fantasy Sekai no Tanjou",
+    "id": 39178,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "52e110882a9f42c8b5c97489a29005f5"
     ]
   },
   {
@@ -9789,7 +10660,7 @@
     "id": 4648,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/047862.png",
+    "imageIcon": "/Images/172887.png",
     "numAchievements": 14,
     "numLeaderboards": 2,
     "points": 195,
@@ -9797,6 +10668,22 @@
     "forumTopicId": 13692,
     "hashes": [
       "6175a5ef55a1998944267e75d8ebf79d"
+    ]
+  },
+  {
+    "title": "Goukaku Boy GOLD: Shikakui Atama o Maruku Suru - Joushiki no Sho",
+    "id": 39180,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "fa54481d628d2fc1f5da2fb3c3368c0b",
+      "d4088d3239a9291e4e7bdb2119ad7708"
     ]
   },
   {
@@ -9832,6 +10719,146 @@
     ]
   },
   {
+    "title": "Goukaku Boy GOLD: Shikakui Atama o Maruku Suru - Nanmon no Sho",
+    "id": 39181,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5aa4ece6d3fd99e7ce0682b92c55d25b"
+    ]
+  },
+  {
+    "title": "Goukaku Boy GOLD: Shikakui Atama o Maruku Suru - Zukei no Tatsujin",
+    "id": 39182,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0482efb6afa8ef213f7fe92510ca3ade"
+    ]
+  },
+  {
+    "title": "Goukaku Boy Series: Gakken - Rekishi 512",
+    "id": 39184,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3701cf0841b45c7b2c546fc4e303aaf1"
+    ]
+  },
+  {
+    "title": "Goukaku Boy Series: Kirihara Shoten - Hinshutsu Eibunpou Gohou Mondai 1000",
+    "id": 18513,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/053104.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d8f049e77238c17c5a91aef2bf300180"
+    ]
+  },
+  {
+    "title": "Goukaku Boy Series: Shikakui Atama o Maruku Suru - Kokugo Battle Hen",
+    "id": 39185,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2232ee0598c7b953b38b1bf4f7bf8ecf",
+      "ddce618f0a986b96960bc5f6f69e3415"
+    ]
+  },
+  {
+    "title": "Goukaku Boy Series: Shikakui Atama o Maruku Suru - Rika Battle Hen",
+    "id": 39186,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "ddd4c08b975e78d77b00b56b85a7862d",
+      "b8ad678f5f1e8a7f498b04a6257b3108"
+    ]
+  },
+  {
+    "title": "Goukaku Boy Series: Shikakui Atama o Maruku Suru - Sansuu Battle Hen",
+    "id": 39187,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "53caa3d63f1db9059cabe555e18cf2ff",
+      "833c2c1990eab0f9f09a6471ffeb24de"
+    ]
+  },
+  {
+    "title": "Goukaku Boy Series: Shikakui Atama o Maruku Suru - Shakai Battle Hen",
+    "id": 39188,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "45cb9cd406f53033e0fbfc5413797192",
+      "1c04158b8c2408523620e73d88b0d8d5"
+    ]
+  },
+  {
+    "title": "Goukaku Boy Series: Shikakui Atama o Maruku Suru - Suuji de Asobou Sansuu Hen",
+    "id": 39189,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "20477830fcdbe53ebae93a2ae90c72c9",
+      "2e5943f9e984fa4aed26542eacf2d9f4"
+    ]
+  },
+  {
     "title": "Gradius: The Interstellar Assault",
     "id": 7796,
     "consoleId": 4,
@@ -9844,6 +10871,21 @@
     "forumTopicId": 3457,
     "hashes": [
       "e10f788da29e18934c3e9161b25b96c7"
+    ]
+  },
+  {
+    "title": "Grander Musashi RV",
+    "id": 39183,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b80fc4c1aa83f4f57cd8e0378287ffd4"
     ]
   },
   {
@@ -9892,7 +10934,7 @@
     ]
   },
   {
-    "title": "Hal Wrestling",
+    "title": "HAL Wrestling",
     "id": 4207,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -9953,6 +10995,21 @@
     ]
   },
   {
+    "title": "Hayaoshi Quiz: Ouza Ketteisen",
+    "id": 39190,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "da7f9623e0d544196747cfd2b79b5e78"
+    ]
+  },
+  {
     "title": "Heavyweight Championship Boxing",
     "id": 4208,
     "consoleId": 4,
@@ -9983,6 +11040,21 @@
     ]
   },
   {
+    "title": "Heisei Tensai Bakabon",
+    "id": 39191,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e6aecb5959f3435df9b4500dc54404f6"
+    ]
+  },
+  {
     "title": "Heracles no Eikou: Ugokidashita Kamigami",
     "id": 20292,
     "consoleId": 4,
@@ -10003,11 +11075,11 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/109378.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 10,
+    "numLeaderboards": 9,
+    "points": 135,
+    "dateModified": "2026-06-13 23:35:45",
+    "forumTopicId": 36309,
     "hashes": [
       "abd4baa57f0b90b402c2e56090394f9e"
     ]
@@ -10025,6 +11097,51 @@
     "forumTopicId": 22985,
     "hashes": [
       "cd6ca2a01e2310193c46afcbfa382ab5"
+    ]
+  },
+  {
+    "title": "Hiden Inyou Kikouhou: Ca Da",
+    "id": 39192,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7e6c999c8b4bd0e7030977c7fa73c75c"
+    ]
+  },
+  {
+    "title": "Higashio Osamu Kanshuu Pro Yakyuu Stadium '91",
+    "id": 39193,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d1d01441dbc0baa83b23010cb60c687b"
+    ]
+  },
+  {
+    "title": "Higashio Osamu Kanshuu Pro Yakyuu Stadium '92",
+    "id": 39194,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "74b8d0c410c9579ab69b3550b2134df6"
     ]
   },
   {
@@ -10058,6 +11175,21 @@
     ]
   },
   {
+    "title": "Hitori de Dekirumon!: Cooking Densetsu",
+    "id": 39195,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6b9ccdc2b6611c87dd5425ebcf95185c"
+    ]
+  },
+  {
     "title": "Home Alone",
     "id": 5212,
     "consoleId": 4,
@@ -10088,6 +11220,21 @@
     ]
   },
   {
+    "title": "Hon Shougi",
+    "id": 39196,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5ac712759de3b6d6f7760272d62e2f53"
+    ]
+  },
+  {
     "title": "Hong Kong",
     "id": 7523,
     "consoleId": 4,
@@ -10103,11 +11250,41 @@
     ]
   },
   {
+    "title": "Honmei Boy",
+    "id": 39197,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7ae0d384ad38a528bed9c76e07671126"
+    ]
+  },
+  {
+    "title": "Honoo no Toukyuuji: Dodge Danpei",
+    "id": 39198,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "588b4e9ee2cbf179734c6e71379cd144"
+    ]
+  },
+  {
     "title": "Hook",
     "id": 12421,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/152463.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10138,13 +11315,29 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/100240.png",
+    "numAchievements": 20,
+    "numLeaderboards": 1,
+    "points": 141,
+    "dateModified": "2026-10-24 07:37:10",
+    "forumTopicId": 33430,
+    "hashes": [
+      "bf9334b9c902510cd9fe39af82b4b465",
+      "1e211849c2de390070ca06fccabdd025"
+    ]
+  },
+  {
+    "title": "Hyper Black Bass '95",
+    "id": 39199,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": "2026-01-27 02:11:09",
-    "forumTopicId": 33430,
+    "dateModified": null,
+    "forumTopicId": null,
     "hashes": [
-      "bf9334b9c902510cd9fe39af82b4b465"
+      "d9da15a5481fdc184d75c6d190d45fd3"
     ]
   },
   {
@@ -10197,7 +11390,7 @@
     "id": 5307,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/148207.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10242,11 +11435,11 @@
     "id": 7689,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/130193.png",
+    "numAchievements": 19,
+    "numLeaderboards": 6,
+    "points": 130,
+    "dateModified": "2026-10-03 06:29:08",
     "forumTopicId": 27227,
     "hashes": [
       "83ef6dc979ee752513a3b2c794d4cbff"
@@ -10265,6 +11458,21 @@
     "forumTopicId": null,
     "hashes": [
       "bf4e4002ffa88b9be2c8b8a5b4cd9a48"
+    ]
+  },
+  {
+    "title": "Ippatsu Gyakuten! DX Bakenou",
+    "id": 39200,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b8daf4591cd9dd9da702d3544a3d07f5"
     ]
   },
   {
@@ -10313,11 +11521,26 @@
     ]
   },
   {
+    "title": "Itsudemo! Nyan to Wonderful",
+    "id": 39201,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6a268131029986557c75e559622a3c87"
+    ]
+  },
+  {
     "title": "J League: Big Wave Soccer",
     "id": 22425,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/160132.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10343,6 +11566,21 @@
     ]
   },
   {
+    "title": "J.League Live '95",
+    "id": 39202,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f4c4fca9e816c1fee2e0d09026a2ea29"
+    ]
+  },
+  {
     "title": "J.League Supporter Soccer: Nihon Furansu de Ganbare",
     "id": 33584,
     "consoleId": 4,
@@ -10358,6 +11596,37 @@
     ]
   },
   {
+    "title": "J.League Winning Goal",
+    "id": 39203,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b9c444465748af0c5a7532c91d8c6d64"
+    ]
+  },
+  {
+    "title": "Jack Nicklaus Golf",
+    "id": 39204,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a126f0ee58e0b47c405c15dd314d279b",
+      "5add36377363b6e8b38d5f69a33b4ed2"
+    ]
+  },
+  {
     "title": "James Bond 007",
     "id": 6473,
     "consoleId": 4,
@@ -10370,6 +11639,21 @@
     "forumTopicId": 2426,
     "hashes": [
       "669a4ecf89794505591b36d617e51f8a"
+    ]
+  },
+  {
+    "title": "Jankenman",
+    "id": 39205,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3efc6c34d89a19a434dcf2e8f45e67b9"
     ]
   },
   {
@@ -10422,7 +11706,7 @@
     "id": 6474,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171244.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10508,6 +11792,21 @@
     ]
   },
   {
+    "title": "Jikuu Senki Mu",
+    "id": 39206,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "70a552e27767205b4d9be337b419c05f"
+    ]
+  },
+  {
     "title": "Jimmy Connors Tennis",
     "id": 6475,
     "consoleId": 4,
@@ -10569,6 +11868,22 @@
     ]
   },
   {
+    "title": "Jordan vs. Bird: One on One",
+    "id": 39207,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "99314aee7dea4221cb38c03216239a51",
+      "e27f25f72e2c4bea5d8cd51592852b08"
+    ]
+  },
+  {
     "title": "Judge Dredd",
     "id": 1394,
     "consoleId": 4,
@@ -10577,7 +11892,7 @@
     "numAchievements": 27,
     "numLeaderboards": 1,
     "points": 150,
-    "dateModified": "2021-04-11 04:18:59",
+    "dateModified": "2026-04-03 19:52:19",
     "forumTopicId": 2194,
     "hashes": [
       "7e9d69eacd6b4c82527065bcf63e474b",
@@ -10585,11 +11900,26 @@
     ]
   },
   {
+    "title": "Jungle no Ouja Tar-chan",
+    "id": 39208,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "17792b7924aa9275a5a4655e8b9bbc27"
+    ]
+  },
+  {
     "title": "Jungle Strike",
     "id": 737,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129121.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10619,7 +11949,7 @@
     "id": 5378,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/040082.png",
+    "imageIcon": "/Images/124332.png",
     "numAchievements": 17,
     "numLeaderboards": 0,
     "points": 200,
@@ -10646,6 +11976,51 @@
     ]
   },
   {
+    "title": "Kachiuma Yosou Keiba Kizoku",
+    "id": 39209,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3dcbd16d3f9da153dca926f200ca1725"
+    ]
+  },
+  {
+    "title": "Kachiuma Yosou Keiba Kizoku EX '94",
+    "id": 39210,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3de5424cbdc270c965487a614a360828"
+    ]
+  },
+  {
+    "title": "Kachiuma Yosou Keiba Kizoku EX '95",
+    "id": 39211,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1fb76bb7f55ca19340fe8c7d1007e7ff"
+    ]
+  },
+  {
     "title": "Kaeru no Tame ni Kane wa Naru",
     "id": 5045,
     "consoleId": 4,
@@ -10663,18 +12038,33 @@
     ]
   },
   {
-    "title": "Kaiju O Gojira | Godzilla, King of the Monsters",
+    "title": "Kaijuu Ou Gojira",
     "id": 25619,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/083832.png",
+    "imageIcon": "/Images/130179.png",
+    "numAchievements": 15,
+    "numLeaderboards": 0,
+    "points": 161,
+    "dateModified": "2026-06-03 12:49:36",
+    "forumTopicId": 36139,
+    "hashes": [
+      "deb601b4fadefb13f5e6251c945d10f4"
+    ]
+  },
+  {
+    "title": "Kaisen Game: Navyblue 90",
+    "id": 39212,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "deb601b4fadefb13f5e6251c945d10f4"
+      "008ea3be93c0e1d808431dc8728e01f6"
     ]
   },
   {
@@ -10690,6 +12080,96 @@
     "forumTopicId": null,
     "hashes": [
       "d3b0f2fd8305d44173634ff52a5f7b37"
+    ]
+  },
+  {
+    "title": "Kandume Monsters",
+    "id": 39213,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0937c8fc7c7b5470acb80f2462f49d48"
+    ]
+  },
+  {
+    "title": "Karakuri Kengou Den Musashi Lord",
+    "id": 39214,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a74a2a87bb4b2637c5243a37523fa7ae"
+    ]
+  },
+  {
+    "title": "Karamuchou no Daijiken",
+    "id": 39215,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a8f87a97f8b5b84282c68d0ce989dd65"
+    ]
+  },
+  {
+    "title": "Kaseki Sousei Reborn",
+    "id": 39216,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "64b18855b9f342ab623bcecbf2865cb8"
+    ]
+  },
+  {
+    "title": "Kattobi Road",
+    "id": 39217,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "db93fedeee04d4a18fd4251cdc93620d"
+    ]
+  },
+  {
+    "title": "Keitai Keiba Eight Special",
+    "id": 39218,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "844b2475d463154caf57fe10ad8fab15"
     ]
   },
   {
@@ -10742,7 +12222,7 @@
     "id": 704,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/035730.png",
+    "imageIcon": "/Images/133230.png",
     "numAchievements": 36,
     "numLeaderboards": 0,
     "points": 255,
@@ -10750,6 +12230,21 @@
     "forumTopicId": 2238,
     "hashes": [
       "23c7be98ac9a4d3b046ad1be3f0965e4"
+    ]
+  },
+  {
+    "title": "Kidou Keisatsu Patlabor: Nerawareta Machi 1990",
+    "id": 7535,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/160179.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 7799,
+    "hashes": [
+      "8bca6330273282546d0e74ad5c699590"
     ]
   },
   {
@@ -10781,6 +12276,36 @@
     "hashes": [
       "017ace47f4970576043075f7ba86073c",
       "79603fd837abd36b72d73f959e0ae749"
+    ]
+  },
+  {
+    "title": "Kingyo Chuuihou! 2: Gyopi-chan o Sagase!",
+    "id": 39220,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "de6058a29141dd5b327070c7c7ba4196"
+    ]
+  },
+  {
+    "title": "Kingyo Chuuihou! Wapiko no Wakuwaku Stamp Rally!",
+    "id": 39219,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "341d925720680e94fdaadfc10458d07f"
     ]
   },
   {
@@ -10868,7 +12393,7 @@
     "id": 708,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/109393.png",
+    "imageIcon": "/Images/164955.png",
     "numAchievements": 27,
     "numLeaderboards": 1,
     "points": 330,
@@ -10884,7 +12409,7 @@
     "id": 2223,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/024368.png",
+    "imageIcon": "/Images/153890.png",
     "numAchievements": 16,
     "numLeaderboards": 11,
     "points": 188,
@@ -10892,21 +12417,6 @@
     "forumTopicId": 1842,
     "hashes": [
       "f4c0bf35939be6786c099e9eb4635919"
-    ]
-  },
-  {
-    "title": "Kirihara Shoten: Hinshutsu Eibunpou Gohou Mondai 1000",
-    "id": 18513,
-    "consoleId": 4,
-    "consoleName": "Game Boy",
-    "imageIcon": "/Images/053104.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "d8f049e77238c17c5a91aef2bf300180"
     ]
   },
   {
@@ -10925,6 +12435,36 @@
     ]
   },
   {
+    "title": "Kiteretsu Daihyakka: Bouken Ooedo Juraki",
+    "id": 39221,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e386e74a32c38938607dd9034e52ba6b"
+    ]
+  },
+  {
+    "title": "Kizuchi da Quiz da Gen-san da!",
+    "id": 39222,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "bec4b32510f72af2811045a87261aea9"
+    ]
+  },
+  {
     "title": "Klax",
     "id": 7874,
     "consoleId": 4,
@@ -10937,6 +12477,21 @@
     "forumTopicId": null,
     "hashes": [
       "7d4f3bf92bbff701583eb74f36951bb9"
+    ]
+  },
+  {
+    "title": "Klax (Hudson Soft)",
+    "id": 39223,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "bd456f73ba9cf33058d5a32f9f149e89"
     ]
   },
   {
@@ -10990,7 +12545,7 @@
     "id": 7715,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124825.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11028,6 +12583,21 @@
     "forumTopicId": 8412,
     "hashes": [
       "38b05e5167a24089cb18cc95e3911019"
+    ]
+  },
+  {
+    "title": "Kuma no Puutarou: Takara Sagashi da Ooiri Game Battle!",
+    "id": 39224,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6cdbf3cdde7defc8d81d5bf2afb9fddd"
     ]
   },
   {
@@ -11095,12 +12665,12 @@
     "id": 2459,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/165564.png",
+    "numAchievements": 25,
+    "numLeaderboards": 1,
+    "points": 163,
+    "dateModified": "2026-10-16 08:02:57",
+    "forumTopicId": 37923,
     "hashes": [
       "36ce150459099b9a7fccbc2ee46ac22c"
     ]
@@ -11133,6 +12703,21 @@
     "forumTopicId": 2976,
     "hashes": [
       "e54042d63d3671719b95d311731c02e4"
+    ]
+  },
+  {
+    "title": "Legend: Ashita e no Tsubasa",
+    "id": 39225,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "febead9c066474ccf390c92d84d7208f"
     ]
   },
   {
@@ -11197,6 +12782,21 @@
     ]
   },
   {
+    "title": "Little Master 2: Raikou no Kishi",
+    "id": 38648,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "422652c9f3474cb89f8eee38808ebfb4"
+    ]
+  },
+  {
     "title": "Little Master: Raikuban no Densetsu",
     "id": 8220,
     "consoleId": 4,
@@ -11232,7 +12832,7 @@
     "id": 2475,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/047836.png",
+    "imageIcon": "/Images/133947.png",
     "numAchievements": 16,
     "numLeaderboards": 0,
     "points": 125,
@@ -11289,21 +12889,6 @@
     ]
   },
   {
-    "title": "Lunar Chase",
-    "id": 16553,
-    "consoleId": 4,
-    "consoleName": "Game Boy",
-    "imageIcon": "/Images/039607.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "988516a3d733132af304b1c6710a923a"
-    ]
-  },
-  {
     "title": "Lunar Lander",
     "id": 28395,
     "consoleId": 4,
@@ -11323,7 +12908,7 @@
     "id": 2474,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/132942.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11372,8 +12957,8 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-07-29 00:50:32",
+    "forumTopicId": 36605,
     "hashes": [
       "a5eef9d26684af4ee340f3b49a454283"
     ]
@@ -11383,14 +12968,16 @@
     "id": 22120,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/081572.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/170824.png",
+    "numAchievements": 42,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 153,
+    "dateModified": "2026-04-02 13:51:40",
+    "forumTopicId": 35207,
     "hashes": [
-      "1220df80661f4030a32ad94f780c4191"
+      "1220df80661f4030a32ad94f780c4191",
+      "0269f100311ee04c3e55423698b33285",
+      "06b75e657debd1568f18d369cc2422dd"
     ]
   },
   {
@@ -11398,7 +12985,7 @@
     "id": 27710,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/086648.png",
+    "imageIcon": "/Images/170981.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11406,6 +12993,21 @@
     "forumTopicId": null,
     "hashes": [
       "522c139d757a5f5aef530c60ef3c5502"
+    ]
+  },
+  {
+    "title": "Magical Taruruuto-kun",
+    "id": 39227,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "46031cac5d2280d74dda7471ab23c06e"
     ]
   },
   {
@@ -11454,6 +13056,22 @@
     ]
   },
   {
+    "title": "Makaimura Gaiden: The Demon Darkness",
+    "id": 6200,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/047334.png",
+    "numAchievements": 42,
+    "numLeaderboards": 0,
+    "points": 395,
+    "dateModified": "2026-02-26 02:02:28",
+    "forumTopicId": 3240,
+    "hashes": [
+      "3574c3ae7c83faeb018cb1c05950c25d",
+      "de731a5f2f4e7d16bcdc4b5953ddcc12"
+    ]
+  },
+  {
     "title": "Malibu Beach Volleyball",
     "id": 6485,
     "consoleId": 4,
@@ -11484,6 +13102,21 @@
     ]
   },
   {
+    "title": "Märchen Club",
+    "id": 39226,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "29962ef94473a677ee26eee90b16dc6d"
+    ]
+  },
+  {
     "title": "Mario's Picross",
     "id": 2450,
     "consoleId": 4,
@@ -11497,6 +13130,21 @@
     "hashes": [
       "ccaf9331318d4dfe3d1ee681928a74fd",
       "defe3559ef5e8d69ca95289edb6f9f6e"
+    ]
+  },
+  {
+    "title": "Marmalade Boy",
+    "id": 39228,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f5155252ff84ea0f708154cfe46a31d7"
     ]
   },
   {
@@ -11527,6 +13175,21 @@
     "forumTopicId": null,
     "hashes": [
       "33349ad9019762b79c467cd241d79344"
+    ]
+  },
+  {
+    "title": "Masakari Densetsu: Kintarou RPG Hen",
+    "id": 39229,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "35b1621d14b27cace027bd710ed6040b"
     ]
   },
   {
@@ -11684,7 +13347,8 @@
       "4c614f884a07872f12056ad1a421e1f9",
       "c22f3efe9048652ef6f798650fce2d2a",
       "f155c9c04ef01a99b26478c1121c8069",
-      "bfdf3a907cd192aeb3ecfbe4e5b69b33"
+      "bfdf3a907cd192aeb3ecfbe4e5b69b33",
+      "56a36bd3520bcf5eeb5d6f879be44c1f"
     ]
   },
   {
@@ -11719,8 +13383,8 @@
     "hashes": [
       "309fc69d5ab1d2b17d0bbc127faf04c1",
       "b53fe06db30ab689153135990354dd5a",
-      "b98ce4d1606c2fd533557b3cd16de789",
-      "ceb17d831b410d91aa41bf2819cbed82"
+      "ceb17d831b410d91aa41bf2819cbed82",
+      "3337431936a2fab939142b4d32a01f82"
     ]
   },
   {
@@ -12050,6 +13714,66 @@
     ]
   },
   {
+    "title": "Mini 4 Boy",
+    "id": 39230,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "04ec032cd1f6dab8f7737d422d129c70"
+    ]
+  },
+  {
+    "title": "Mini 4 Boy II",
+    "id": 39231,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a58397c62d44a60fa08d3f51cd8385c6"
+    ]
+  },
+  {
+    "title": "Mini Yonku GB Let's & Go!!",
+    "id": 39233,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9835dfeddb332a9c9e1c2269e7863af9"
+    ]
+  },
+  {
+    "title": "Mini Yonku GB Let's & Go!! All-Star Battle Max",
+    "id": 39232,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7e17b120b34823d2e6bd61cdd08ecc2a"
+    ]
+  },
+  {
     "title": "Mini-Putt",
     "id": 18326,
     "consoleId": 4,
@@ -12097,6 +13821,21 @@
     ]
   },
   {
+    "title": "Mogu Mogu Gombo",
+    "id": 39234,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3e0790735fcbfa6f2cd2c5c850eeed1e"
+    ]
+  },
+  {
     "title": "Mogura de Pon!",
     "id": 33588,
     "consoleId": 4,
@@ -12124,7 +13863,8 @@
     "forumTopicId": 1713,
     "hashes": [
       "4ff223851bc7e3d19acdbf8034e4829f",
-      "f28ade3926852a8ad2e449c274683956"
+      "f28ade3926852a8ad2e449c274683956",
+      "28cd0de46215976d7d16c658e06e9a97"
     ]
   },
   {
@@ -12208,7 +13948,7 @@
     "id": 11188,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/059502.png",
+    "imageIcon": "/Images/140492.png",
     "numAchievements": 35,
     "numLeaderboards": 9,
     "points": 134,
@@ -12374,7 +14114,7 @@
     "id": 717,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/054581.png",
+    "imageIcon": "/Images/168644.png",
     "numAchievements": 33,
     "numLeaderboards": 0,
     "points": 320,
@@ -12435,6 +14175,22 @@
     "id": 4746,
     "consoleId": 4,
     "consoleName": "Game Boy",
+    "imageIcon": "/Images/165011.png",
+    "numAchievements": 28,
+    "numLeaderboards": 2,
+    "points": 172,
+    "dateModified": "2026-10-11 12:50:29",
+    "forumTopicId": 37922,
+    "hashes": [
+      "65e455737df458e59cc7b0892b95e6cd",
+      "d8fafe7e8bf3d169d03b48ea23262fd5"
+    ]
+  },
+  {
+    "title": "Mr. Go no Baken Tekichuu Jutsu",
+    "id": 39235,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
     "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
@@ -12442,7 +14198,7 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "65e455737df458e59cc7b0892b95e6cd"
+      "709d59a30863336c26a48001c23af729"
     ]
   },
   {
@@ -12451,10 +14207,10 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/047623.png",
-    "numAchievements": 13,
-    "numLeaderboards": 6,
-    "points": 120,
-    "dateModified": "2025-11-16 00:27:48",
+    "numAchievements": 17,
+    "numLeaderboards": 7,
+    "points": 185,
+    "dateModified": "2026-10-29 03:59:57",
     "forumTopicId": 3646,
     "hashes": [
       "7db13139bc32e2aadb732d610f4c1604"
@@ -12474,6 +14230,21 @@
     "hashes": [
       "5cfa323ad8d8e4a6d50022d5c64b46fd",
       "ffa8642a18781fbe79df436a761a9775"
+    ]
+  },
+  {
+    "title": "Muhammad Ali Heavyweight Boxing",
+    "id": 39236,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2dd28f8f43df06327c04a51959ac526e"
     ]
   },
   {
@@ -12522,6 +14293,36 @@
     ]
   },
   {
+    "title": "Nada Asatarou & Kojima Takeo no Jissen Mahjong Kyoushitsu",
+    "id": 39237,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b6cc27346353a8f02dda978a4e8ae2d3"
+    ]
+  },
+  {
+    "title": "Nada Asatarou no Powerful Mahjong: Tsugi no Itte 100 Dai",
+    "id": 39238,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b68ce95d923f40fe9166ff635031147c"
+    ]
+  },
+  {
     "title": "Nail 'n Scale",
     "id": 2548,
     "consoleId": 4,
@@ -12537,7 +14338,7 @@
     ]
   },
   {
-    "title": "Nakajima Satoru - F-1 Hero GB - World Championship '91",
+    "title": "Nakajima Satoru: F-1 Hero GB - World Championship '91",
     "id": 20253,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -12549,6 +14350,21 @@
     "forumTopicId": null,
     "hashes": [
       "70d0944bf4b877734d059ccf022d83fb"
+    ]
+  },
+  {
+    "title": "Namco Classic",
+    "id": 39239,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d38d79715b8ec31de8905f5d1312079e"
     ]
   },
   {
@@ -12627,6 +14443,37 @@
     ]
   },
   {
+    "title": "Navyblue 98",
+    "id": 39240,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "8c464aaeb8920878e1b7ec2f0d6bbe4e"
+    ]
+  },
+  {
+    "title": "NBA All Star Challenge 2",
+    "id": 39241,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0a1ea6552eb8daf756824adb1f498559",
+      "6afac3034f2a07a58c1d08b69ed43b9b"
+    ]
+  },
+  {
     "title": "NBA All-Star Challenge",
     "id": 14353,
     "consoleId": 4,
@@ -12669,6 +14516,21 @@
     "forumTopicId": 17726,
     "hashes": [
       "802cfbc386bb79b0889d7dd2b6abdc13"
+    ]
+  },
+  {
+    "title": "NBA Live 96",
+    "id": 39242,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9e71577a809bbef83abd02596cb00913"
     ]
   },
   {
@@ -12856,6 +14718,52 @@
     ]
   },
   {
+    "title": "NFL Quarterback Club",
+    "id": 39243,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3b16ccb118f4959886ab5cbc14041002"
+    ]
+  },
+  {
+    "title": "NFL Quarterback Club '96",
+    "id": 39244,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0e6d310f979c83bf1dfa01da803038d4"
+    ]
+  },
+  {
+    "title": "NFL Quarterback Club II",
+    "id": 39245,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6f898c606275dbe71ede0179574ad9f2",
+      "f35a1d453fa4287ffc6fc070fd11dc2e"
+    ]
+  },
+  {
     "title": "NHL 96",
     "id": 27405,
     "consoleId": 4,
@@ -12916,6 +14824,36 @@
     ]
   },
   {
+    "title": "Nihon Daihyou Team: Eikou no Eleven",
+    "id": 39246,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "256f34df36549fb877101d28a7b92688"
+    ]
+  },
+  {
+    "title": "Nikkan Berutomo Club",
+    "id": 39247,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d4bf4c5ebec2a496bb6ec062058158c6"
+    ]
+  },
+  {
     "title": "Ninja Boy",
     "id": 3628,
     "consoleId": 4,
@@ -12959,7 +14897,8 @@
     "hashes": [
       "13dd6801246da226b0c2db339df4a246",
       "7f896b5e5e27eda1b08251ebe581c885",
-      "e12c5c2897ed095f8d26c7578afddfda"
+      "e12c5c2897ed095f8d26c7578afddfda",
+      "94767764273919e23c91542de3af8aa3"
     ]
   },
   {
@@ -13008,11 +14947,26 @@
     ]
   },
   {
+    "title": "Nintama Rantarou GB",
+    "id": 39248,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a7032c0bbfe917790135acd338ec3d2f"
+    ]
+  },
+  {
     "title": "Nintama Rantarou GB: Eawase Challenge Puzzle",
     "id": 33589,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/132885.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13103,12 +15057,12 @@
     "id": 36562,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/166529.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 36562,
     "hashes": [
       "2bda57560f54fe854ea5d53b60bd22a8"
     ]
@@ -13195,7 +15149,7 @@
     "consoleName": "Game Boy",
     "imageIcon": "/Images/122416.png",
     "numAchievements": 19,
-    "numLeaderboards": 0,
+    "numLeaderboards": 1,
     "points": 435,
     "dateModified": "2022-12-23 12:53:21",
     "forumTopicId": 3960,
@@ -13209,14 +15163,29 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/058596.png",
-    "numAchievements": 14,
+    "numAchievements": 13,
     "numLeaderboards": 0,
-    "points": 65,
+    "points": 64,
     "dateModified": "2023-06-16 23:22:07",
     "forumTopicId": 2733,
     "hashes": [
       "1123060cb5177d576c191d774ebe403a",
       "f57101bf26e140991a4e2f50a968ce7c"
+    ]
+  },
+  {
+    "title": "Otogibanashi Taisen",
+    "id": 39249,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2a0465c954847a7dc00dbcf5d363cd16"
     ]
   },
   {
@@ -13247,6 +15216,21 @@
     "forumTopicId": 6211,
     "hashes": [
       "0b7cbe56d1cf6370e60699e553d091a1"
+    ]
+  },
+  {
+    "title": "Oyatsu Quiz Mogu Mogu Q",
+    "id": 39250,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "279022f2b918cbe8148b6f2c1a5f9acf"
     ]
   },
   {
@@ -13300,6 +15284,141 @@
     ]
   },
   {
+    "title": "Pachi-Slot Hisshou Guide GB",
+    "id": 39258,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "835d8f147210c87fd0b0cb8416adade0"
+    ]
+  },
+  {
+    "title": "Pachi-Slot Kids",
+    "id": 39259,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "dd3b8a8023d8eb0c9766d42f78be4fb1"
+    ]
+  },
+  {
+    "title": "Pachi-Slot Kids 2",
+    "id": 39260,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "629275bbcb97ef74b0a9138f70bd6cd7"
+    ]
+  },
+  {
+    "title": "Pachi-Slot Kids 3",
+    "id": 39261,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3164121570d96f879a1426df2826269d"
+    ]
+  },
+  {
+    "title": "Pachi-Slot World Cup '94",
+    "id": 39262,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c197d6afc51b6bcf616781a5c32708a4"
+    ]
+  },
+  {
+    "title": "Pachinko CR Daiku no Gen-san GB",
+    "id": 39251,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "dd807bce8ce4a54a6bf40ff653beeaf8"
+    ]
+  },
+  {
+    "title": "Pachinko Kaguya Hime",
+    "id": 39252,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "bbfbc7f8bf4bc6bc5f4b829b2e52d593"
+    ]
+  },
+  {
+    "title": "Pachinko Monogatari Gaiden",
+    "id": 39253,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "508f13c91c125dfc8ea0334d3bd9b2fd"
+    ]
+  },
+  {
+    "title": "Pachinko Saiyuuki",
+    "id": 39254,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4ab6bd9d417355938a5197941863d98f"
+    ]
+  },
+  {
     "title": "Pachinko Time",
     "id": 6856,
     "consoleId": 4,
@@ -13315,7 +15434,22 @@
     ]
   },
   {
-    "title": "Pachiokun 2",
+    "title": "Pachio-kun",
+    "id": 39256,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "de3860796170ee4ca80d302a5f024474"
+    ]
+  },
+  {
+    "title": "Pachio-kun 2",
     "id": 17006,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -13327,6 +15461,36 @@
     "forumTopicId": null,
     "hashes": [
       "ffed7cc94e45730f0acd41da998c6820"
+    ]
+  },
+  {
+    "title": "Pachio-kun 3",
+    "id": 39257,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "55cee72182f73704ac2240a971887210"
+    ]
+  },
+  {
+    "title": "Pachio-kun: Puzzle Castle",
+    "id": 39255,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4625fce9752df3666f19efd2a6f03748"
     ]
   },
   {
@@ -13372,6 +15536,21 @@
     "forumTopicId": 5509,
     "hashes": [
       "e0b6ff29d6f0fc5b7509b70cb7c0aca5"
+    ]
+  },
+  {
+    "title": "Panel no Ninja Kesamaru",
+    "id": 39263,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4ead57f6fb441fb86a78922f1288ee40"
     ]
   },
   {
@@ -13424,7 +15603,7 @@
     "id": 2437,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/005589.png",
+    "imageIcon": "/Images/124113.png",
     "numAchievements": 36,
     "numLeaderboards": 3,
     "points": 264,
@@ -13450,21 +15629,6 @@
     ]
   },
   {
-    "title": "Patlabor: The Mobile Police",
-    "id": 7535,
-    "consoleId": 4,
-    "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": 7799,
-    "hashes": [
-      "8bca6330273282546d0e74ad5c699590"
-    ]
-  },
-  {
     "title": "Peetan",
     "id": 3697,
     "consoleId": 4,
@@ -13477,6 +15641,21 @@
     "forumTopicId": null,
     "hashes": [
       "1a9c3966c0c2d17c1d67a0a49409db29"
+    ]
+  },
+  {
+    "title": "Peke to Poko no Daruman Busters",
+    "id": 39264,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b86be9c65c1ba0db48d6eb8e0770926d"
     ]
   },
   {
@@ -13514,7 +15693,7 @@
     "id": 13416,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171259.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13525,15 +15704,45 @@
     ]
   },
   {
+    "title": "PGA European Tour",
+    "id": 39266,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "248dac256ccd86a224e7b28d86fa8bde"
+    ]
+  },
+  {
+    "title": "PGA Tour 96",
+    "id": 39265,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0d1406d83d25d417b8de92be3f302eba"
+    ]
+  },
+  {
     "title": "Picross 2",
     "id": 6621,
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/119585.png",
-    "numAchievements": 32,
+    "numAchievements": 50,
     "numLeaderboards": 0,
-    "points": 132,
-    "dateModified": "2025-01-19 15:04:46",
+    "points": 437,
+    "dateModified": "2026-08-28 18:26:01",
     "forumTopicId": 2753,
     "hashes": [
       "142d1f9f4b868780824cca20010ad4d8",
@@ -13625,7 +15834,7 @@
     "numAchievements": 18,
     "numLeaderboards": 2,
     "points": 120,
-    "dateModified": "2021-06-12 00:52:44",
+    "dateModified": "2026-02-27 17:22:06",
     "forumTopicId": 2523,
     "hashes": [
       "113d8f894df6b8c3641b2ba1fe60c250"
@@ -13655,7 +15864,7 @@
     "numAchievements": 20,
     "numLeaderboards": 0,
     "points": 132,
-    "dateModified": "2026-01-18 05:45:39",
+    "dateModified": "2026-03-23 17:45:33",
     "forumTopicId": 2990,
     "hashes": [
       "37f2e18c9c015c6578ef3dd404dafe26",
@@ -13714,13 +15923,43 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/108163.png",
+    "numAchievements": 31,
+    "numLeaderboards": 0,
+    "points": 165,
+    "dateModified": "2026-03-24 13:10:50",
+    "forumTopicId": 35070,
+    "hashes": [
+      "966cc6df20d8c5d42f690f28bbcc8caa"
+    ]
+  },
+  {
+    "title": "Pocket Bass Fishing",
+    "id": 39267,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "966cc6df20d8c5d42f690f28bbcc8caa"
+      "e32f759ca399650f8a35535d0d815c23"
+    ]
+  },
+  {
+    "title": "Pocket Battle",
+    "id": 39268,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "ff22733a091e9d32596fbff8331153c6"
     ]
   },
   {
@@ -13740,6 +15979,21 @@
     ]
   },
   {
+    "title": "Pocket Densha",
+    "id": 39269,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e764267d68869ae2e7d6fdb37bb76f45"
+    ]
+  },
+  {
     "title": "Pocket Family GB",
     "id": 36799,
     "consoleId": 4,
@@ -13752,6 +16006,21 @@
     "forumTopicId": null,
     "hashes": [
       "80644b75f16dc41b5b474807fa2fa765"
+    ]
+  },
+  {
+    "title": "Pocket Golf",
+    "id": 39270,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0efe8e1f415ca008202be92566efdf75"
     ]
   },
   {
@@ -13770,6 +16039,21 @@
     ]
   },
   {
+    "title": "Pocket Kyoro-chan",
+    "id": 39271,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9c189413f62b92172b0bb95e81731465"
+    ]
+  },
+  {
     "title": "Pocket Love",
     "id": 2433,
     "consoleId": 4,
@@ -13785,15 +16069,45 @@
     ]
   },
   {
+    "title": "Pocket Love 2",
+    "id": 39272,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "712b4b22dc5674e33c68bf0001af8b34"
+    ]
+  },
+  {
+    "title": "Pocket Mahjong",
+    "id": 39273,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9b7768644978e51e316841b57da510f0"
+    ]
+  },
+  {
     "title": "Pocket Monsters Ao",
     "id": 16371,
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/089874.png",
-    "numAchievements": 0,
+    "numAchievements": 67,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 546,
+    "dateModified": "2026-11-25 04:06:45",
     "forumTopicId": 31702,
     "hashes": [
       "c1adf0a77809ac91d905a4828888a2f0"
@@ -13834,7 +16148,7 @@
     "id": 5214,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/107758.png",
+    "imageIcon": "/Images/126550.png",
     "numAchievements": 147,
     "numLeaderboards": 0,
     "points": 875,
@@ -13846,7 +16160,7 @@
     ]
   },
   {
-    "title": "Pocket Puyo Puyo 2",
+    "title": "Pocket Puyo Puyo Tsuu",
     "id": 5627,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -13859,6 +16173,21 @@
     "hashes": [
       "296cb17655e184bb65c1cd2a3bc68d8a",
       "8abc199792edadfc3f42822b33c912d8"
+    ]
+  },
+  {
+    "title": "Pocket Shougi",
+    "id": 39274,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f3c6246db6dd47701435e0ede493b975"
     ]
   },
   {
@@ -13881,15 +16210,16 @@
     "id": 586,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/117108.png",
+    "imageIcon": "/Images/126547.png",
     "numAchievements": 90,
-    "numLeaderboards": 1,
+    "numLeaderboards": 3,
     "points": 678,
-    "dateModified": "2025-11-23 20:19:51",
+    "dateModified": "2026-03-17 01:58:13",
     "forumTopicId": 229,
     "hashes": [
       "50927e843568814f7ed45ec4f944bd8b",
-      "cbfa8ac9c2181eeca72ae2c8e6019f88"
+      "cbfa8ac9c2181eeca72ae2c8e6019f88",
+      "3fb4187d46d4ca2028cf3a00d286c35f"
     ]
   },
   {
@@ -13897,11 +16227,11 @@
     "id": 29295,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/107760.png",
+    "imageIcon": "/Images/148039.png",
     "numAchievements": 133,
-    "numLeaderboards": 0,
+    "numLeaderboards": 2,
     "points": 294,
-    "dateModified": "2025-11-09 21:54:37",
+    "dateModified": "2026-03-21 20:12:50",
     "forumTopicId": 26135,
     "hashes": [
       "4af8f86a951858ead007e4c6f0202f56"
@@ -13912,11 +16242,11 @@
     "id": 724,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/117113.png",
-    "numAchievements": 91,
-    "numLeaderboards": 3,
-    "points": 755,
-    "dateModified": "2025-12-27 22:56:25",
+    "imageIcon": "/Images/149658.png",
+    "numAchievements": 93,
+    "numLeaderboards": 5,
+    "points": 745,
+    "dateModified": "2026-06-24 19:40:21",
     "forumTopicId": 10557,
     "hashes": [
       "3132056c8f17e4088b95e4264ca59575",
@@ -13928,9 +16258,9 @@
     "id": 16084,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/107759.png",
+    "imageIcon": "/Images/148038.png",
     "numAchievements": 133,
-    "numLeaderboards": 10,
+    "numLeaderboards": 12,
     "points": 307,
     "dateModified": "2025-05-24 14:08:49",
     "forumTopicId": 13636,
@@ -13939,14 +16269,14 @@
     ]
   },
   {
-    "title": "Pokémon Red Version | Pokémon Blue Version [Subset - Bonus]",
+    "title": "Pokémon Red Version | Pokémon Blue Version [Subset - Glitch Showcase]",
     "id": 11632,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/111486.png",
-    "numAchievements": 17,
+    "imageIcon": "/Images/149659.png",
+    "numAchievements": 8,
     "numLeaderboards": 0,
-    "points": 151,
+    "points": 86,
     "dateModified": "2024-12-26 04:43:01",
     "forumTopicId": 6082,
     "hashes": [
@@ -13961,11 +16291,11 @@
     "id": 723,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/105480.png",
+    "imageIcon": "/Images/126549.png",
     "numAchievements": 76,
-    "numLeaderboards": 2,
+    "numLeaderboards": 4,
     "points": 458,
-    "dateModified": "2025-11-21 23:00:19",
+    "dateModified": "2026-03-04 21:04:22",
     "forumTopicId": 420,
     "hashes": [
       "d9290db87b1f0a23b89f99ee4469e34b",
@@ -13992,18 +16322,33 @@
     "id": 22851,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/107667.png",
+    "imageIcon": "/Images/148040.png",
     "numAchievements": 138,
-    "numLeaderboards": 0,
+    "numLeaderboards": 2,
     "points": 210,
-    "dateModified": "2026-01-18 04:37:21",
+    "dateModified": "2026-03-07 03:28:49",
     "forumTopicId": 20705,
     "hashes": [
       "40a092bba9fc23b42781718ea5143b39"
     ]
   },
   {
-    "title": "Ponta to Hinako no Chindouchuu - Yuutou Hen",
+    "title": "Pokonyan!: Yume no Daibouken",
+    "id": 39275,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "16d86ec93f9aad85edcec7e6db18b435"
+    ]
+  },
+  {
+    "title": "Ponta to Hinako no Chindouchuu: Yuutou Hen",
     "id": 7925,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -14076,6 +16421,22 @@
     "forumTopicId": 7798,
     "hashes": [
       "3c8dfc25fd8d2691cfe1cb2c375e097c"
+    ]
+  },
+  {
+    "title": "Power Pro GB",
+    "id": 39276,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f213c0040e067cfae27c3fe90143b7c3",
+      "7bd22f707c9264fa6c94c0248576167d"
     ]
   },
   {
@@ -14152,6 +16513,21 @@
     "forumTopicId": 5219,
     "hashes": [
       "80034da43f35307291714ae2553d9ddf"
+    ]
+  },
+  {
+    "title": "Pro Mahjong Kiwame GB",
+    "id": 39277,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "052bd7a432452c0e811d1ea8bb6d9b21"
     ]
   },
   {
@@ -14232,6 +16608,21 @@
     ]
   },
   {
+    "title": "Puzzle Nintama Rantarou GB",
+    "id": 39278,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "073e6a0f2fdae655760aaf6db81da3b2"
+    ]
+  },
+  {
     "title": "Puzznic",
     "id": 7458,
     "consoleId": 4,
@@ -14251,7 +16642,7 @@
     "id": 7293,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130525.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14323,6 +16714,36 @@
     ]
   },
   {
+    "title": "Quiz Nihon Mukashibanashi: Athena no Hatena",
+    "id": 39279,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "65ef3652202749d5d281c9c9641e0e19"
+    ]
+  },
+  {
+    "title": "Quiz Sekai wa Show by Shoubai!!",
+    "id": 39280,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6064c32bcf58c67966231e0ecbc76bfd"
+    ]
+  },
+  {
     "title": "R-Type",
     "id": 7009,
     "consoleId": 4,
@@ -14366,6 +16787,22 @@
     "forumTopicId": null,
     "hashes": [
       "4e4d51039cce43b11f51191dc7a6bcd9"
+    ]
+  },
+  {
+    "title": "Race Drivin'",
+    "id": 38112,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "74d409740ce00448d42b25ebb31e7bcd",
+      "9f53c54e829ecdbd15baa3faafebb25e"
     ]
   },
   {
@@ -14429,7 +16866,7 @@
     ]
   },
   {
-    "title": "Ranma ½ Kakugeki Mondou!!",
+    "title": "Ranma ½",
     "id": 7399,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -14444,7 +16881,7 @@
     ]
   },
   {
-    "title": "Ranma ½: Kakugeki!!",
+    "title": "Ranma ½: Kakugeki Mondou!!",
     "id": 7457,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -14459,7 +16896,7 @@
     ]
   },
   {
-    "title": "Ranma ½: Part 2",
+    "title": "Ranma ½: Netsuretsu Kakutou Hen",
     "id": 7400,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -14504,6 +16941,21 @@
     ]
   },
   {
+    "title": "Rentaiou",
+    "id": 39281,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a580ee4e1fc4dde0d3b8c11b62a4d77b"
+    ]
+  },
+  {
     "title": "Reservoir Rat",
     "id": 36678,
     "consoleId": 4,
@@ -14516,6 +16968,22 @@
     "forumTopicId": null,
     "hashes": [
       "fee2cfb63e4491e395b6f3438c48aca2"
+    ]
+  },
+  {
+    "title": "Riddick Bowe Boxing",
+    "id": 39282,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f72ba137f679bde064e2e4e644c69b22",
+      "7fc2dadd7ae98064febaa30a0d35112f"
     ]
   },
   {
@@ -14618,7 +17086,7 @@
     "id": 7235,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/145154.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14627,6 +17095,36 @@
     "hashes": [
       "0e82b5210966e9eb53d5b7ef906a0f40",
       "c515cc92427ea1148c1d6274f803b07a"
+    ]
+  },
+  {
+    "title": "Robot Ponkots: Sun Version - Comic Bom Bom Special Version",
+    "id": 39283,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "47a5ddf39068d624743455c0c64571d4"
+    ]
+  },
+  {
+    "title": "Rock'n! Monster!!",
+    "id": 39284,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "fc89ae96c911ba84a5539bcc180f8f79"
     ]
   },
   {
@@ -14724,7 +17222,7 @@
     "id": 15494,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128589.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14780,6 +17278,21 @@
     ]
   },
   {
+    "title": "Sangokushi: Game Boy Ban",
+    "id": 39285,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "85082bcbda4febf4e9e05fa0679940b4"
+    ]
+  },
+  {
     "title": "Sanrio Carnival",
     "id": 4104,
     "consoleId": 4,
@@ -14810,6 +17323,22 @@
     ]
   },
   {
+    "title": "Sanrio Uranai Party",
+    "id": 39286,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9fa5ce9c87d949dfbd5d8ff46ece63eb",
+      "442c13b1747376782d1dae3f8877f94d"
+    ]
+  },
+  {
     "title": "Scotland Yard",
     "id": 7717,
     "consoleId": 4,
@@ -14829,7 +17358,7 @@
     "id": 7614,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128527.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14844,7 +17373,7 @@
     "id": 7166,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128503.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14852,6 +17381,36 @@
     "forumTopicId": null,
     "hashes": [
       "e5b64d0f6d48d325a3235109fc12fb12"
+    ]
+  },
+  {
+    "title": "SD Hiryuu no Ken Gaiden",
+    "id": 39287,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "eb23450a50f1eeff27b33c988f2d779e"
+    ]
+  },
+  {
+    "title": "SD Hiryuu no Ken Gaiden 2",
+    "id": 39288,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "00378c0ae45e106454346d4874c0e041"
     ]
   },
   {
@@ -14867,6 +17426,36 @@
     "forumTopicId": 843,
     "hashes": [
       "4ea04ab8fcea4c41f26e44bb4f50d73e"
+    ]
+  },
+  {
+    "title": "SD Sengokuden 2: Tenka Touitsu Hen",
+    "id": 38454,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/128511.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "27b8724d17aaba0ffb4d3b8d79cde2ac"
+    ]
+  },
+  {
+    "title": "SD Sengokuden 3: Chijou Saikyou Hen",
+    "id": 38455,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/128515.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9832ab77352fd51d2c38fb6c75d1c4a4"
     ]
   },
   {
@@ -14902,8 +17491,8 @@
     ]
   },
   {
-    "title": "Serpent",
-    "id": 2562,
+    "title": "Sensible Soccer: European Champions",
+    "id": 39289,
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/000001.png",
@@ -14911,9 +17500,25 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3ae8eceb23913aeb1a655da481541a6b"
+    ]
+  },
+  {
+    "title": "Serpent",
+    "id": 2562,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/154488.png",
+    "numAchievements": 21,
+    "numLeaderboards": 8,
+    "points": 183,
+    "dateModified": "2026-08-09 22:40:51",
     "forumTopicId": 7779,
     "hashes": [
-      "ed999967209a4cbcaa844b8a84e09ea9"
+      "ed999967209a4cbcaa844b8a84e09ea9",
+      "73377222a76829e02c9a32b569862bde"
     ]
   },
   {
@@ -14929,6 +17534,21 @@
     "forumTopicId": 13202,
     "hashes": [
       "d11777331e12f55ae4bab2f6e0bda918"
+    ]
+  },
+  {
+    "title": "Shanghai Pocket",
+    "id": 39290,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c042681adbbe175b354d0abee3413219"
     ]
   },
   {
@@ -14962,7 +17582,82 @@
     ]
   },
   {
-    "title": "Shisenshou - Match-Mania",
+    "title": "Shin Keiba Kizoku Pocket Jockey",
+    "id": 39291,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "254554a4412d0fba81c2ece8e094d30f"
+    ]
+  },
+  {
+    "title": "Shin Nihon Pro Wrestling: Toukon Sanjuushi",
+    "id": 39292,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "037fcc5f7d7750b9dfd1c8946b64cf4f"
+    ]
+  },
+  {
+    "title": "Shin SD Gundam Gaiden: Knight Gundam Monogatari",
+    "id": 38457,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/128523.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "70436283ac6d8b8ab84f256134159ab9"
+    ]
+  },
+  {
+    "title": "Shinseiki GPX Cyber Formula",
+    "id": 39295,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0a7c71ce47cdc63550934037541019a6"
+    ]
+  },
+  {
+    "title": "Shippuu! Iron Leaguer",
+    "id": 38080,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1107c6ec10eba471045548919e7c114e"
+    ]
+  },
+  {
+    "title": "Shisenshou: Match-Mania",
     "id": 7349,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -14989,6 +17684,37 @@
     "forumTopicId": null,
     "hashes": [
       "09ab7a431e216c65a0cfd9ae2f558a2e"
+    ]
+  },
+  {
+    "title": "Shougi Saikyou",
+    "id": 39296,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "df91ed711fb8553d034d4952c666b3c6",
+      "f07094cb4398c3670d1da2f704895b95"
+    ]
+  },
+  {
+    "title": "Shounen Ashibe: Yuuenchi Panic",
+    "id": 39297,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4e6788188fd7e6bab9b6974b308a38eb"
     ]
   },
   {
@@ -15050,6 +17776,36 @@
     "forumTopicId": null,
     "hashes": [
       "f8d92a05c7be07964824830e9ce3ff30"
+    ]
+  },
+  {
+    "title": "Slam Dunk 2: Zenkoku e no Tip Off",
+    "id": 39172,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4c76f3947ec093275c65eb3932678712"
+    ]
+  },
+  {
+    "title": "Slam Dunk: Gakeppuchi no Kesshou League",
+    "id": 39171,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/164761.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e96273c4d399f1a9de58702aed110b4a"
     ]
   },
   {
@@ -15153,7 +17909,7 @@
     "numAchievements": 22,
     "numLeaderboards": 0,
     "points": 196,
-    "dateModified": "2023-08-18 04:00:12",
+    "dateModified": "2026-03-30 20:56:26",
     "forumTopicId": 4103,
     "hashes": [
       "83bed4ebefeece45748258fd2ef105b3"
@@ -15179,7 +17935,7 @@
     "id": 6912,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/047678.png",
+    "imageIcon": "/Images/124269.png",
     "numAchievements": 13,
     "numLeaderboards": 0,
     "points": 162,
@@ -15290,10 +18046,10 @@
     "consoleName": "Game Boy",
     "imageIcon": "/Images/085202.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 1,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-25 16:59:24",
+    "forumTopicId": 38136,
     "hashes": [
       "8833ae0fd3b4c47b8249a12708c98a98"
     ]
@@ -15318,12 +18074,12 @@
     "id": 36563,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/172618.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-28 09:58:12",
+    "forumTopicId": 38545,
     "hashes": [
       "5aa012cf540a5267d6adea6659764441"
     ]
@@ -15341,6 +18097,51 @@
     "forumTopicId": null,
     "hashes": [
       "9ecb13a68c8c58d90dd15157440d5b10"
+    ]
+  },
+  {
+    "title": "Sports Illustrated for Kids: The Ultimate Triple Dare!",
+    "id": 39299,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6e20cfac9f66ab55bfb5e7524ef4c144"
+    ]
+  },
+  {
+    "title": "Sports Illustrated: Championship Football & Baseball",
+    "id": 39298,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "56c494cd7737f51ee2c3aeb50406e51a"
+    ]
+  },
+  {
+    "title": "Sports Illustrated: Golf Classic",
+    "id": 39069,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "531a63f17ebd140ed15b382c0c13eebb"
     ]
   },
   {
@@ -15405,7 +18206,7 @@
     ]
   },
   {
-    "title": "Square Deal: The Game of Two Dimensional Poker | Cadillac II",
+    "title": "Square Deal: The Game of Two-Dimensional Poker",
     "id": 8789,
     "consoleId": 4,
     "consoleName": "Game Boy",
@@ -15416,7 +18217,23 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "679555396bce8beab58d4b79acb966bf"
+      "679555396bce8beab58d4b79acb966bf",
+      "c9ce9d01b622efce61cd4f002c628203"
+    ]
+  },
+  {
+    "title": "Star Sweep",
+    "id": 39300,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "05c256d964e31bd02a23f27e812cfd78"
     ]
   },
   {
@@ -15469,12 +18286,12 @@
     "id": 8327,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/126863.png",
+    "numAchievements": 17,
+    "numLeaderboards": 1,
+    "points": 125,
+    "dateModified": "2026-04-15 18:28:08",
+    "forumTopicId": 35280,
     "hashes": [
       "63098fde8f2dcb977c9a8f0389e0d033"
     ]
@@ -15601,6 +18418,21 @@
     ]
   },
   {
+    "title": "Super B-Daman: Fighting Phoenix",
+    "id": 39301,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c6adf7c0b2a3ea59fa6e59bcf7f1dc4a"
+    ]
+  },
+  {
     "title": "Super Battletank",
     "id": 5739,
     "consoleId": 4,
@@ -15646,6 +18478,36 @@
     ]
   },
   {
+    "title": "Super Black Bass Pocket 2",
+    "id": 39302,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d2cfe884e32423402fb7c71e319cf4ed"
+    ]
+  },
+  {
+    "title": "Super Breakout",
+    "id": 39303,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c216547ff3fc2794bb6eab9c84032bea"
+    ]
+  },
+  {
     "title": "Super Chase H.Q.",
     "id": 10105,
     "consoleId": 4,
@@ -15661,6 +18523,21 @@
     ]
   },
   {
+    "title": "Super Chinese Fighter GB",
+    "id": 39304,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7178b4386827602226f40f2cd264e322"
+    ]
+  },
+  {
     "title": "Super Chinese Land 1.2.3.Dash",
     "id": 2580,
     "consoleId": 4,
@@ -15673,6 +18550,21 @@
     "forumTopicId": null,
     "hashes": [
       "8bea8cf270169a042bdae88f694c90b4"
+    ]
+  },
+  {
+    "title": "Super Chinese Land 3",
+    "id": 39305,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "095cfb0c56a564bc13239787b01c525d"
     ]
   },
   {
@@ -15726,11 +18618,11 @@
     "id": 504,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/078873.png",
+    "imageIcon": "/Images/143292.png",
     "numAchievements": 34,
     "numLeaderboards": 2,
     "points": 333,
-    "dateModified": "2023-08-07 21:39:51",
+    "dateModified": "2026-03-15 22:25:25",
     "forumTopicId": 111,
     "hashes": [
       "b259feb41811c7e4e1dc200167985c84",
@@ -15744,7 +18636,7 @@
     "id": 7596,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/105677.png",
+    "imageIcon": "/Images/143293.png",
     "numAchievements": 33,
     "numLeaderboards": 0,
     "points": 845,
@@ -15760,11 +18652,11 @@
     "id": 540,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/115135.png",
+    "imageIcon": "/Images/129214.png",
     "numAchievements": 28,
     "numLeaderboards": 33,
     "points": 302,
-    "dateModified": "2025-08-11 05:19:34",
+    "dateModified": "2026-04-13 15:23:11",
     "forumTopicId": 546,
     "hashes": [
       "1d2c316f9f32727261328c7a49b22e2c",
@@ -15823,6 +18715,21 @@
     ]
   },
   {
+    "title": "Super Pachinko Taisen",
+    "id": 39306,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "93bd30dc9a63696dc8a07f0353566fe7"
+    ]
+  },
+  {
     "title": "Super R.C. Pro-Am",
     "id": 4917,
     "consoleId": 4,
@@ -15873,14 +18780,44 @@
     "id": 5548,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/077844.png",
+    "imageIcon": "/Images/156821.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2026-10-23 04:33:40",
+    "forumTopicId": 37700,
+    "hashes": [
+      "55945a517d1e89003003d51c7ec938be"
+    ]
+  },
+  {
+    "title": "Super Street Basketball",
+    "id": 39307,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": 3828,
+    "forumTopicId": null,
     "hashes": [
-      "55945a517d1e89003003d51c7ec938be"
+      "b8ea135492ac908dda8bb695ffbbc813"
+    ]
+  },
+  {
+    "title": "Super Street Basketball 2",
+    "id": 39308,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d0a4d58a42b46b891d1c92d6af37f934"
     ]
   },
   {
@@ -15899,6 +18836,21 @@
     ]
   },
   {
+    "title": "Suzuki Aguri no F-1 Super Driving",
+    "id": 39309,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "adf6023f4bfc67cbbf09a42f0d0ce27a"
+    ]
+  },
+  {
     "title": "Swamp Thing",
     "id": 1399,
     "consoleId": 4,
@@ -15914,11 +18866,11 @@
     ]
   },
   {
-    "title": "T2 - The Arcade Game",
+    "title": "T2: The Arcade Game",
     "id": 13178,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/147947.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -15956,6 +18908,36 @@
     "forumTopicId": 13091,
     "hashes": [
       "cac94925bf098982d31f7c9a2c296d25"
+    ]
+  },
+  {
+    "title": "Taiyou no Tenshi Marlowe: Ohanabatake wa Dai-panic",
+    "id": 39310,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "022fd2b0cbaac8c7551a7db1cc861f5b"
+    ]
+  },
+  {
+    "title": "Taiyou no Yuusha: Fighbird GB",
+    "id": 39311,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5bd352e85f75a8314e4dce538cb956c6"
     ]
   },
   {
@@ -16011,9 +18993,9 @@
     "consoleName": "Game Boy",
     "imageIcon": "/Images/101768.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 24,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-08-03 15:04:47",
     "forumTopicId": 7793,
     "hashes": [
       "46972f66b5c73b6b19fe21077b195669"
@@ -16084,7 +19066,7 @@
     "id": 5203,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/078305.png",
+    "imageIcon": "/Images/173009.png",
     "numAchievements": 22,
     "numLeaderboards": 1,
     "points": 245,
@@ -16161,7 +19143,7 @@
     "id": 5293,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/043748.png",
+    "imageIcon": "/Images/162214.png",
     "numAchievements": 9,
     "numLeaderboards": 0,
     "points": 120,
@@ -16172,18 +19154,34 @@
     ]
   },
   {
-    "title": "Terminator 2 - Judgment Day",
+    "title": "Terminator 2: Judgment Day",
     "id": 2574,
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/101975.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2024-11-17 16:08:52",
+    "numAchievements": 16,
+    "numLeaderboards": 2,
+    "points": 100,
+    "dateModified": "2026-10-30 08:25:12",
     "forumTopicId": 27685,
     "hashes": [
       "133ae23114bf442fef6acccd1b8e187a"
+    ]
+  },
+  {
+    "title": "Tesserae",
+    "id": 39312,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "95517367dd10f6476bcb39a2329ef55a",
+      "08b5ea1083e8e62b5bf7a75823fe5b33"
     ]
   },
   {
@@ -16210,9 +19208,9 @@
     "consoleName": "Game Boy",
     "imageIcon": "/Images/112264.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 3,
     "points": 0,
-    "dateModified": "2025-05-22 20:04:13",
+    "dateModified": null,
     "forumTopicId": 30898,
     "hashes": [
       "9ddc6f4f0dc369008cbd2ac4ec561e75"
@@ -16257,7 +19255,7 @@
     "imageIcon": "/Images/098373.png",
     "numAchievements": 33,
     "numLeaderboards": 7,
-    "points": 360,
+    "points": 370,
     "dateModified": "2024-06-11 20:07:24",
     "forumTopicId": 12467,
     "hashes": [
@@ -16591,12 +19589,12 @@
     "id": 2462,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/149316.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 21,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-07-25 16:11:12",
+    "forumTopicId": 36816,
     "hashes": [
       "c21058af21efc29413797f0a2c532e16"
     ]
@@ -16621,7 +19619,7 @@
     "id": 18445,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/150897.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -16652,10 +19650,10 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/105114.png",
-    "numAchievements": 30,
-    "numLeaderboards": 1,
-    "points": 297,
-    "dateModified": "2025-01-19 15:46:08",
+    "numAchievements": 52,
+    "numLeaderboards": 10,
+    "points": 476,
+    "dateModified": "2026-10-28 23:52:15",
     "forumTopicId": 189,
     "hashes": [
       "5bc0913d533000522c7c9cac1ef6f97f",
@@ -16684,7 +19682,7 @@
     "id": 6484,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/043929.png",
+    "imageIcon": "/Images/126257.png",
     "numAchievements": 33,
     "numLeaderboards": 0,
     "points": 229,
@@ -16700,7 +19698,7 @@
     "id": 7456,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/048075.png",
+    "imageIcon": "/Images/126258.png",
     "numAchievements": 15,
     "numLeaderboards": 0,
     "points": 245,
@@ -16807,13 +19805,43 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/121855.png",
-    "numAchievements": 0,
+    "numAchievements": 22,
     "numLeaderboards": 1,
-    "points": 0,
-    "dateModified": "2025-12-23 19:38:52",
+    "points": 175,
+    "dateModified": "2026-03-01 15:24:19",
     "forumTopicId": 1917,
     "hashes": [
       "d29cc1b6fe7709a6d16f00c779499de2"
+    ]
+  },
+  {
+    "title": "The Shinri Game",
+    "id": 39294,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "46853483281d6b04cf94eb541480f8e3"
+    ]
+  },
+  {
+    "title": "The Shinri Game 2: Oosaka Hen",
+    "id": 39293,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b050def2aa2280ee666d23c3a688f438"
     ]
   },
   {
@@ -16954,6 +19982,21 @@
     ]
   },
   {
+    "title": "Thunderbirds",
+    "id": 39176,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6949e7e7307b0885898e5330e8a7e9cc"
+    ]
+  },
+  {
     "title": "Tintin in Tibet",
     "id": 6263,
     "consoleId": 4,
@@ -17046,8 +20089,8 @@
     ]
   },
   {
-    "title": "Titus the Fox: To Marrakech and Back",
-    "id": 3666,
+    "title": "Tip Off",
+    "id": 39313,
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/000001.png",
@@ -17057,7 +20100,53 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
+      "a617ca41254cc6df7b82fa18e411010d",
+      "f97902058640f3700b5acff422969ba3"
+    ]
+  },
+  {
+    "title": "Titus the Fox: To Marrakech and Back",
+    "id": 3666,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/130969.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
       "63811bc7f768c0de33fb2c4c702e9533"
+    ]
+  },
+  {
+    "title": "Tokio Senki: Eiyuu Retsuden",
+    "id": 39314,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "eecf87a2c5dbf9f8d2af9976b0f01f4e"
+    ]
+  },
+  {
+    "title": "Tokoro's Mahjong Jr.",
+    "id": 39315,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9e6e3cc5a71ee19204028f13feae395a"
     ]
   },
   {
@@ -17181,6 +20270,21 @@
     ]
   },
   {
+    "title": "Tottemo! Lucky Man: Lucky Cookie Minna Daisuki!!",
+    "id": 39316,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3208775b434d8228d1bf950b91a39e70"
+    ]
+  },
+  {
     "title": "Toxic Crusaders",
     "id": 6511,
     "consoleId": 4,
@@ -17281,7 +20385,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37479,
     "hashes": [
       "c013958fa8447be55f1e037ed4a1a9f9"
     ]
@@ -17314,6 +20418,96 @@
     "forumTopicId": null,
     "hashes": [
       "ef6f92c23b5d2be7db647b7d6152ec13"
+    ]
+  },
+  {
+    "title": "Trump Collection GB",
+    "id": 39317,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e2133fc6f1d81ce8aa1c955c616dd1fe"
+    ]
+  },
+  {
+    "title": "Tsumego Series 1: Fujisawa Hideyuki Meiyo Kisei",
+    "id": 39318,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e01b48974b0dcd4b7de479ac4d3d207c"
+    ]
+  },
+  {
+    "title": "Tsumeshougi: Hyakuban Shoubu",
+    "id": 39319,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "fe739c4bfdf652af8d09ed778c429480"
+    ]
+  },
+  {
+    "title": "Tsumeshougi: Kanki Godan",
+    "id": 39320,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f44bd95417b6a3d229282b0f5fb9bd53"
+    ]
+  },
+  {
+    "title": "Tsumeshougi: Mondai Teikyou Shougi Sekai",
+    "id": 39321,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1dd179d971829c8a9ca55100390a26f5"
+    ]
+  },
+  {
+    "title": "Tsuri Sensei",
+    "id": 39322,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "cbe4df9625a9145d00426f0e92e162f9"
     ]
   },
   {
@@ -17351,11 +20545,11 @@
     "id": 13955,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/124435.png",
+    "numAchievements": 41,
+    "numLeaderboards": 1,
+    "points": 272,
+    "dateModified": "2026-06-20 18:29:44",
     "forumTopicId": 8289,
     "hashes": [
       "fe68b048f7f77454f73ddef30c16316f"
@@ -17377,6 +20571,36 @@
     ]
   },
   {
+    "title": "TV Champion",
+    "id": 39323,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "de0ff9f3ad6c9dfd3f83f18e5a931a77"
+    ]
+  },
+  {
+    "title": "Twin",
+    "id": 39324,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1fcbb5903a90fb4875fdf2fc128f0d7f"
+    ]
+  },
+  {
     "title": "TwinBee Da!!",
     "id": 7630,
     "consoleId": 4,
@@ -17389,6 +20613,21 @@
     "forumTopicId": null,
     "hashes": [
       "0325e6464931dce2a777635e71eee877"
+    ]
+  },
+  {
+    "title": "Uchiiwai: Kyoudaijingi no Puzzle Game",
+    "id": 41156,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "eb43c1df87041d6b82e789a2b46927be"
     ]
   },
   {
@@ -17426,7 +20665,7 @@
     "id": 7448,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/038802.png",
+    "imageIcon": "/Images/139003.png",
     "numAchievements": 28,
     "numLeaderboards": 0,
     "points": 245,
@@ -17441,11 +20680,11 @@
     "id": 18577,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/053326.png",
+    "imageIcon": "/Images/137933.png",
     "numAchievements": 55,
     "numLeaderboards": 0,
     "points": 320,
-    "dateModified": "2023-09-25 01:50:45",
+    "dateModified": "2026-04-10 13:23:13",
     "forumTopicId": 15374,
     "hashes": [
       "15cd267d7805fe9f1769e9644a9cec2e"
@@ -17456,7 +20695,7 @@
     "id": 36564,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124590.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -17539,9 +20778,24 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 36007,
     "hashes": [
       "27a131651700b396d593af89e625325f"
+    ]
+  },
+  {
+    "title": "Un Indien dans la Ville",
+    "id": 38142,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1d2fed99f9f478f404f161940e53cea6"
     ]
   },
   {
@@ -17550,13 +20804,14 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/064825.png",
-    "numAchievements": 27,
+    "numAchievements": 26,
     "numLeaderboards": 0,
-    "points": 295,
+    "points": 270,
     "dateModified": "2021-01-26 01:05:13",
     "forumTopicId": 2275,
     "hashes": [
-      "5294a5fed7e88a6f76707979c83017d6"
+      "5294a5fed7e88a6f76707979c83017d6",
+      "cdfe58c81471d5b126d0cf7b20fd68b1"
     ]
   },
   {
@@ -17609,7 +20864,7 @@
     "id": 4696,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129096.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -17731,9 +20986,9 @@
     "consoleId": 4,
     "consoleName": "Game Boy",
     "imageIcon": "/Images/110817.png",
-    "numAchievements": 20,
+    "numAchievements": 19,
     "numLeaderboards": 0,
-    "points": 325,
+    "points": 315,
     "dateModified": "2021-04-18 21:39:45",
     "forumTopicId": 609,
     "hashes": [
@@ -17816,22 +21071,18 @@
     ]
   },
   {
-    "title": "We're Back! A Dinosaur's Story | Agro Soar | Baby T-Rex | Edd the Duck | Bamse",
-    "id": 4089,
+    "title": "Wedding Peach: Jamapii Panic",
+    "id": 38362,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/043338.png",
-    "numAchievements": 42,
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
     "numLeaderboards": 0,
-    "points": 370,
-    "dateModified": "2021-04-20 09:05:19",
-    "forumTopicId": 1742,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
     "hashes": [
-      "1d63b86c857ea92d23ca6d261cfeec68",
-      "b9df0bb1f84333a1e5ab4af563525cdc",
-      "c0d8ed063b30614c71d15d4d0ff08ffe",
-      "c7697c8db218bcb35aa37d43e4278376",
-      "c8bab3886324f6aec60b65d8584453a1"
+      "1cb08c8447160f9757d1a48331fb05a2"
     ]
   },
   {
@@ -17869,7 +21120,7 @@
     "id": 6518,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/060971.png",
+    "imageIcon": "/Images/151764.png",
     "numAchievements": 12,
     "numLeaderboards": 1,
     "points": 60,
@@ -17897,34 +21148,33 @@
     ]
   },
   {
-    "title": "Wizardry Gaiden 1: Suffering of the Queen",
-    "id": 5464,
+    "title": "Winner's Horse",
+    "id": 39325,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/080611.png",
-    "numAchievements": 32,
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
     "numLeaderboards": 0,
-    "points": 522,
-    "dateModified": "2025-05-15 02:37:14",
-    "forumTopicId": 22901,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
     "hashes": [
-      "14d6a5e430452dca394bd3e641dc327b"
+      "c8d156a2d4f38f56ec3aa9e405e540b3"
     ]
   },
   {
-    "title": "Wizardry Gaiden 2: Curse of the Ancient Emperor",
-    "id": 5465,
+    "title": "Winter Olympic Games",
+    "id": 39326,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/082493.png",
-    "numAchievements": 32,
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
     "numLeaderboards": 0,
-    "points": 585,
-    "dateModified": "2025-12-27 19:02:57",
-    "forumTopicId": 23378,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
     "hashes": [
-      "177f5fc642f650e45bae33b10ba1fe48",
-      "1919c1597fa158092c159230df1f6349"
+      "c593b63cbd4b151a2fd1861c73634b0a"
     ]
   },
   {
@@ -17941,6 +21191,37 @@
     "hashes": [
       "2be59d4c20728300c84a71fcfcb565f9",
       "e1f712b4d9d4496e679c736c15895772"
+    ]
+  },
+  {
+    "title": "Wizardry Gaiden I: Joou no Junan",
+    "id": 5464,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/080611.png",
+    "numAchievements": 32,
+    "numLeaderboards": 0,
+    "points": 522,
+    "dateModified": "2025-05-15 02:37:14",
+    "forumTopicId": 22901,
+    "hashes": [
+      "14d6a5e430452dca394bd3e641dc327b"
+    ]
+  },
+  {
+    "title": "Wizardry Gaiden II: Kodai Koutei no Noroi",
+    "id": 5465,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/082493.png",
+    "numAchievements": 32,
+    "numLeaderboards": 0,
+    "points": 585,
+    "dateModified": "2025-12-27 19:02:57",
+    "forumTopicId": 23378,
+    "hashes": [
+      "177f5fc642f650e45bae33b10ba1fe48",
+      "1919c1597fa158092c159230df1f6349"
     ]
   },
   {
@@ -18009,11 +21290,11 @@
     "id": 6520,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/072266.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/145799.png",
+    "numAchievements": 15,
+    "numLeaderboards": 6,
+    "points": 187,
+    "dateModified": "2026-07-14 14:51:12",
     "forumTopicId": 2290,
     "hashes": [
       "e8d2a7833fd082f8cc62277d02e84a30"
@@ -18039,7 +21320,7 @@
     "id": 8520,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/148026.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -18054,7 +21335,7 @@
     "id": 36882,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130091.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -18122,8 +21403,7 @@
     "dateModified": "2025-03-09 22:04:16",
     "forumTopicId": 5032,
     "hashes": [
-      "8ffab7c16a215d3e2cce01fa24fbdf4f",
-      "dba637d1573394056a89cb97ec78000a"
+      "8ffab7c16a215d3e2cce01fa24fbdf4f"
     ]
   },
   {
@@ -18185,6 +21465,22 @@
     "forumTopicId": null,
     "hashes": [
       "4f99d49908e027125473445ea1937817"
+    ]
+  },
+  {
+    "title": "X",
+    "id": 16553,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/039607.png",
+    "numAchievements": 0,
+    "numLeaderboards": 7,
+    "points": 0,
+    "dateModified": "2026-10-12 19:27:52",
+    "forumTopicId": 37806,
+    "hashes": [
+      "988516a3d733132af304b1c6710a923a",
+      "db24c76ac8d32cd23ce3a00519ba874f"
     ]
   },
   {
@@ -18253,11 +21549,26 @@
     ]
   },
   {
+    "title": "Yomihon Yumegoyomi: Tenjin Kaisen 2",
+    "id": 39327,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "71d7c219ed1cc63bfc6d77e62f6e2227"
+    ]
+  },
+  {
     "title": "Yoshi",
     "id": 743,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/059147.png",
+    "imageIcon": "/Images/171179.png",
     "numAchievements": 28,
     "numLeaderboards": 5,
     "points": 285,
@@ -18272,7 +21583,7 @@
     "id": 4404,
     "consoleId": 4,
     "consoleName": "Game Boy",
-    "imageIcon": "/Images/088586.png",
+    "imageIcon": "/Images/172979.png",
     "numAchievements": 38,
     "numLeaderboards": 3,
     "points": 380,
@@ -18351,7 +21662,7 @@
     "numAchievements": 96,
     "numLeaderboards": 1,
     "points": 595,
-    "dateModified": "2024-12-23 14:33:11",
+    "dateModified": "2026-04-06 15:59:40",
     "forumTopicId": 8975,
     "hashes": [
       "770a917f18e0aa1f3bb027d0783f548b",
@@ -18362,6 +21673,21 @@
       "43cbc5b46fdd1c9825e0d8f3fdf17639",
       "9371994bab043a73d678776f84e526d0",
       "35e6e4336d8c1a1997cf7c4f047bc91a"
+    ]
+  },
+  {
+    "title": "Zen-Nihon Pro Wrestling Jet",
+    "id": 39328,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "06ad6e6281b355040575aad2ee22c9a6"
     ]
   },
   {
@@ -18377,6 +21703,51 @@
     "forumTopicId": 22300,
     "hashes": [
       "a517826d1cc3984a141f0f08d3ad72ee"
+    ]
+  },
+  {
+    "title": "Zerd no Densetsu",
+    "id": 39329,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "fd280448ae0f60bae1d10016a87fc1ed"
+    ]
+  },
+  {
+    "title": "Zerd no Densetsu 2: Xerd!! Gishin no Ryouiki",
+    "id": 39330,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "10cc4382f2c77400d7e2a0ccffbecdf2"
+    ]
+  },
+  {
+    "title": "Zettai Muteki Raijin-Oh",
+    "id": 39331,
+    "consoleId": 4,
+    "consoleName": "Game Boy",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e870bccbc307fb32228fa8e4545edf35"
     ]
   },
   {

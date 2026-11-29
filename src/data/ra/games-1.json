@@ -19,7 +19,7 @@
     "id": 37849,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130143.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -240,21 +240,6 @@
     ]
   },
   {
-    "title": "~Hack~ ~Demo~ Touhou: An Aftermath of the Index",
-    "id": 29744,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/097780.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2024-05-22 17:10:15",
-    "forumTopicId": 26387,
-    "hashes": [
-      "507b71a7285a2edac1f0696aedcf29ea"
-    ]
-  },
-  {
     "title": "~Hack~ 137E0 Action 1 Steak",
     "id": 22103,
     "consoleId": 1,
@@ -278,7 +263,7 @@
     "numAchievements": 20,
     "numLeaderboards": 0,
     "points": 217,
-    "dateModified": "2025-03-13 05:06:57",
+    "dateModified": "2026-04-14 01:36:54",
     "forumTopicId": 18551,
     "hashes": [
       "688a6b140d790b10716f41671da1e8ee"
@@ -293,7 +278,7 @@
     "numAchievements": 25,
     "numLeaderboards": 18,
     "points": 270,
-    "dateModified": "2025-11-08 21:26:24",
+    "dateModified": "2026-03-02 00:16:30",
     "forumTopicId": 20743,
     "hashes": [
       "54378e017dc359da52ec442a317da29f"
@@ -372,6 +357,21 @@
     "forumTopicId": 17038,
     "hashes": [
       "921734da4123ecbc4494e32fcf071e56"
+    ]
+  },
+  {
+    "title": "~Hack~ Broken Knuckles",
+    "id": 38628,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/129975.png",
+    "numAchievements": 39,
+    "numLeaderboards": 6,
+    "points": 565,
+    "dateModified": "2026-06-21 04:30:54",
+    "forumTopicId": 36215,
+    "hashes": [
+      "ab52ef6da185309678524b7e693cfe0f"
     ]
   },
   {
@@ -480,6 +480,21 @@
     ]
   },
   {
+    "title": "~Hack~ Contra: Hard Corps - INVASION",
+    "id": 42878,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e1e169af079ed5a8b35bf6ff915519cf"
+    ]
+  },
+  {
     "title": "~Hack~ CrazySonic",
     "id": 7674,
     "consoleId": 1,
@@ -555,7 +570,7 @@
     ]
   },
   {
-    "title": "~Hack~ Dune - Battle City",
+    "title": "~Hack~ Dune: Battle City",
     "id": 14335,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -582,6 +597,21 @@
     "forumTopicId": null,
     "hashes": [
       "2057fcdd0cf6bf882fbcaf89215b4731"
+    ]
+  },
+  {
+    "title": "~Hack~ Get Blue Spheres?",
+    "id": 38629,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/129968.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "8d186874df74ff508397c8e827814942"
     ]
   },
   {
@@ -635,12 +665,12 @@
     "id": 37828,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/123992.png",
+    "numAchievements": 39,
+    "numLeaderboards": 37,
+    "points": 380,
+    "dateModified": "2026-09-02 00:29:48",
+    "forumTopicId": 36381,
     "hashes": [
       "f03a0b0aa78631db598f57bc13e9802a"
     ]
@@ -710,7 +740,7 @@
     "id": 10964,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129190.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -774,7 +804,7 @@
     "numAchievements": 24,
     "numLeaderboards": 28,
     "points": 300,
-    "dateModified": "2025-12-04 16:31:00",
+    "dateModified": "2026-03-10 08:32:31",
     "forumTopicId": 19441,
     "hashes": [
       "6af2ffd9d06b0aa2125e3438c28c7c83"
@@ -785,7 +815,7 @@
     "id": 29933,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/098443.png",
+    "imageIcon": "/Images/158365.png",
     "numAchievements": 26,
     "numLeaderboards": 28,
     "points": 235,
@@ -819,7 +849,7 @@
     "numAchievements": 17,
     "numLeaderboards": 20,
     "points": 227,
-    "dateModified": "2025-11-15 16:32:26",
+    "dateModified": "2026-02-05 02:27:47",
     "forumTopicId": 18405,
     "hashes": [
       "0b605584ba0f4c4ed7b61bbfa634e1ec"
@@ -1060,10 +1090,10 @@
     "id": 20596,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/062437.png",
+    "imageIcon": "/Images/164367.png",
     "numAchievements": 24,
     "numLeaderboards": 0,
-    "points": 243,
+    "points": 323,
     "dateModified": "2025-12-11 23:33:15",
     "forumTopicId": 18413,
     "hashes": [
@@ -1071,11 +1101,26 @@
     ]
   },
   {
+    "title": "~Hack~ Phantasy Star IV: Purgatory Mode Mod",
+    "id": 38371,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "245f6c2a01df2e1189b8d97b571e1484"
+    ]
+  },
+  {
     "title": "~Hack~ Post Traumatic Marble Zone Disorder",
     "id": 37850,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124703.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1098,6 +1143,21 @@
     "forumTopicId": null,
     "hashes": [
       "1b5e6f6626db0361da2f14167da2cdee"
+    ]
+  },
+  {
+    "title": "~Hack~ Random Green Hill",
+    "id": 44819,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "141a6cb2b17b84afa74fff3d445e3023"
     ]
   },
   {
@@ -1245,7 +1305,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38540,
     "hashes": [
       "3c1f24d810f57ce9ff11ec53cd4dcd49"
     ]
@@ -1278,6 +1338,36 @@
     "forumTopicId": null,
     "hashes": [
       "5c2addce481c1f2b787f602f5cde252b"
+    ]
+  },
+  {
+    "title": "~Hack~ Shining Force II Maeson",
+    "id": 38513,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6c3b0c9d0ad8c0427ccd9a65dea0fa4b"
+    ]
+  },
+  {
+    "title": "~Hack~ Shining Force II: War of the Gods+",
+    "id": 38372,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2819611b2e4b53c29280bdcf0dfdfa9b"
     ]
   },
   {
@@ -1326,6 +1416,21 @@
     ]
   },
   {
+    "title": "~Hack~ SNOLF Zero",
+    "id": 44227,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "19c95c01d389d0e6eb817bf51235ce99"
+    ]
+  },
+  {
     "title": "~Hack~ SNOLF: The Sonic Golf Experience!",
     "id": 32807,
     "consoleId": 1,
@@ -1360,7 +1465,7 @@
     "id": 16344,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/119157.png",
+    "imageIcon": "/Images/156321.png",
     "numAchievements": 27,
     "numLeaderboards": 0,
     "points": 253,
@@ -1676,10 +1781,10 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/101873.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2024-09-14 01:43:18",
+    "numAchievements": 12,
+    "numLeaderboards": 2,
+    "points": 80,
+    "dateModified": "2026-03-17 12:54:18",
     "forumTopicId": 28012,
     "hashes": [
       "49284bb223c94e843af70b4f93cb7e96"
@@ -2245,7 +2350,7 @@
     "id": 37167,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/121193.png",
+    "imageIcon": "/Images/165155.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2532,12 +2637,12 @@
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/085806.png",
     "numAchievements": 0,
-    "numLeaderboards": 19,
+    "numLeaderboards": 20,
     "points": 0,
-    "dateModified": "2022-10-16 11:01:02",
+    "dateModified": "2026-11-17 00:37:16",
     "forumTopicId": 18400,
     "hashes": [
-      "bf188cbf76ff3bd7cca5bcbdd352d19f"
+      "1da6acf19c226a61da44b755ff0fa714"
     ]
   },
   {
@@ -2788,11 +2893,11 @@
     "id": 231,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/123107.png",
+    "imageIcon": "/Images/124433.png",
     "numAchievements": 29,
     "numLeaderboards": 10,
     "points": 200,
-    "dateModified": "2025-09-15 23:13:24",
+    "dateModified": "2026-02-14 20:03:51",
     "forumTopicId": 10746,
     "hashes": [
       "b1ce99ca0b13bc50b0a55529e84148b1"
@@ -2848,7 +2953,7 @@
     "id": 9933,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/077465.png",
+    "imageIcon": "/Images/131024.png",
     "numAchievements": 14,
     "numLeaderboards": 0,
     "points": 147,
@@ -3182,7 +3287,7 @@
     "numAchievements": 24,
     "numLeaderboards": 28,
     "points": 300,
-    "dateModified": "2025-10-09 02:32:16",
+    "dateModified": "2026-03-10 08:31:09",
     "forumTopicId": 31707,
     "hashes": [
       "e83e387387bba16afd576001a0861aed"
@@ -3219,7 +3324,7 @@
     ]
   },
   {
-    "title": "~Hack~ Teenage Mutant Ninja Turtles: Shredder's Re-Revenge [Subset - Multiplayer",
+    "title": "~Hack~ Teenage Mutant Ninja Turtles: Shredder's Re-Revenge [Subset - Multi]",
     "id": 25808,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -3249,6 +3354,21 @@
     ]
   },
   {
+    "title": "~Hack~ The Bare Knuckle 3 Project",
+    "id": 42879,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "ca6d65c4cff921dbeded6811b4e29d8d"
+    ]
+  },
+  {
     "title": "~Hack~ The S Factor: Sonia and Silver",
     "id": 8445,
     "consoleId": 1,
@@ -3270,9 +3390,9 @@
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/123224.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 18,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-02-18 00:37:26",
     "forumTopicId": 34049,
     "hashes": [
       "02e78cd433533dd79cd4ac5b52b4bc22"
@@ -3309,18 +3429,34 @@
     ]
   },
   {
+    "title": "~Hack~ Touhou: An Aftermath of the Index",
+    "id": 29744,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/097780.png",
+    "numAchievements": 42,
+    "numLeaderboards": 25,
+    "points": 460,
+    "dateModified": "2026-05-18 01:48:27",
+    "forumTopicId": 26387,
+    "hashes": [
+      "0de308631d69a0af5779229fec2a3598"
+    ]
+  },
+  {
     "title": "~Hack~ Ultimate Mortal Kombat 3 Arkade Edition Revised",
     "id": 37141,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/137906.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "ac83146792683e80bbeadbd1e8f65eb1"
+      "ac83146792683e80bbeadbd1e8f65eb1",
+      "08da39bb8980091329e64bcc34feb14e"
     ]
   },
   {
@@ -3343,12 +3479,12 @@
     "id": 37813,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/152418.png",
+    "numAchievements": 20,
+    "numLeaderboards": 5,
+    "points": 146,
+    "dateModified": "2026-07-25 16:57:14",
+    "forumTopicId": 36717,
     "hashes": [
       "8f6b5619ccaf3fa00ffafa8e96db5705"
     ]
@@ -3358,7 +3494,7 @@
     "id": 4163,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/144958.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3374,10 +3510,10 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/093717.png",
-    "numAchievements": 0,
+    "numAchievements": 32,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 305,
+    "dateModified": "2026-03-04 16:43:42",
     "forumTopicId": 26088,
     "hashes": [
       "832b07b687cbe719964fa09df6045abe"
@@ -3411,6 +3547,21 @@
     "forumTopicId": 9143,
     "hashes": [
       "c7e0e5c2fa45f5cf0b0c657513b620ec"
+    ]
+  },
+  {
+    "title": "~Homebrew~ ~Demo~ Irena: Genesis Metal Fury",
+    "id": 33693,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1ed9dbd423dc96113cfdfd8795b59593"
     ]
   },
   {
@@ -3495,7 +3646,7 @@
     "id": 13921,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/022990.png",
+    "imageIcon": "/Images/170828.png",
     "numAchievements": 10,
     "numLeaderboards": 0,
     "points": 85,
@@ -3521,18 +3672,47 @@
     ]
   },
   {
-    "title": "~Homebrew~ Alice Sisters",
-    "id": 30030,
+    "title": "~Homebrew~ ADDAṀ",
+    "id": 37994,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130142.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "2b0d53357e22ec60c11be750f4e84f85",
+      "e714329e94fd0cb895cd566f0017f7b5"
+    ]
+  },
+  {
+    "title": "~Homebrew~ AKAL",
+    "id": 37995,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/156000.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c7e7c83a9d9c5178631ffb5293fe44a3"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Alice Sisters",
+    "id": 30030,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/135979.png",
+    "numAchievements": 16,
+    "numLeaderboards": 34,
+    "points": 77,
+    "dateModified": "2026-08-15 06:03:44",
+    "forumTopicId": 36399,
+    "hashes": [
       "5de0bc863d19ce1b916164ecc3c16ebf"
     ]
   },
@@ -3642,6 +3822,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ BattleWomen",
+    "id": 41209,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6a5d9bb260dff68271a74fb00a39fcb0"
+    ]
+  },
+  {
     "title": "~Homebrew~ Black Jewel Reborn",
     "id": 33708,
     "consoleId": 1,
@@ -3735,6 +3930,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Coloco DX",
+    "id": 38387,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "eaf414f238a14411b3fcc83e57759495"
+    ]
+  },
+  {
     "title": "~Homebrew~ CrazyBus",
     "id": 7682,
     "consoleId": 1,
@@ -3762,6 +3972,21 @@
     "forumTopicId": 9154,
     "hashes": [
       "9b2385b8e2582a8d9d501cf02c62cc00"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Demon Girls",
+    "id": 38514,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/161021.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 37469,
+    "hashes": [
+      "b742a7ddc538d29a702b3de6f41bc6d2"
     ]
   },
   {
@@ -3810,6 +4035,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Drunk as I Like 2: Drunk... Again",
+    "id": 37993,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/130185.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "af4f036db0aafc8769ade6b60e2b15b6"
+    ]
+  },
+  {
     "title": "~Homebrew~ Drunk as I Like: Gensokyo Drinking Attitude",
     "id": 22689,
     "consoleId": 1,
@@ -3853,6 +4093,51 @@
     ]
   },
   {
+    "title": "~Homebrew~ Fatal Fury One",
+    "id": 38020,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/124547.png",
+    "numAchievements": 34,
+    "numLeaderboards": 14,
+    "points": 225,
+    "dateModified": "2026-03-15 23:12:24",
+    "forumTopicId": 34527,
+    "hashes": [
+      "2a941a5f322c5a4a5841a2aeada45d6e"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Fighting Street MD",
+    "id": 47985,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "05aad0435ade6b8031b5d6a00be5782b"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Fix-it Felix Jr.",
+    "id": 8393,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/121539.png",
+    "numAchievements": 8,
+    "numLeaderboards": 1,
+    "points": 76,
+    "dateModified": "2024-05-12 03:31:09",
+    "forumTopicId": 20018,
+    "hashes": [
+      "38a3555768b31dc2abfc34d20ef546ca"
+    ]
+  },
+  {
     "title": "~Homebrew~ Flappy Bird",
     "id": 20044,
     "consoleId": 1,
@@ -3891,7 +4176,7 @@
     "numAchievements": 33,
     "numLeaderboards": 2,
     "points": 406,
-    "dateModified": "2025-12-31 02:32:50",
+    "dateModified": "2026-03-08 21:55:02",
     "forumTopicId": 28441,
     "hashes": [
       "9c0a4c071a15fe7b273ae586b39ddfd4"
@@ -3989,21 +4274,6 @@
     ]
   },
   {
-    "title": "~Homebrew~ Irena: Genesis Metal Fury",
-    "id": 33693,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "1ed9dbd423dc96113cfdfd8795b59593"
-    ]
-  },
-  {
     "title": "~Homebrew~ Kekcroc",
     "id": 25018,
     "consoleId": 1,
@@ -4016,6 +4286,21 @@
     "forumTopicId": 22366,
     "hashes": [
       "02dfa3e40d3eded3301828de44cb8e99"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Kunio no Nekketsu School Fighters",
+    "id": 41154,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/146800.png",
+    "numAchievements": 52,
+    "numLeaderboards": 0,
+    "points": 375,
+    "dateModified": "2026-08-30 21:15:36",
+    "forumTopicId": 36692,
+    "hashes": [
+      "c93d9ed26e4c92de8502fd2ffe8fb203"
     ]
   },
   {
@@ -4049,7 +4334,7 @@
     ]
   },
   {
-    "title": "~Homebrew~ Life on Earth",
+    "title": "~Homebrew~ Life on Earth: Reimagined",
     "id": 33700,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -4098,14 +4383,15 @@
     "id": 30981,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/165255.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37079,
     "hashes": [
-      "d67c56637c3fe3e08211237ce77080ad"
+      "d67c56637c3fe3e08211237ce77080ad",
+      "02c6ee4111f5e228ca15d4ca96d7b217"
     ]
   },
   {
@@ -4143,7 +4429,7 @@
     "id": 24119,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/071668.png",
+    "imageIcon": "/Images/170826.png",
     "numAchievements": 6,
     "numLeaderboards": 0,
     "points": 40,
@@ -4274,6 +4560,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Mega Street Fighter",
+    "id": 47986,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e754b37eb3e43df91d2b4671d606e034"
+    ]
+  },
+  {
     "title": "~Homebrew~ Megapong",
     "id": 37168,
     "consoleId": 1,
@@ -4308,14 +4609,15 @@
     "id": 9395,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/112230.png",
+    "imageIcon": "/Images/125215.png",
     "numAchievements": 52,
     "numLeaderboards": 1,
     "points": 500,
     "dateModified": "2025-05-25 19:39:22",
     "forumTopicId": 30880,
     "hashes": [
-      "c7086ec7bc21096c266eae0eb3b95e93"
+      "c7086ec7bc21096c266eae0eb3b95e93",
+      "dcdff0b1ab5f502a6550bdca7c018636"
     ]
   },
   {
@@ -4347,6 +4649,21 @@
     "hashes": [
       "4b1019bdf1e20b32278c913ce9602d65",
       "329974a6315d191b7a9e7292f6a71133"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Neighbours from Hell",
+    "id": 43320,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "221546deba19dc1f6a427ad1a2954e22"
     ]
   },
   {
@@ -4469,6 +4786,21 @@
     "forumTopicId": 9633,
     "hashes": [
       "43a12bdab31c98cb40c99af623cf9ba4"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Prisonela MD",
+    "id": 38227,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/126856.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 35324,
+    "hashes": [
+      "9071549d73bffb178d6da0542041fe5e"
     ]
   },
   {
@@ -4658,12 +4990,12 @@
     "id": 32906,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/129225.png",
+    "numAchievements": 17,
+    "numLeaderboards": 7,
+    "points": 165,
+    "dateModified": "2026-08-10 14:27:31",
+    "forumTopicId": 35880,
     "hashes": [
       "bef766d43a93c2348592479ce9b5b591"
     ]
@@ -4750,7 +5082,7 @@
     "id": 27464,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/085920.png",
+    "imageIcon": "/Images/171558.png",
     "numAchievements": 22,
     "numLeaderboards": 5,
     "points": 254,
@@ -4943,6 +5275,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Zero Tolerance Underground",
+    "id": 38266,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "ed9aa9926a58f9f0b8371a9c19107803"
+    ]
+  },
+  {
     "title": "~Homebrew~ Zooming Secretary",
     "id": 4312,
     "consoleId": 1,
@@ -4988,6 +5335,21 @@
     ]
   },
   {
+    "title": "~Prototype~ Al Unser Jr.'s Road to the Top",
+    "id": 38962,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5405608ed1c2a2cf9d180bac2b1d828a"
+    ]
+  },
+  {
     "title": "~Prototype~ Alfred Chicken",
     "id": 32566,
     "consoleId": 1,
@@ -5000,6 +5362,21 @@
     "forumTopicId": null,
     "hashes": [
       "6ab8264e06e925110424f63292dede4d"
+    ]
+  },
+  {
+    "title": "~Prototype~ B-Bomb",
+    "id": 49850,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a37b7be0c9ae2f5522dff3fe5c22a7f2"
     ]
   },
   {
@@ -5082,7 +5459,7 @@
     "id": 1363,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/101781.png",
+    "imageIcon": "/Images/135161.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5120,6 +5497,36 @@
     "forumTopicId": null,
     "hashes": [
       "a018893d4c91ee0c10338ff9870cf805"
+    ]
+  },
+  {
+    "title": "~Prototype~ Congo: The Game",
+    "id": 43317,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "be5b3fe839d98e574865c82a63a53026"
+    ]
+  },
+  {
+    "title": "~Prototype~ Dan Marino's Power Play Football",
+    "id": 43318,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0f88746b92a77cf44c7f4855a2d0aab3"
     ]
   },
   {
@@ -5303,6 +5710,21 @@
     ]
   },
   {
+    "title": "~Prototype~ Jester",
+    "id": 49851,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f89364a378f5f174f7601a54199fc5e4"
+    ]
+  },
+  {
     "title": "~Prototype~ Jim Power: The Arcade Game",
     "id": 2393,
     "consoleId": 1,
@@ -5393,6 +5815,21 @@
     ]
   },
   {
+    "title": "~Prototype~ Nick Faldo's Championship Golf",
+    "id": 43319,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4f7991ac4b9818dfcbdc6d7e8f4544dd"
+    ]
+  },
+  {
     "title": "~Prototype~ Ninja Gaiden",
     "id": 288,
     "consoleId": 1,
@@ -5408,8 +5845,8 @@
     ]
   },
   {
-    "title": "~Prototype~ Nyuushi Chokuzen Check Nanmon Kimon Kiki Kaikai",
-    "id": 15389,
+    "title": "~Prototype~ Popeye in High Seas High-Jinks",
+    "id": 38904,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/000001.png",
@@ -5419,22 +5856,7 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "3e3de31d011e55091943bb6b600846e3"
-    ]
-  },
-  {
-    "title": "~Prototype~ Planet Message Quiz",
-    "id": 15388,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "8eb7dcb7253d204eb9949cac72cc5d4d"
+      "a85af3cfbcf53c79e5f9a62fcc262d89"
     ]
   },
   {
@@ -5620,7 +6042,7 @@
     ]
   },
   {
-    "title": "~Prototype~ Tecmo Cup",
+    "title": "~Prototype~ Tecmo Cup: Football Game",
     "id": 4409,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -5695,21 +6117,6 @@
     ]
   },
   {
-    "title": "~Prototype~ Waterworld",
-    "id": 4501,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "1b578a6a735966aa8ccfd677eaa3812a"
-    ]
-  },
-  {
     "title": "~Prototype~ Wild Snake",
     "id": 4506,
     "consoleId": 1,
@@ -5729,11 +6136,11 @@
     "id": 8002,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/126804.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": "2019-10-16 17:57:51",
+    "dateModified": null,
     "forumTopicId": null,
     "hashes": [
       "9937c7698d62672f7ab46d3fc09f0f2b"
@@ -5819,14 +6226,14 @@
     "id": 12830,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/130767.png",
+    "numAchievements": 12,
+    "numLeaderboards": 1,
+    "points": 115,
+    "dateModified": "2026-06-07 00:01:58",
+    "forumTopicId": 36182,
     "hashes": [
-      "ad6ac7316d65857e27e5944b376af9c0"
+      "26dd62c05ed4f3338a76b5e20109e04f"
     ]
   },
   {
@@ -5890,15 +6297,31 @@
     ]
   },
   {
+    "title": "~Unlicensed~ Beggar Prince",
+    "id": 13108,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/018787.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "52ff6253cd6087fd3ecd23843d051672",
+      "b5616628e9ff5d6861201388d018b8bc"
+    ]
+  },
+  {
     "title": "~Unlicensed~ Ben 10",
     "id": 24421,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/118056.png",
     "numAchievements": 10,
-    "numLeaderboards": 10,
+    "numLeaderboards": 11,
     "points": 100,
-    "dateModified": "2025-12-25 21:22:40",
+    "dateModified": "2026-02-04 21:18:55",
     "forumTopicId": 31497,
     "hashes": [
       "08cdbf927351146e48a84aa2f3871855"
@@ -6132,6 +6555,21 @@
     ]
   },
   {
+    "title": "~Unlicensed~ Double Dragon",
+    "id": 36,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/055048.png",
+    "numAchievements": 15,
+    "numLeaderboards": 3,
+    "points": 135,
+    "dateModified": "2024-07-31 09:36:53",
+    "forumTopicId": 68,
+    "hashes": [
+      "6c34e2fd2b6800194dfad16fadaef820"
+    ]
+  },
+  {
     "title": "~Unlicensed~ Dragon Ball: Final Bout",
     "id": 9071,
     "consoleId": 1,
@@ -6159,6 +6597,21 @@
     "forumTopicId": null,
     "hashes": [
       "48aa49720a75068b6e2a1b0f2c6e73b2"
+    ]
+  },
+  {
+    "title": "~Unlicensed~ Escape 2042: The Truth Defenders",
+    "id": 22688,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2c31d62a0329d7ced5a0e14fb6ff6571"
     ]
   },
   {
@@ -6222,21 +6675,6 @@
     ]
   },
   {
-    "title": "~Unlicensed~ Fix-it Felix Jr.",
-    "id": 8393,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/121539.png",
-    "numAchievements": 8,
-    "numLeaderboards": 1,
-    "points": 76,
-    "dateModified": "2024-05-12 03:31:09",
-    "forumTopicId": 20018,
-    "hashes": [
-      "38a3555768b31dc2abfc34d20ef546ca"
-    ]
-  },
-  {
     "title": "~Unlicensed~ Funny World & Balloon Boy",
     "id": 10578,
     "consoleId": 1,
@@ -6295,6 +6733,21 @@
     "forumTopicId": null,
     "hashes": [
       "93a1aa8830c0a5bc53716a3a61da1bed"
+    ]
+  },
+  {
+    "title": "~Unlicensed~ Harry Potter",
+    "id": 38621,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/129936.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 36107,
+    "hashes": [
+      "d33b0804d8ec7c82bd4d6128c74a652d"
     ]
   },
   {
@@ -6398,7 +6851,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 34678,
     "hashes": [
       "b9ef0bf2c788fd80ac8affcedc13cb35"
     ]
@@ -6588,12 +7041,12 @@
     "id": 17029,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/156720.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 36864,
     "hashes": [
       "92d06b0670d46cdd6c876dcdbf03f684"
     ]
@@ -6614,7 +7067,7 @@
     ]
   },
   {
-    "title": "~Unlicensed~ MK5 - Mortal Kombat Mythologies - Sub-Zero",
+    "title": "~Unlicensed~ MK5: Mortal Kombat Mythologies - Sub-Zero",
     "id": 4439,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -6741,11 +7194,26 @@
     "imageIcon": "/Images/107931.png",
     "numAchievements": 36,
     "numLeaderboards": 18,
-    "points": 708,
+    "points": 72,
     "dateModified": "2025-03-08 21:04:00",
     "forumTopicId": 29800,
     "hashes": [
       "aa66d1e247d3c9d635f4ddef09c7f9a9"
+    ]
+  },
+  {
+    "title": "~Unlicensed~ Pokémon II",
+    "id": 38620,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/129933.png",
+    "numAchievements": 7,
+    "numLeaderboards": 1,
+    "points": 59,
+    "dateModified": "2026-05-30 08:41:35",
+    "forumTopicId": 36106,
+    "hashes": [
+      "12697169ad1b33753a856a4077010d13"
     ]
   },
   {
@@ -6779,7 +7247,7 @@
     ]
   },
   {
-    "title": "~Unlicensed~ Rockman X3 | Mega Man X3",
+    "title": "~Unlicensed~ Rockman X3",
     "id": 11189,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -6960,22 +7428,6 @@
     ]
   },
   {
-    "title": "~Unlicensed~ Star Odyssey | Blue Almanac",
-    "id": 623,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/041671.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "2f1090251c3178c9136de360a13dfa1b",
-      "9679ee2799bf61dd97aaba0799e802ab"
-    ]
-  },
-  {
     "title": "~Unlicensed~ Summer Challenge",
     "id": 4461,
     "consoleId": 1,
@@ -7052,6 +7504,21 @@
     ]
   },
   {
+    "title": "~Unlicensed~ Super Off Road",
+    "id": 2389,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "539e2797cf613f39115cc86ae005d705"
+    ]
+  },
+  {
     "title": "~Unlicensed~ Super Tank War",
     "id": 2448,
     "consoleId": 1,
@@ -7106,7 +7573,7 @@
     "numAchievements": 8,
     "numLeaderboards": 9,
     "points": 88,
-    "dateModified": "2025-12-28 16:23:39",
+    "dateModified": "2026-02-04 22:02:12",
     "forumTopicId": 33404,
     "hashes": [
       "0d7d46d63a371cae49294e48bbc7127f"
@@ -7497,7 +7964,7 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": "2024-02-17 23:22:01",
+    "dateModified": null,
     "forumTopicId": 25445,
     "hashes": [
       "30be8c994134e7be489fe649b94d3e6e"
@@ -7766,21 +8233,8 @@
     ]
   },
   {
-    "title": "~Z~ No Hash 16527",
-    "id": 16527,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/121332.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": 11226,
-    "hashes": []
-  },
-  {
-    "title": "~Z~ No Hash 24619",
-    "id": 24619,
+    "title": "~Z~ Sega Sports 1",
+    "id": 26953,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/000001.png",
@@ -7789,33 +8243,9 @@
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
-    "hashes": []
-  },
-  {
-    "title": "~Z~ No Hash 24621",
-    "id": 24621,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": []
-  },
-  {
-    "title": "~Z~ No Hash 24622",
-    "id": 24622,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": []
+    "hashes": [
+      "61c6f43629f218f75e9e78ff2e59bf55"
+    ]
   },
   {
     "title": "~Z~ Sonic the Hedgehog 3: Paramount Promo Cart",
@@ -7944,11 +8374,11 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/116247.png",
-    "numAchievements": 0,
+    "numAchievements": 27,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 173,
+    "dateModified": "2026-07-15 21:00:30",
+    "forumTopicId": 36660,
     "hashes": [
       "4aaff5e87fd74fcd9e116b911e4bc82d"
     ]
@@ -8205,7 +8635,7 @@
     "id": 480,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/073853.png",
+    "imageIcon": "/Images/171180.png",
     "numAchievements": 40,
     "numLeaderboards": 1,
     "points": 323,
@@ -8593,7 +9023,7 @@
     "id": 103,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/050767.png",
+    "imageIcon": "/Images/124150.png",
     "numAchievements": 53,
     "numLeaderboards": 16,
     "points": 585,
@@ -8608,7 +9038,7 @@
     "id": 159,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/038577.png",
+    "imageIcon": "/Images/130789.png",
     "numAchievements": 36,
     "numLeaderboards": 0,
     "points": 330,
@@ -8744,7 +9174,7 @@
     "id": 6718,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/042059.png",
+    "imageIcon": "/Images/169762.png",
     "numAchievements": 17,
     "numLeaderboards": 3,
     "points": 70,
@@ -8770,7 +9200,7 @@
     ]
   },
   {
-    "title": "Bass Masters Classic - Pro Edition",
+    "title": "Bass Masters Classic: Pro Edition",
     "id": 4736,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -8867,9 +9297,9 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/119819.png",
-    "numAchievements": 35,
+    "numAchievements": 33,
     "numLeaderboards": 6,
-    "points": 337,
+    "points": 302,
     "dateModified": "2021-07-08 10:29:31",
     "forumTopicId": 3716,
     "hashes": [
@@ -9016,23 +9446,7 @@
     ]
   },
   {
-    "title": "Beggar Prince",
-    "id": 13108,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/018787.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "52ff6253cd6087fd3ecd23843d051672",
-      "b5616628e9ff5d6861201388d018b8bc"
-    ]
-  },
-  {
-    "title": "Best of the Best - Championship Karate",
+    "title": "Best of the Best: Championship Karate",
     "id": 4167,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -9047,7 +9461,7 @@
     ]
   },
   {
-    "title": "Beyond Oasis | The Story of Thor",
+    "title": "Beyond Oasis",
     "id": 143,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -9069,7 +9483,7 @@
     "id": 8007,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/144252.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -9202,6 +9616,22 @@
     ]
   },
   {
+    "title": "Blue Almanac",
+    "id": 623,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/041671.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2f1090251c3178c9136de360a13dfa1b",
+      "9679ee2799bf61dd97aaba0799e802ab"
+    ]
+  },
+  {
     "title": "Blue Sphere",
     "id": 2396,
     "consoleId": 1,
@@ -9222,13 +9652,14 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/079381.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 12,
+    "numLeaderboards": 1,
+    "points": 210,
+    "dateModified": "2026-11-01 22:20:13",
+    "forumTopicId": 38094,
     "hashes": [
-      "5128015e3441f5bbc9f8a59d9cfbe76b"
+      "5128015e3441f5bbc9f8a59d9cfbe76b",
+      "6251cf2d9e84f5f2407fefb1e933b27a"
     ]
   },
   {
@@ -9237,9 +9668,9 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/064552.png",
-    "numAchievements": 27,
+    "numAchievements": 25,
     "numLeaderboards": 3,
-    "points": 305,
+    "points": 290,
     "dateModified": "2024-10-30 01:16:27",
     "forumTopicId": 3289,
     "hashes": [
@@ -9444,7 +9875,7 @@
     ]
   },
   {
-    "title": "Budokan - The Martial Spirit",
+    "title": "Budokan: The Martial Spirit",
     "id": 4329,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -9467,7 +9898,7 @@
     "numAchievements": 30,
     "numLeaderboards": 14,
     "points": 255,
-    "dateModified": "2025-12-22 12:24:38",
+    "dateModified": "2026-04-15 17:51:13",
     "forumTopicId": 14891,
     "hashes": [
       "3d6dc43a998301c6a9ed2fc1a7e8db40"
@@ -9658,14 +10089,14 @@
     ]
   },
   {
-    "title": "Castle of Illusion starring Mickey Mouse",
+    "title": "Castle of Illusion Starring Mickey Mouse",
     "id": 9,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/048628.png",
-    "numAchievements": 20,
+    "numAchievements": 21,
     "numLeaderboards": 10,
-    "points": 205,
+    "points": 210,
     "dateModified": "2023-07-04 13:59:01",
     "forumTopicId": 373,
     "hashes": [
@@ -9681,9 +10112,9 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/060798.png",
-    "numAchievements": 55,
+    "numAchievements": 54,
     "numLeaderboards": 1,
-    "points": 813,
+    "points": 788,
     "dateModified": "2025-12-03 17:35:44",
     "forumTopicId": 391,
     "hashes": [
@@ -9710,7 +10141,7 @@
     "id": 23,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/087732.png",
+    "imageIcon": "/Images/163716.png",
     "numAchievements": 41,
     "numLeaderboards": 0,
     "points": 450,
@@ -9736,16 +10167,16 @@
     ]
   },
   {
-    "title": "Championship Bowling | Boogie Woogie Bowling",
+    "title": "Championship Bowling",
     "id": 4265,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/129407.png",
+    "numAchievements": 29,
+    "numLeaderboards": 7,
+    "points": 274,
+    "dateModified": "2026-06-14 20:14:34",
+    "forumTopicId": 35731,
     "hashes": [
       "5923b70dc6740d046ee97cd9e140adf0"
     ]
@@ -9781,7 +10212,7 @@
     ]
   },
   {
-    "title": "Chase H.Q. II | Super H.Q.",
+    "title": "Chase H.Q. II",
     "id": 4462,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -9832,7 +10263,7 @@
     "id": 8346,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/079340.png",
+    "imageIcon": "/Images/134381.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10135,7 +10566,8 @@
       "afefa6517e8ee35f2a5b5b42964f4295",
       "b09f105210f67e01bddaa9c371151f03",
       "d92ccdfd14118af824b98997ab639bb7",
-      "f75ac0929ebdff0c208fe717cc482097"
+      "f75ac0929ebdff0c208fe717cc482097",
+      "d3723b25873e9cdeb0920b92e4b31ef1"
     ]
   },
   {
@@ -10235,11 +10667,11 @@
     "id": 6743,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/075053.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/171416.png",
+    "numAchievements": 20,
+    "numLeaderboards": 1,
+    "points": 168,
+    "dateModified": "2026-11-20 14:12:03",
     "forumTopicId": 29822,
     "hashes": [
       "d062b85cbbd54f57de313d09e5c0bfec"
@@ -10273,7 +10705,7 @@
     "id": 191,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/014779.png",
+    "imageIcon": "/Images/163194.png",
     "numAchievements": 33,
     "numLeaderboards": 0,
     "points": 370,
@@ -10349,9 +10781,9 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/118167.png",
-    "numAchievements": 28,
+    "numAchievements": 27,
     "numLeaderboards": 4,
-    "points": 280,
+    "points": 275,
     "dateModified": "2025-12-16 20:42:26",
     "forumTopicId": 32268,
     "hashes": [
@@ -10379,10 +10811,10 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/121691.png",
-    "numAchievements": 23,
+    "numAchievements": 22,
     "numLeaderboards": 39,
-    "points": 272,
-    "dateModified": "2025-12-22 05:11:55",
+    "points": 269,
+    "dateModified": "2026-02-18 19:52:05",
     "forumTopicId": 32354,
     "hashes": [
       "ad08cffbc0c443086dff8ab4414f18c3"
@@ -10512,7 +10944,7 @@
     ]
   },
   {
-    "title": "Davis Cup Tennis ~ Davis Cup World Tour",
+    "title": "Davis Cup Tennis",
     "id": 9886,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -10562,11 +10994,11 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/088243.png",
-    "numAchievements": 0,
+    "numAchievements": 18,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 185,
+    "dateModified": "2026-11-21 17:55:16",
+    "forumTopicId": 38436,
     "hashes": [
       "2bd0bcddda80b6dac8be82dc7e3a3d76"
     ]
@@ -10648,7 +11080,7 @@
     ]
   },
   {
-    "title": "Devil Crash MD | Dragon's Fury",
+    "title": "Devil Crash MD",
     "id": 4228,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -10708,11 +11140,11 @@
     ]
   },
   {
-    "title": "Dino Dinis Soccer",
+    "title": "Dino Dini's Soccer",
     "id": 5899,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/020358.png",
+    "imageIcon": "/Images/124748.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10814,26 +11246,11 @@
     ]
   },
   {
-    "title": "Double Dragon",
-    "id": 36,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/055048.png",
-    "numAchievements": 15,
-    "numLeaderboards": 3,
-    "points": 135,
-    "dateModified": "2024-07-31 09:36:53",
-    "forumTopicId": 68,
-    "hashes": [
-      "6c34e2fd2b6800194dfad16fadaef820"
-    ]
-  },
-  {
     "title": "Double Dragon 3: The Arcade Game",
     "id": 157,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/062619.png",
+    "imageIcon": "/Images/172688.png",
     "numAchievements": 12,
     "numLeaderboards": 0,
     "points": 100,
@@ -11080,7 +11497,7 @@
     "id": 4240,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128085.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11279,21 +11696,6 @@
     ]
   },
   {
-    "title": "Escape 2042: The Truth Defenders",
-    "id": 22688,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "2c31d62a0329d7ced5a0e14fb6ff6571"
-    ]
-  },
-  {
     "title": "ESPN Baseball Tonight",
     "id": 8951,
     "consoleId": 1,
@@ -11339,7 +11741,7 @@
     ]
   },
   {
-    "title": "ESPN Sunday Night Football",
+    "title": "ESPN Sunday Night NFL",
     "id": 8688,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -11539,7 +11941,7 @@
     "id": 24628,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124555.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11584,7 +11986,7 @@
     "id": 31,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000400.png",
+    "imageIcon": "/Images/163501.png",
     "numAchievements": 31,
     "numLeaderboards": 4,
     "points": 250,
@@ -11608,6 +12010,21 @@
     "forumTopicId": null,
     "hashes": [
       "d73fe3485046f73af4852cd24a2642b0"
+    ]
+  },
+  {
+    "title": "Fantasy Zone",
+    "id": 38578,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "cfade962c35259f42aabd2b1072f6b65"
     ]
   },
   {
@@ -11692,11 +12109,11 @@
     "id": 61,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/080501.png",
+    "imageIcon": "/Images/162389.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 4,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-09-15 02:48:51",
     "forumTopicId": 13920,
     "hashes": [
       "34c0d6f73c5d0efddcee1bea1ed3463f"
@@ -11707,7 +12124,7 @@
     "id": 6103,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/127922.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11715,36 +12132,6 @@
     "forumTopicId": null,
     "hashes": [
       "60b0ef8eb30d5f455f2131f27cd18f46"
-    ]
-  },
-  {
-    "title": "FIFA 95",
-    "id": 181,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/018892.png",
-    "numAchievements": 32,
-    "numLeaderboards": 14,
-    "points": 404,
-    "dateModified": "2026-01-05 23:33:20",
-    "forumTopicId": 7392,
-    "hashes": [
-      "26ac4f884df64349dcf46344db85812b"
-    ]
-  },
-  {
-    "title": "FIFA 96",
-    "id": 2107,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "545b07c1c599f49ea93a4b7b2c7c3782"
     ]
   },
   {
@@ -11767,7 +12154,7 @@
     "id": 9633,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124866.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11783,13 +12170,43 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/122989.png",
-    "numAchievements": 0,
+    "numAchievements": 12,
     "numLeaderboards": 1,
-    "points": 0,
-    "dateModified": "2026-01-29 22:01:52",
+    "points": 73,
+    "dateModified": "2026-04-04 18:46:41",
     "forumTopicId": 33809,
     "hashes": [
       "8a53e4db0da7ee312c1e89d449eb7b1e"
+    ]
+  },
+  {
+    "title": "FIFA Soccer 95",
+    "id": 181,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/018892.png",
+    "numAchievements": 32,
+    "numLeaderboards": 14,
+    "points": 404,
+    "dateModified": "2026-01-05 23:33:20",
+    "forumTopicId": 7392,
+    "hashes": [
+      "26ac4f884df64349dcf46344db85812b"
+    ]
+  },
+  {
+    "title": "FIFA Soccer 96",
+    "id": 2107,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/124862.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "545b07c1c599f49ea93a4b7b2c7c3782"
     ]
   },
   {
@@ -11813,10 +12230,10 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/063156.png",
-    "numAchievements": 22,
-    "numLeaderboards": 0,
-    "points": 160,
-    "dateModified": "2020-12-06 01:42:15",
+    "numAchievements": 17,
+    "numLeaderboards": 2,
+    "points": 181,
+    "dateModified": "2026-09-08 02:48:09",
     "forumTopicId": 1283,
     "hashes": [
       "b6813ec7475012936d017c3c93412282"
@@ -11873,9 +12290,9 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/055707.png",
-    "numAchievements": 42,
+    "numAchievements": 39,
     "numLeaderboards": 0,
-    "points": 350,
+    "points": 340,
     "dateModified": "2025-11-25 07:14:33",
     "forumTopicId": 558,
     "hashes": [
@@ -11920,7 +12337,7 @@
     "id": 24625,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/134378.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12210,7 +12627,7 @@
     "id": 19,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/050351.png",
+    "imageIcon": "/Images/154686.png",
     "numAchievements": 58,
     "numLeaderboards": 0,
     "points": 850,
@@ -12276,14 +12693,13 @@
     "id": 87,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/016754.png",
+    "imageIcon": "/Images/127862.png",
     "numAchievements": 32,
     "numLeaderboards": 0,
     "points": 400,
     "dateModified": "2024-06-13 13:25:10",
     "forumTopicId": 2066,
     "hashes": [
-      "2c03b499edcc327b6cb80e41950ac710",
       "2cd3573172961fa52f622f14ccff4e1a",
       "3cda1e8bf2fc09e9a7595c2f3c32c1d6",
       "7e93bd52d851c7f15c114452b3f911d5",
@@ -12312,11 +12728,11 @@
     "id": 4284,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/112519.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/169217.png",
+    "numAchievements": 50,
+    "numLeaderboards": 18,
+    "points": 478,
+    "dateModified": "2026-06-20 17:05:00",
     "forumTopicId": 31158,
     "hashes": [
       "426471b87024c7b1e688fa8474390624"
@@ -12551,6 +12967,21 @@
     ]
   },
   {
+    "title": "Heavy Unit: Mega Drive Special",
+    "id": 24619,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6b60e70252280b1cc22d80cb4c70d54a"
+    ]
+  },
+  {
     "title": "Hellfire",
     "id": 113,
     "consoleId": 1,
@@ -12598,7 +13029,7 @@
     ]
   },
   {
-    "title": "High Seas Havoc | Capt'n Havoc",
+    "title": "High Seas Havoc",
     "id": 4291,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -12685,6 +13116,21 @@
     "forumTopicId": 6533,
     "hashes": [
       "70b7314bb4f542cedc0ca9422808f269"
+    ]
+  },
+  {
+    "title": "Hurricanes",
+    "id": 38329,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/127722.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "dd09e0d16f81167cf187b13bf11a9564"
     ]
   },
   {
@@ -13115,7 +13561,7 @@
     "id": 20459,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124608.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13205,7 +13651,7 @@
     "id": 30399,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124894.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13283,7 +13729,7 @@
     "id": 807,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/022748.png",
+    "imageIcon": "/Images/129343.png",
     "numAchievements": 38,
     "numLeaderboards": 0,
     "points": 395,
@@ -13291,6 +13737,21 @@
     "forumTopicId": 7312,
     "hashes": [
       "67c489b34827bb4fae2ba93e8d2a919e"
+    ]
+  },
+  {
+    "title": "Justice League Task Force",
+    "id": 16527,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/128385.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 11226,
+    "hashes": [
+      "32cc1d869d4cc50c303388b06ef0cefd"
     ]
   },
   {
@@ -13343,7 +13804,7 @@
     "id": 6600,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/165658.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13493,7 +13954,7 @@
     "id": 20297,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/060832.png",
+    "imageIcon": "/Images/158366.png",
     "numAchievements": 21,
     "numLeaderboards": 23,
     "points": 400,
@@ -13592,7 +14053,8 @@
       "d9a7922681a126653dc16a0d907d7f32",
       "dbaa50ee8b061b573c33337e18329ecd",
       "dcc153ec3ca6b4e84f987782038c82c0",
-      "ff2dec1b3e41e5012a2fbe0cf0eaa9e0"
+      "ff2dec1b3e41e5012a2fbe0cf0eaa9e0",
+      "3ef80fe678f1765ff340ab78e884dc4b"
     ]
   },
   {
@@ -13628,7 +14090,7 @@
     ]
   },
   {
-    "title": "Last Battle | Hokuto no Ken: Shin Seikimatsu Kyuuseishu Densetsu",
+    "title": "Last Battle",
     "id": 289,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -13648,7 +14110,7 @@
     "id": 4339,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/127981.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13663,7 +14125,7 @@
     "id": 4340,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/127985.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13678,7 +14140,7 @@
     "id": 27254,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124890.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13924,7 +14386,7 @@
     "imageIcon": "/Images/068517.png",
     "numAchievements": 38,
     "numLeaderboards": 4,
-    "points": 260,
+    "points": 300,
     "dateModified": "2025-11-07 21:38:11",
     "forumTopicId": 32608,
     "hashes": [
@@ -13952,7 +14414,7 @@
     "id": 10568,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/045959.png",
+    "imageIcon": "/Images/149651.png",
     "numAchievements": 22,
     "numLeaderboards": 0,
     "points": 255,
@@ -14012,12 +14474,12 @@
     "id": 30927,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/141953.png",
+    "numAchievements": 12,
+    "numLeaderboards": 6,
+    "points": 120,
+    "dateModified": "2026-07-03 13:13:35",
+    "forumTopicId": 36524,
     "hashes": [
       "23d2c1d23612890ffd137f56e0d37f30"
     ]
@@ -14180,7 +14642,7 @@
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/064349.png",
     "numAchievements": 38,
-    "numLeaderboards": 0,
+    "numLeaderboards": 2,
     "points": 495,
     "dateModified": "2025-01-05 17:25:05",
     "forumTopicId": 2618,
@@ -14198,7 +14660,7 @@
     "numAchievements": 27,
     "numLeaderboards": 0,
     "points": 280,
-    "dateModified": "2025-10-25 14:15:54",
+    "dateModified": "2026-03-03 16:34:50",
     "forumTopicId": 2427,
     "hashes": [
       "2346c99595a4f341e39e6ec75fe19908"
@@ -14243,7 +14705,7 @@
     "imageIcon": "/Images/120056.png",
     "numAchievements": 214,
     "numLeaderboards": 0,
-    "points": 1865,
+    "points": 1915,
     "dateModified": "2025-11-27 20:32:47",
     "forumTopicId": 1135,
     "hashes": [
@@ -14284,6 +14746,21 @@
     ]
   },
   {
+    "title": "MegaMind",
+    "id": 24622,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "08a419f456adfc71205a0e723988aaa8"
+    ]
+  },
+  {
     "title": "Megapanel",
     "id": 4864,
     "consoleId": 1,
@@ -14319,10 +14796,10 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/025654.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 38,
+    "numLeaderboards": 6,
+    "points": 194,
+    "dateModified": "2026-10-22 10:54:21",
     "forumTopicId": 6972,
     "hashes": [
       "87bf5af19eb663526ad00ecf7b0b923b"
@@ -14417,7 +14894,7 @@
     "id": 4226,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124495.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14513,7 +14990,7 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-10-01 03:48:29",
     "forumTopicId": 23615,
     "hashes": [
       "3238047522caa4e27be2720da924777e"
@@ -14554,7 +15031,7 @@
     "id": 8421,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/041285.png",
+    "imageIcon": "/Images/130020.png",
     "numAchievements": 58,
     "numLeaderboards": 2,
     "points": 404,
@@ -14599,7 +15076,7 @@
     "id": 1432,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/020058.png",
+    "imageIcon": "/Images/146554.png",
     "numAchievements": 84,
     "numLeaderboards": 0,
     "points": 1049,
@@ -14693,12 +15170,12 @@
     "id": 4364,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/005093.png",
+    "imageIcon": "/Images/125041.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 6,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-03-17 12:42:31",
+    "forumTopicId": 34693,
     "hashes": [
       "00ee0a02b8794b32584ea1aabadd4580"
     ]
@@ -14708,7 +15185,7 @@
     "id": 805,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/111780.png",
+    "imageIcon": "/Images/163193.png",
     "numAchievements": 44,
     "numLeaderboards": 14,
     "points": 470,
@@ -15006,7 +15483,7 @@
     ]
   },
   {
-    "title": "Nekketsu Koukou Dodgeball-bu: Soccer-hen MD",
+    "title": "Nekketsu Koukou Dodgeball-bu: MD Soccer-hen",
     "id": 7171,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -15025,7 +15502,7 @@
     "id": 24627,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/125217.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -15222,7 +15699,7 @@
     "id": 24626,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124026.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -15338,6 +15815,21 @@
     ]
   },
   {
+    "title": "Nyuushi Chokuzen Check Nanmon Kimon Kiki Kaikai",
+    "id": 15389,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3e3de31d011e55091943bb6b600846e3"
+    ]
+  },
+  {
     "title": "Olympic Gold: Barcelona '92",
     "id": 224,
     "consoleId": 1,
@@ -15353,7 +15845,23 @@
     ]
   },
   {
-    "title": "Operation Europe - Path to Victory 1939-45",
+    "title": "Olympic Summer Games",
+    "id": 38247,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/127164.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2581e62fdd918aa3f79f785508be6bf1",
+      "11dd8bbd7b9b806923dfb09d2702dfd8"
+    ]
+  },
+  {
+    "title": "Operation Europe: Path to Victory 1939-45",
     "id": 4373,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -15372,7 +15880,7 @@
     "id": 2127,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124167.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -15568,7 +16076,7 @@
     "id": 4382,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/028281.png",
+    "imageIcon": "/Images/172003.png",
     "numAchievements": 65,
     "numLeaderboards": 6,
     "points": 890,
@@ -15656,26 +16164,11 @@
     ]
   },
   {
-    "title": "Pele!",
-    "id": 4380,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "0b71940ba552e76ff16ac6e9cf619f0d"
-    ]
-  },
-  {
-    "title": "Pele's World Tournament Soccer",
+    "title": "Pelé II: World Tournament Soccer",
     "id": 9211,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124388.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -15683,6 +16176,21 @@
     "forumTopicId": null,
     "hashes": [
       "0faab2309047b85de82a62e0230ec9f4"
+    ]
+  },
+  {
+    "title": "Pelé!",
+    "id": 4380,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/124387.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0b71940ba552e76ff16ac6e9cf619f0d"
     ]
   },
   {
@@ -15755,7 +16263,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38281,
     "hashes": [
       "adb33c74e368ef21b04903eadc6244cf"
     ]
@@ -15765,7 +16273,7 @@
     "id": 9939,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/092763.png",
+    "imageIcon": "/Images/170386.png",
     "numAchievements": 59,
     "numLeaderboards": 65,
     "points": 1215,
@@ -15814,7 +16322,7 @@
     "id": 408,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/113464.png",
+    "imageIcon": "/Images/168714.png",
     "numAchievements": 56,
     "numLeaderboards": 8,
     "points": 249,
@@ -15903,7 +16411,7 @@
     "id": 230,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/004945.png",
+    "imageIcon": "/Images/163500.png",
     "numAchievements": 50,
     "numLeaderboards": 3,
     "points": 500,
@@ -15933,7 +16441,7 @@
     "id": 4386,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/038856.png",
+    "imageIcon": "/Images/135160.png",
     "numAchievements": 37,
     "numLeaderboards": 3,
     "points": 245,
@@ -15960,7 +16468,7 @@
     ]
   },
   {
-    "title": "Pit Fighter",
+    "title": "Pit-Fighter",
     "id": 128,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -15988,6 +16496,21 @@
     "hashes": [
       "6a80d2d34cdfafd03703b0fe76d10399",
       "afb791f94ddec643f4d351530fdf36f0"
+    ]
+  },
+  {
+    "title": "Planet Message Quiz",
+    "id": 15388,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "8eb7dcb7253d204eb9949cac72cc5d4d"
     ]
   },
   {
@@ -16134,7 +16657,7 @@
     "numAchievements": 40,
     "numLeaderboards": 1,
     "points": 350,
-    "dateModified": "2023-09-08 00:00:52",
+    "dateModified": "2026-02-18 23:37:25",
     "forumTopicId": 14522,
     "hashes": [
       "abc71fb6a198d36af856783ee94fee36"
@@ -16316,11 +16839,11 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/114285.png",
-    "numAchievements": 0,
+    "numAchievements": 25,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 409,
+    "dateModified": "2026-03-05 17:22:42",
+    "forumTopicId": 34582,
     "hashes": [
       "92c7414e216a3c63c50125349f67ddee"
     ]
@@ -16809,7 +17332,7 @@
     "numAchievements": 24,
     "numLeaderboards": 25,
     "points": 295,
-    "dateModified": "2024-08-31 20:20:32",
+    "dateModified": "2026-10-31 13:02:48",
     "forumTopicId": 1772,
     "hashes": [
       "543b64ccb26c18edc6c98c12b1302dc0"
@@ -16868,7 +17391,7 @@
     "id": 2395,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/125493.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -16901,7 +17424,7 @@
     "id": 9729,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124629.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -17138,10 +17661,10 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/085839.png",
-    "numAchievements": 0,
+    "numAchievements": 34,
     "numLeaderboards": 2,
-    "points": 0,
-    "dateModified": "2026-01-28 23:52:03",
+    "points": 254,
+    "dateModified": "2026-02-13 23:32:56",
     "forumTopicId": 1649,
     "hashes": [
       "6531e481e57e9243f492718a88a2419b"
@@ -17164,7 +17687,7 @@
     ]
   },
   {
-    "title": "SeaQuest DSV",
+    "title": "seaQuest DSV",
     "id": 4423,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -17191,21 +17714,6 @@
     "forumTopicId": 25857,
     "hashes": [
       "333f15e8bc4ecacf168b399a988fe1e7"
-    ]
-  },
-  {
-    "title": "Sega Sports 1",
-    "id": 26953,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "61c6f43629f218f75e9e78ff2e59bf55"
     ]
   },
   {
@@ -17357,7 +17865,9 @@
     "forumTopicId": 5306,
     "hashes": [
       "53090bcd67a0b6262f71ef7c5838c02b",
-      "8012223c849b09beb3b11b95b271f94a"
+      "8012223c849b09beb3b11b95b271f94a",
+      "abec62958b0d115b366b808beb5b8da2",
+      "634a2cd5fe883d6178b25679f690eb51"
     ]
   },
   {
@@ -17433,7 +17943,8 @@
     "forumTopicId": 1493,
     "hashes": [
       "5111aa25931e6789ce4972bc6bafaa04",
-      "4b4acbe75ff7aaeb534ab78ed95910d1"
+      "4b4acbe75ff7aaeb534ab78ed95910d1",
+      "4ada3f1cb2306565035a6a6ecbe915d5"
     ]
   },
   {
@@ -17603,9 +18114,9 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/006306.png",
-    "numAchievements": 45,
+    "numAchievements": 44,
     "numLeaderboards": 0,
-    "points": 561,
+    "points": 551,
     "dateModified": "2020-10-16 00:19:20",
     "forumTopicId": 2302,
     "hashes": [
@@ -17693,10 +18204,10 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/064810.png",
-    "numAchievements": 11,
+    "numAchievements": 32,
     "numLeaderboards": 5,
-    "points": 110,
-    "dateModified": "2024-12-03 14:45:25",
+    "points": 371,
+    "dateModified": "2026-11-07 19:18:19",
     "forumTopicId": 1832,
     "hashes": [
       "bc5d2dadfa64e26d851af8c294c38436"
@@ -17785,13 +18296,28 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/110374.png",
-    "numAchievements": 29,
+    "numAchievements": 63,
     "numLeaderboards": 0,
-    "points": 296,
-    "dateModified": "2025-10-07 23:09:00",
+    "points": 500,
+    "dateModified": "2026-05-25 00:13:20",
     "forumTopicId": 17082,
     "hashes": [
       "893aadeb9f9084e0eaccd80a05bc8707"
+    ]
+  },
+  {
+    "title": "Sonic 3 & Knuckles [Subset - Miles Delivery Service]",
+    "id": 38664,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/146361.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 36195,
+    "hashes": [
+      "699f96a7aa2836fd5e6bf0e5c3bb4b3f"
     ]
   },
   {
@@ -17825,6 +18351,23 @@
     ]
   },
   {
+    "title": "Sonic Spinball",
+    "id": 15,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/077489.png",
+    "numAchievements": 68,
+    "numLeaderboards": 8,
+    "points": 500,
+    "dateModified": "2025-11-22 21:31:00",
+    "forumTopicId": 164,
+    "hashes": [
+      "3a12dc6b4f41681e0dc0ae3b2f894b4f",
+      "800c7c12bc1eae7ddb61186875b29733",
+      "841e347b30a6e298ee2b0c722f19fe74"
+    ]
+  },
+  {
     "title": "Sonic the Hedgehog",
     "id": 1,
     "consoleId": 1,
@@ -17838,7 +18381,8 @@
     "hashes": [
       "1b1d9ac862c387367e904036114c4825",
       "1bc674be034e43c96b86487ac69d9293",
-      "4382459fead8b3790199b68fd3b0fc76"
+      "4382459fead8b3790199b68fd3b0fc76",
+      "4bc7004a33043e50f7a440e037d3f328"
     ]
   },
   {
@@ -17873,6 +18417,21 @@
     ]
   },
   {
+    "title": "Sonic The Hedgehog 2 [Subset - Glitch Showcase]",
+    "id": 42799,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/159095.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 37389,
+    "hashes": [
+      "835f0e499fc14ee1f27b2c247a59ab8d"
+    ]
+  },
+  {
     "title": "Sonic the Hedgehog 3",
     "id": 21,
     "consoleId": 1,
@@ -17887,23 +18446,6 @@
       "62be3de2299c8189252536430260edf5",
       "ab74fc7f42ce9b4a8f760d12cae69a2a",
       "d724ea4dd417fe330c9dcfd955c596b2"
-    ]
-  },
-  {
-    "title": "Sonic the Hedgehog Spinball",
-    "id": 15,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/077489.png",
-    "numAchievements": 68,
-    "numLeaderboards": 8,
-    "points": 500,
-    "dateModified": "2025-11-22 21:31:00",
-    "forumTopicId": 164,
-    "hashes": [
-      "3a12dc6b4f41681e0dc0ae3b2f894b4f",
-      "800c7c12bc1eae7ddb61186875b29733",
-      "841e347b30a6e298ee2b0c722f19fe74"
     ]
   },
   {
@@ -18002,9 +18544,9 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/077469.png",
-    "numAchievements": 23,
+    "numAchievements": 22,
     "numLeaderboards": 0,
-    "points": 450,
+    "points": 425,
     "dateModified": "2022-09-25 11:35:42",
     "forumTopicId": 5009,
     "hashes": [
@@ -18035,7 +18577,7 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-02-12 19:01:55",
     "forumTopicId": 4010,
     "hashes": [
       "af2a9fdd4a378593e47289eb8068164d"
@@ -18046,7 +18588,7 @@
     "id": 349,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/071510.png",
+    "imageIcon": "/Images/129212.png",
     "numAchievements": 29,
     "numLeaderboards": 1,
     "points": 295,
@@ -18061,7 +18603,7 @@
     "id": 4074,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/125401.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -18069,21 +18611,6 @@
     "forumTopicId": null,
     "hashes": [
       "16205f67804ec434085121f3c4a81bf5"
-    ]
-  },
-  {
-    "title": "Spider-Man and Venom: Separation Anxiety",
-    "id": 570,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/122164.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "41d79267b01e983c0956151de10d9646"
     ]
   },
   {
@@ -18122,15 +18649,13 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/048203.png",
-    "numAchievements": 20,
-    "numLeaderboards": 0,
-    "points": 305,
-    "dateModified": "2022-11-29 14:49:24",
+    "numAchievements": 26,
+    "numLeaderboards": 1,
+    "points": 350,
+    "dateModified": "2026-08-04 18:06:55",
     "forumTopicId": 6349,
     "hashes": [
-      "d0d14e031b6a62c733414e1039a51df3",
-      "e82c84434552a2f4d0db073b23cf669c",
-      "ef2dc6223949eaf84f14e270874a5fff"
+      "d0d14e031b6a62c733414e1039a51df3"
     ]
   },
   {
@@ -18247,7 +18772,7 @@
     "id": 4457,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/049764.png",
+    "imageIcon": "/Images/124342.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -18310,7 +18835,7 @@
     "id": 324,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/109351.png",
+    "imageIcon": "/Images/149003.png",
     "numAchievements": 18,
     "numLeaderboards": 0,
     "points": 90,
@@ -18360,16 +18885,32 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/120551.png",
-    "numAchievements": 22,
+    "numAchievements": 40,
     "numLeaderboards": 9,
-    "points": 331,
-    "dateModified": "2025-11-16 18:47:22",
+    "points": 626,
+    "dateModified": "2026-03-31 01:50:43",
     "forumTopicId": 116,
     "hashes": [
       "782c722ecc60d00456869563acba23e9",
       "c53faea21ca58de2282a8f1a210527ba",
       "cb75d5a6919b61efe917bea5762c1cb7",
       "f22b80a555d989119286ab5bc9bd0a24"
+    ]
+  },
+  {
+    "title": "Streets of Rage 2 [Subset - Mania]",
+    "id": 38069,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/124965.png",
+    "numAchievements": 18,
+    "numLeaderboards": 0,
+    "points": 630,
+    "dateModified": "2026-03-13 04:23:37",
+    "forumTopicId": 34679,
+    "hashes": [
+      "de5c60548b7679121b4e737d233e7790",
+      "95251c64c988adbd11a8f714b13df544"
     ]
   },
   {
@@ -18535,7 +19076,7 @@
     "id": 16,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000860.png",
+    "imageIcon": "/Images/166552.png",
     "numAchievements": 21,
     "numLeaderboards": 4,
     "points": 330,
@@ -18623,21 +19164,6 @@
       "0948aa1acc9f21a966b052a8ee385884",
       "868678804d33e96cd0bae20321c09a96",
       "ded2b235f625424f353c13c4d3a2cf89"
-    ]
-  },
-  {
-    "title": "Super Off Road",
-    "id": 2389,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "539e2797cf613f39115cc86ae005d705"
     ]
   },
   {
@@ -18828,21 +19354,6 @@
     ]
   },
   {
-    "title": "T2: Terminator 2 - Judgment Day",
-    "id": 155,
-    "consoleId": 1,
-    "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/077833.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "32f931827159663d6bf27c12949b1875"
-    ]
-  },
-  {
     "title": "T2: The Arcade Game",
     "id": 2400,
     "consoleId": 1,
@@ -18893,10 +19404,10 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/079942.png",
-    "numAchievements": 0,
-    "numLeaderboards": 1,
-    "points": 0,
-    "dateModified": "2026-01-07 22:43:53",
+    "numAchievements": 45,
+    "numLeaderboards": 27,
+    "points": 378,
+    "dateModified": "2026-06-07 20:50:47",
     "forumTopicId": 32365,
     "hashes": [
       "ae816c5017578267060fd4733586cba7"
@@ -18938,7 +19449,7 @@
     "id": 8441,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/131390.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -19105,6 +19616,21 @@
     ]
   },
   {
+    "title": "Terminator 2: Judgment Day",
+    "id": 155,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/142349.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "32f931827159663d6bf27c12949b1875"
+    ]
+  },
+  {
     "title": "Tetris (M2)",
     "id": 30901,
     "consoleId": 1,
@@ -19170,10 +19696,10 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/035789.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 24,
+    "numLeaderboards": 1,
+    "points": 156,
+    "dateModified": "2026-02-25 21:58:20",
     "forumTopicId": 17095,
     "hashes": [
       "bbe09e07009bf4e24e9300b02e05a6c5"
@@ -19229,7 +19755,7 @@
     "id": 2382,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/044995.png",
+    "imageIcon": "/Images/168086.png",
     "numAchievements": 21,
     "numLeaderboards": 0,
     "points": 185,
@@ -19245,11 +19771,11 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/075085.png",
-    "numAchievements": 0,
+    "numAchievements": 37,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 306,
+    "dateModified": "2026-04-20 23:17:45",
+    "forumTopicId": 35316,
     "hashes": [
       "135e1eb555ef5cf661b8c9ae953985c3"
     ]
@@ -19259,7 +19785,7 @@
     "id": 1360,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/062849.png",
+    "imageIcon": "/Images/123952.png",
     "numAchievements": 21,
     "numLeaderboards": 0,
     "points": 270,
@@ -19269,6 +19795,22 @@
       "2e083a43e387675cc817282da565dd55",
       "60ea3535c8a939d26ded83bde0f4809d",
       "e95d51aa0d45be974c59aa4b16c09d84"
+    ]
+  },
+  {
+    "title": "The Flintstones (Ocean)",
+    "id": 24621,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0f93cb052e285e5474f4a20d7111ec1a",
+      "27eb1bcbc8fe09f113d038255138d04d"
     ]
   },
   {
@@ -19306,7 +19848,7 @@
     "id": 4296,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/127418.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -19336,7 +19878,7 @@
     "id": 313,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/063208.png",
+    "imageIcon": "/Images/147862.png",
     "numAchievements": 19,
     "numLeaderboards": 0,
     "points": 300,
@@ -19351,7 +19893,7 @@
     "id": 4300,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128878.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -19399,9 +19941,9 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/059307.png",
-    "numAchievements": 59,
+    "numAchievements": 52,
     "numLeaderboards": 0,
-    "points": 730,
+    "points": 515,
     "dateModified": "2025-11-23 22:50:53",
     "forumTopicId": 7648,
     "hashes": [
@@ -19674,7 +20216,7 @@
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/029621.png",
     "numAchievements": 42,
-    "numLeaderboards": 0,
+    "numLeaderboards": 3,
     "points": 360,
     "dateModified": "2024-12-08 19:17:37",
     "forumTopicId": 2102,
@@ -19703,7 +20245,7 @@
     "id": 649,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/050233.png",
+    "imageIcon": "/Images/144008.png",
     "numAchievements": 37,
     "numLeaderboards": 0,
     "points": 231,
@@ -19718,7 +20260,7 @@
     "id": 1375,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/126769.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -19791,7 +20333,7 @@
     ]
   },
   {
-    "title": "Thunder Force IV | Lightening Force: Quest for the Darkstar",
+    "title": "Thunder Force IV",
     "id": 293,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -19828,10 +20370,10 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/117474.png",
-    "numAchievements": 0,
+    "numAchievements": 21,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 203,
+    "dateModified": "2026-11-04 01:12:00",
     "forumTopicId": 5296,
     "hashes": [
       "54c4482886c06d78c4a1356168d47c71"
@@ -19937,7 +20479,7 @@
     "id": 806,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/094473.png",
+    "imageIcon": "/Images/129036.png",
     "numAchievements": 62,
     "numLeaderboards": 0,
     "points": 500,
@@ -20105,7 +20647,7 @@
     "imageIcon": "/Images/065387.png",
     "numAchievements": 32,
     "numLeaderboards": 0,
-    "points": 330,
+    "points": 311,
     "dateModified": "2024-12-08 21:00:14",
     "forumTopicId": 3006,
     "hashes": [
@@ -20193,9 +20735,9 @@
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/078313.png",
-    "numAchievements": 27,
+    "numAchievements": 24,
     "numLeaderboards": 3,
-    "points": 424,
+    "points": 364,
     "dateModified": "2025-11-17 11:54:43",
     "forumTopicId": 2573,
     "hashes": [
@@ -20344,7 +20886,7 @@
     "id": 70,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/105572.png",
+    "imageIcon": "/Images/145191.png",
     "numAchievements": 43,
     "numLeaderboards": 0,
     "points": 399,
@@ -20387,7 +20929,7 @@
     ]
   },
   {
-    "title": "Ultracore | Hardcore",
+    "title": "Ultracore",
     "id": 16566,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -20406,7 +20948,7 @@
     "id": 2261,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/131375.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -20516,7 +21058,7 @@
     "numAchievements": 51,
     "numLeaderboards": 8,
     "points": 500,
-    "dateModified": "2023-04-24 23:40:07",
+    "dateModified": "2026-03-31 03:40:57",
     "forumTopicId": 2940,
     "hashes": [
       "9511b0a968cc1903944a475570dc071f",
@@ -20558,7 +21100,7 @@
     "id": 25,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/025038.png",
+    "imageIcon": "/Images/162761.png",
     "numAchievements": 47,
     "numLeaderboards": 0,
     "points": 373,
@@ -20574,7 +21116,7 @@
     "id": 1443,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/046319.png",
+    "imageIcon": "/Images/162762.png",
     "numAchievements": 38,
     "numLeaderboards": 0,
     "points": 400,
@@ -20582,6 +21124,21 @@
     "forumTopicId": 7041,
     "hashes": [
       "9666d682cc7c69b26b834b4d8a949277"
+    ]
+  },
+  {
+    "title": "Venom and Spider-Man: Separation Anxiety",
+    "id": 570,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/122164.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "41d79267b01e983c0956151de10d9646"
     ]
   },
   {
@@ -20600,15 +21157,30 @@
     ]
   },
   {
+    "title": "Viewpoint",
+    "id": 40500,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "8cd197ae13fa8b4e93cc109502db957b"
+    ]
+  },
+  {
     "title": "Virtua Fighter 2",
     "id": 92,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
     "imageIcon": "/Images/071843.png",
-    "numAchievements": 13,
-    "numLeaderboards": 0,
-    "points": 145,
-    "dateModified": "2025-10-24 19:10:16",
+    "numAchievements": 18,
+    "numLeaderboards": 3,
+    "points": 118,
+    "dateModified": "2026-08-27 01:37:48",
     "forumTopicId": 3146,
     "hashes": [
       "61b922208e0518a2e127939d374a43cb",
@@ -20681,7 +21253,7 @@
     "id": 36303,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129314.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -20812,6 +21384,22 @@
     ]
   },
   {
+    "title": "Waterworld",
+    "id": 4501,
+    "consoleId": 1,
+    "consoleName": "Genesis/Mega Drive",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1b578a6a735966aa8ccfd677eaa3812a",
+      "76b090a5576d688e846cad8c54844da2"
+    ]
+  },
+  {
     "title": "Wayne Gretzky and the NHLPA All-Stars",
     "id": 8992,
     "consoleId": 1,
@@ -20831,7 +21419,7 @@
     "id": 4502,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/077712.png",
+    "imageIcon": "/Images/129575.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -20921,7 +21509,7 @@
     "id": 4507,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/144243.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -20947,7 +21535,7 @@
     ]
   },
   {
-    "title": "Wings of Wor | Gynoug",
+    "title": "Wings of Wor",
     "id": 330,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -20983,7 +21571,7 @@
     "id": 9275,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124305.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -21044,7 +21632,7 @@
     "id": 262,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/055398.png",
+    "imageIcon": "/Images/172885.png",
     "numAchievements": 29,
     "numLeaderboards": 0,
     "points": 550,
@@ -21077,7 +21665,7 @@
     "id": 7430,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129903.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -21353,7 +21941,7 @@
     "id": 102,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/078323.png",
+    "imageIcon": "/Images/125065.png",
     "numAchievements": 32,
     "numLeaderboards": 0,
     "points": 300,
@@ -21456,7 +22044,7 @@
     ]
   },
   {
-    "title": "Yu Yu Hakusho: Sunset Fighters | Yuu Yuu Hakusho: Makyo Toitsusen",
+    "title": "Yuu Yuu Hakusho: Makyo Toitsusen",
     "id": 4521,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
@@ -21585,11 +22173,11 @@
     "id": 1355,
     "consoleId": 1,
     "consoleName": "Genesis/Mega Drive",
-    "imageIcon": "/Images/075065.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2026-01-07 22:22:24",
+    "imageIcon": "/Images/145310.png",
+    "numAchievements": 74,
+    "numLeaderboards": 74,
+    "points": 285,
+    "dateModified": "2026-07-21 05:56:03",
     "forumTopicId": 33559,
     "hashes": [
       "dcb24422572d9acf8dc158aa734ebb79"
