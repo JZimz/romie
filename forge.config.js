@@ -3,11 +3,35 @@ import { FusesPlugin } from '@electron-forge/plugin-fuses';
 import { FuseV1Options, FuseVersion } from '@electron/fuses';
 import { execSync } from 'node:child_process';
 import path from 'node:path';
-import { readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 
 const S3_BUCKET = 'romie.jzimz.com';
 const S3_REGION = 'us-east-1';
 const CDN_URL = `https://romie.jzimz.com`;
+
+/**
+ * better-sqlite3 and node-rcheevos ship prebuilt binaries for every platform in
+ * their npm package. Keep only the one this build targets: the others are dead
+ * weight, and rpmbuild's strip step aborts on binaries for a foreign CPU.
+ * (Electron is glibc-only, so better-sqlite3's linuxmusl builds are never used.)
+ */
+function pruneForeignPrebuilds(buildPath, platform, arch) {
+  const target = `${platform}-${arch}`;
+  const prebuildDirs = {
+    'better-sqlite3': `${target}.node`,
+    'node-rcheevos': target,
+  };
+
+  for (const [moduleName, keep] of Object.entries(prebuildDirs)) {
+    const dir = path.join(buildPath, 'node_modules', moduleName, 'prebuilds');
+    if (!existsSync(path.join(dir, keep))) {
+      throw new Error(`${moduleName} has no prebuild for ${target}`);
+    }
+    for (const entry of readdirSync(dir)) {
+      if (entry !== keep) rmSync(path.join(dir, entry), { recursive: true, force: true });
+    }
+  }
+}
 
 export default {
   packagerConfig: {
@@ -60,7 +84,7 @@ export default {
     // Note: This hook is needed because @electron-forge/plugin-vite doesn't package
     // external dependencies. We mark better-sqlite3 as external (Vite can't bundle
     // native modules), so we manually install it during packaging.
-    packageAfterCopy(_forgeConfig, buildPath) {
+    packageAfterCopy(_forgeConfig, buildPath, _electronVersion, platform, arch) {
       try {
         const pkg = JSON.parse(readFileSync(path.join(process.cwd(), 'package.json'), 'utf8'));
         const nativeModules = ['better-sqlite3', 'node-rcheevos'];
@@ -79,6 +103,8 @@ export default {
           cwd: buildPath,
           stdio: 'inherit',
         });
+
+        pruneForeignPrebuilds(buildPath, platform, arch);
       } catch (error) {
         throw new Error(`Failed to install native modules during packaging: ${error.message}`);
       }
