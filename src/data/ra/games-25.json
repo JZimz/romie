@@ -77,6 +77,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ ~Demo~ SpongeBob PixelPants",
+    "id": 38059,
+    "consoleId": 25,
+    "consoleName": "Atari 2600",
+    "imageIcon": "/Images/124782.png",
+    "numAchievements": 6,
+    "numLeaderboards": 0,
+    "points": 8,
+    "dateModified": "2026-02-23 19:01:20",
+    "forumTopicId": 34614,
+    "hashes": [
+      "76b970b1497e9ec92ee9209895f4d682"
+    ]
+  },
+  {
     "title": "~Homebrew~ ~Demo~ Touhou",
     "id": 29062,
     "consoleId": 25,
@@ -415,14 +430,30 @@
     "id": 33605,
     "consoleId": 25,
     "consoleName": "Atari 2600",
+    "imageIcon": "/Images/162271.png",
+    "numAchievements": 18,
+    "numLeaderboards": 0,
+    "points": 305,
+    "dateModified": "2026-09-23 22:55:39",
+    "forumTopicId": 30796,
+    "hashes": [
+      "586e564c757288003b7f97ec25dd3430"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Donkey Kong VCS",
+    "id": 38179,
+    "consoleId": 25,
+    "consoleName": "Atari 2600",
     "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": "2025-05-07 20:00:15",
-    "forumTopicId": 30796,
+    "dateModified": null,
+    "forumTopicId": null,
     "hashes": [
-      "586e564c757288003b7f97ec25dd3430"
+      "f1ae6305fa33a948e36deb0ef12af852",
+      "494cda91cc640551b4898c82be058dd9"
     ]
   },
   {
@@ -568,7 +599,7 @@
     "id": 25395,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/080973.png",
+    "imageIcon": "/Images/133950.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -890,11 +921,11 @@
     "consoleId": 25,
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/119249.png",
-    "numAchievements": 0,
+    "numAchievements": 15,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 83,
+    "dateModified": "2026-06-10 20:58:57",
+    "forumTopicId": 35899,
     "hashes": [
       "1c11a231ef51cd45075d9c3c30c9621a"
     ]
@@ -953,7 +984,7 @@
     "numAchievements": 42,
     "numLeaderboards": 3,
     "points": 425,
-    "dateModified": "2023-08-27 13:00:25",
+    "dateModified": "2026-04-09 22:53:33",
     "forumTopicId": 10149,
     "hashes": [
       "91f0a708eeb93c133e9672ad2c8e0429"
@@ -1210,7 +1241,7 @@
     "id": 14725,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/028317.png",
+    "imageIcon": "/Images/150402.png",
     "numAchievements": 6,
     "numLeaderboards": 1,
     "points": 30,
@@ -1297,6 +1328,22 @@
     ]
   },
   {
+    "title": "~Homebrew~ Star Castle Arcade",
+    "id": 38048,
+    "consoleId": 25,
+    "consoleName": "Atari 2600",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2418fa5ecfb685f7bb70bc4527e9d966",
+      "0653285db216755085bd025b93ea6a25"
+    ]
+  },
+  {
     "title": "~Homebrew~ StarGiraf",
     "id": 37912,
     "consoleId": 25,
@@ -1378,7 +1425,7 @@
     "id": 36936,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/146602.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1414,7 +1461,9 @@
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
-    "hashes": []
+    "hashes": [
+      "daef7d8e5a09981c4aa81573d4dbb380"
+    ]
   },
   {
     "title": "~Homebrew~ Thrust+ Platinum Edition",
@@ -1739,12 +1788,12 @@
     "id": 13003,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/067001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/129073.png",
+    "numAchievements": 9,
+    "numLeaderboards": 2,
+    "points": 21,
+    "dateModified": "2026-05-09 19:29:19",
+    "forumTopicId": 35818,
     "hashes": [
       "a3486c0b8110d9d4b1db5d8a280723c6"
     ]
@@ -2129,7 +2178,7 @@
     "id": 36705,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129725.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2459,7 +2508,7 @@
     "id": 15771,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/031550.png",
+    "imageIcon": "/Images/152850.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2650,7 +2699,7 @@
     ]
   },
   {
-    "title": "~Z~ No Hash 12722",
+    "title": "~Z~ Deprecated Page 12722",
     "id": 12722,
     "consoleId": 25,
     "consoleName": "Atari 2600",
@@ -2679,6 +2728,21 @@
     ]
   },
   {
+    "title": "A Game of Concentration",
+    "id": 32884,
+    "consoleId": 25,
+    "consoleName": "Atari 2600",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "102672bbd7e25cd79f4384dd7214c32b"
+    ]
+  },
+  {
     "title": "Acid Drop",
     "id": 12902,
     "consoleId": 25,
@@ -2698,7 +2762,7 @@
     "id": 11778,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/047138.png",
+    "imageIcon": "/Images/150630.png",
     "numAchievements": 12,
     "numLeaderboards": 3,
     "points": 75,
@@ -2730,11 +2794,11 @@
     "consoleId": 25,
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/106666.png",
-    "numAchievements": 43,
-    "numLeaderboards": 8,
-    "points": 800,
-    "dateModified": "2024-12-14 18:45:56",
-    "forumTopicId": 10782,
+    "numAchievements": 36,
+    "numLeaderboards": 16,
+    "points": 440,
+    "dateModified": "2026-05-01 22:16:36",
+    "forumTopicId": 35737,
     "hashes": [
       "35be55426c1fec32dfb503b4f0651572"
     ]
@@ -2755,7 +2819,7 @@
     ]
   },
   {
-    "title": "Air-Sea Battle | Target Fun",
+    "title": "Air-Sea Battle",
     "id": 13100,
     "consoleId": 25,
     "consoleName": "Atari 2600",
@@ -2791,10 +2855,10 @@
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/024672.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 4,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-09-18 16:35:45",
+    "forumTopicId": 37497,
     "hashes": [
       "f1a0a23e6464d954e3a9579c4ccd01c8"
     ]
@@ -2820,11 +2884,11 @@
     "id": 13207,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/124504.png",
+    "numAchievements": 13,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 46,
+    "dateModified": "2026-02-15 22:24:54",
     "forumTopicId": 14497,
     "hashes": [
       "a5d82e469a499a41cfb6e459eba89ad0"
@@ -2926,11 +2990,11 @@
     "consoleId": 25,
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/116398.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": 15741,
+    "numAchievements": 10,
+    "numLeaderboards": 10,
+    "points": 76,
+    "dateModified": "2026-06-20 21:13:38",
+    "forumTopicId": 36383,
     "hashes": [
       "3f540a30fdee0b20aed7288e4a5ea528"
     ]
@@ -2963,6 +3027,22 @@
     "forumTopicId": null,
     "hashes": [
       "826481f6fc53ea47c9f272f7050eedf7"
+    ]
+  },
+  {
+    "title": "Bachelor Party",
+    "id": 38144,
+    "consoleId": 25,
+    "consoleName": "Atari 2600",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5b124850de9eea66781a50b2e9837000",
+      "274d17ccd825ef9c728d68394b4569d2"
     ]
   },
   {
@@ -3227,10 +3307,10 @@
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/096057.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 1,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-10-28 06:05:43",
+    "forumTopicId": 38123,
     "hashes": [
       "2823364702595feea24a3fbee138a243"
     ]
@@ -3297,7 +3377,7 @@
     ]
   },
   {
-    "title": "Breakout | Breakaway IV",
+    "title": "Breakout",
     "id": 13830,
     "consoleId": 25,
     "consoleName": "Atari 2600",
@@ -3477,7 +3557,7 @@
     ]
   },
   {
-    "title": "Casino | Poker Plus",
+    "title": "Casino",
     "id": 32882,
     "consoleId": 25,
     "consoleName": "Atari 2600",
@@ -3500,7 +3580,7 @@
     "numAchievements": 10,
     "numLeaderboards": 2,
     "points": 70,
-    "dateModified": "2026-01-18 19:30:56",
+    "dateModified": "2026-02-26 03:41:10",
     "forumTopicId": 34043,
     "hashes": [
       "76f66ce3b83d7a104a899b4b3354a2f2"
@@ -3541,12 +3621,12 @@
     "id": 33731,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/150579.png",
+    "numAchievements": 11,
+    "numLeaderboards": 1,
+    "points": 79,
+    "dateModified": "2026-04-11 05:18:50",
+    "forumTopicId": 35164,
     "hashes": [
       "ace319dc4f76548659876741a6690d57"
     ]
@@ -3572,10 +3652,10 @@
     "consoleId": 25,
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/111497.png",
-    "numAchievements": 0,
+    "numAchievements": 9,
     "numLeaderboards": 3,
-    "points": 0,
-    "dateModified": "2026-01-12 22:47:46",
+    "points": 67,
+    "dateModified": "2026-02-27 01:13:43",
     "forumTopicId": 7992,
     "hashes": [
       "3f5a43602f960ede330cd2f43a25139e"
@@ -3612,6 +3692,22 @@
     ]
   },
   {
+    "title": "Chuck Norris Superkicks",
+    "id": 40518,
+    "consoleId": 25,
+    "consoleName": "Atari 2600",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3f58f972276d1e4e0e09582521ed7a5b",
+      "e5d72ff8bab4450be57785cc9e83f3c0"
+    ]
+  },
+  {
     "title": "Circus Atari",
     "id": 13058,
     "consoleId": 25,
@@ -3625,6 +3721,21 @@
     "hashes": [
       "30e0ab8be713208ae9a978b34e9e8e8c",
       "a7b96a8150600b3e800a4689c3ec60a2"
+    ]
+  },
+  {
+    "title": "Coco Nuts",
+    "id": 49852,
+    "consoleId": 25,
+    "consoleName": "Atari 2600",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1e587ca91518a47753a28217cd4fd586"
     ]
   },
   {
@@ -3648,7 +3759,7 @@
     "id": 14062,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/102307.png",
+    "imageIcon": "/Images/144294.png",
     "numAchievements": 15,
     "numLeaderboards": 0,
     "points": 99,
@@ -3708,7 +3819,7 @@
     "id": 16346,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/057557.png",
+    "imageIcon": "/Images/167928.png",
     "numAchievements": 12,
     "numLeaderboards": 1,
     "points": 370,
@@ -3791,6 +3902,23 @@
     "forumTopicId": null,
     "hashes": [
       "55ef7b65066428367844342ed59f956c"
+    ]
+  },
+  {
+    "title": "Criminal Pursuit",
+    "id": 38090,
+    "consoleId": 25,
+    "consoleName": "Atari 2600",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "48f18d69799a5f5451a5f0d17876acef",
+      "07973be3ecfd55235bf59aa56bdef28c",
+      "fcbbd0a407d3ff7bf857b8a399280ea1"
     ]
   },
   {
@@ -3937,7 +4065,7 @@
     "numAchievements": 13,
     "numLeaderboards": 10,
     "points": 271,
-    "dateModified": "2025-12-13 02:03:03",
+    "dateModified": "2026-03-19 03:55:16",
     "forumTopicId": 11211,
     "hashes": [
       "b12a7f63787a6bb08e683837a8ed3f18"
@@ -4069,11 +4197,11 @@
     "consoleId": 25,
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/086760.png",
-    "numAchievements": 0,
+    "numAchievements": 10,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 170,
+    "dateModified": "2026-10-11 23:21:19",
+    "forumTopicId": 37941,
     "hashes": [
       "7e2fe40a788e56765fe56a3576019968"
     ]
@@ -4139,7 +4267,7 @@
     ]
   },
   {
-    "title": "Egg-o-Mania",
+    "title": "Eggomania",
     "id": 13063,
     "consoleId": 25,
     "consoleName": "Atari 2600",
@@ -4188,7 +4316,7 @@
     "id": 14388,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129396.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4279,7 +4407,7 @@
     "id": 34113,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124837.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4365,7 +4493,7 @@
     ]
   },
   {
-    "title": "Flag Capture | Capture",
+    "title": "Flag Capture",
     "id": 33177,
     "consoleId": 25,
     "consoleName": "Atari 2600",
@@ -4474,7 +4602,7 @@
     "id": 20375,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/113326.png",
+    "imageIcon": "/Images/137418.png",
     "numAchievements": 11,
     "numLeaderboards": 1,
     "points": 61,
@@ -4659,7 +4787,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35051,
     "hashes": [
       "c16c79aad6272baffb8aae9a7fff0864"
     ]
@@ -4800,7 +4928,7 @@
     ]
   },
   {
-    "title": "Home Run | Baseball",
+    "title": "Home Run",
     "id": 33179,
     "consoleId": 25,
     "consoleName": "Atari 2600",
@@ -4815,7 +4943,7 @@
     ]
   },
   {
-    "title": "Human Cannonball | Cannon Man",
+    "title": "Human Cannonball",
     "id": 14426,
     "consoleId": 25,
     "consoleName": "Atari 2600",
@@ -4827,21 +4955,6 @@
     "forumTopicId": 9189,
     "hashes": [
       "7972e5101fa548b952d852db24ad6060"
-    ]
-  },
-  {
-    "title": "Hunt & Score | Memory Match",
-    "id": 32884,
-    "consoleId": 25,
-    "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "102672bbd7e25cd79f4384dd7214c32b"
     ]
   },
   {
@@ -4880,10 +4993,10 @@
     "consoleId": 25,
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/111909.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 18,
+    "numLeaderboards": 6,
+    "points": 100,
+    "dateModified": "2026-08-29 18:18:51",
     "forumTopicId": 7551,
     "hashes": [
       "c5301f549d0722049bb0add6b10d1e09"
@@ -4909,7 +5022,7 @@
     "id": 17322,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/070490.png",
+    "imageIcon": "/Images/140804.png",
     "numAchievements": 12,
     "numLeaderboards": 3,
     "points": 125,
@@ -4954,7 +5067,7 @@
     "id": 11811,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/051580.png",
+    "imageIcon": "/Images/166237.png",
     "numAchievements": 15,
     "numLeaderboards": 1,
     "points": 15,
@@ -5059,12 +5172,12 @@
     "id": 25623,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/129793.png",
+    "numAchievements": 9,
+    "numLeaderboards": 4,
+    "points": 80,
+    "dateModified": "2026-05-29 18:11:33",
+    "forumTopicId": 36067,
     "hashes": [
       "e21ee3541ebd2c23e817ffb449939c37"
     ]
@@ -5239,11 +5352,11 @@
     "id": 25343,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/097394.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/128333.png",
+    "numAchievements": 12,
+    "numLeaderboards": 4,
+    "points": 177,
+    "dateModified": "2026-04-28 21:37:39",
     "forumTopicId": 22827,
     "hashes": [
       "3b76242691730b2dd22ec0ceab351bc6"
@@ -5359,7 +5472,7 @@
     "id": 34114,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171235.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5630,7 +5743,7 @@
     "id": 34160,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124833.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5664,7 +5777,7 @@
     "numAchievements": 6,
     "numLeaderboards": 4,
     "points": 50,
-    "dateModified": "2024-01-15 00:46:28",
+    "dateModified": "2026-02-09 18:31:10",
     "forumTopicId": 16080,
     "hashes": [
       "c9c25fc536de9a7cdc5b9a916c459110"
@@ -6303,6 +6416,21 @@
     ]
   },
   {
+    "title": "Red Sea Crossing",
+    "id": 41188,
+    "consoleId": 25,
+    "consoleName": "Atari 2600",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4eb4fd544805babafc375dcdb8c2a597"
+    ]
+  },
+  {
     "title": "Rescue Terra I",
     "id": 34162,
     "consoleId": 25,
@@ -6352,7 +6480,7 @@
     "id": 28209,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171407.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6457,7 +6585,7 @@
     "id": 34071,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171425.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6638,10 +6766,10 @@
     "consoleId": 25,
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/022322.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 10,
+    "numLeaderboards": 4,
+    "points": 44,
+    "dateModified": "2026-11-20 06:57:51",
     "forumTopicId": 8118,
     "hashes": [
       "f90b5da189f24d7e1a2117d8c8abc952"
@@ -6682,7 +6810,7 @@
     "id": 28842,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128025.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6728,11 +6856,11 @@
     "consoleId": 25,
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/087279.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 11,
+    "numLeaderboards": 1,
+    "points": 102,
+    "dateModified": "2026-11-05 21:34:41",
+    "forumTopicId": 38218,
     "hashes": [
       "947317a89af38a49c4864d6bdd6a91fb"
     ]
@@ -6758,11 +6886,11 @@
     "consoleId": 25,
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/106720.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 12,
+    "numLeaderboards": 3,
+    "points": 36,
+    "dateModified": "2026-06-20 02:32:55",
+    "forumTopicId": 36148,
     "hashes": [
       "5f7ae9a7f8d79a3b37e8fc841f65643a"
     ]
@@ -6893,11 +7021,11 @@
     "consoleId": 25,
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/021627.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 32,
+    "numLeaderboards": 27,
+    "points": 125,
+    "dateModified": "2026-10-27 22:26:01",
+    "forumTopicId": 37994,
     "hashes": [
       "5a8afe5422abbfb0a342fb15afd7415f"
     ]
@@ -7028,10 +7156,10 @@
     "consoleId": 25,
     "consoleName": "Atari 2600",
     "imageIcon": "/Images/108446.png",
-    "numAchievements": 16,
+    "numAchievements": 15,
     "numLeaderboards": 1,
-    "points": 156,
-    "dateModified": "2025-05-26 22:24:37",
+    "points": 131,
+    "dateModified": "2026-03-30 21:40:05",
     "forumTopicId": 29785,
     "hashes": [
       "03c3f7ba4585e349dd12bfa7b34b7729"
@@ -7057,7 +7185,7 @@
     "id": 13337,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/031560.png",
+    "imageIcon": "/Images/152849.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -7087,7 +7215,7 @@
     "id": 13074,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/031558.png",
+    "imageIcon": "/Images/126414.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -7102,7 +7230,7 @@
     "id": 13070,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/056791.png",
+    "imageIcon": "/Images/153006.png",
     "numAchievements": 23,
     "numLeaderboards": 16,
     "points": 250,
@@ -7489,6 +7617,21 @@
     ]
   },
   {
+    "title": "Tapeworm",
+    "id": 38658,
+    "consoleId": 25,
+    "consoleName": "Atari 2600",
+    "imageIcon": "/Images/131028.png",
+    "numAchievements": 23,
+    "numLeaderboards": 0,
+    "points": 180,
+    "dateModified": "2026-06-11 01:18:39",
+    "forumTopicId": 36227,
+    "hashes": [
+      "de3d0e37729d85afcb25a8d052a6e236"
+    ]
+  },
+  {
     "title": "Tapper",
     "id": 12908,
     "consoleId": 25,
@@ -7501,6 +7644,21 @@
     "forumTopicId": 10638,
     "hashes": [
       "c0d2434348de72fa6edcc6d8e40f28d7"
+    ]
+  },
+  {
+    "title": "Tax Avoiders",
+    "id": 38712,
+    "consoleId": 25,
+    "consoleName": "Atari 2600",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a1ead9c181d67859aa93c44e40f1709c"
     ]
   },
   {
@@ -7555,11 +7713,11 @@
     "id": 13139,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/121234.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/147019.png",
+    "numAchievements": 18,
     "numLeaderboards": 4,
-    "points": 0,
-    "dateModified": "2025-12-10 15:04:01",
+    "points": 124,
+    "dateModified": "2026-02-15 00:28:01",
     "forumTopicId": 22455,
     "hashes": [
       "c73ae5ba5a0a3f3ac77f0a9e14770e73"
@@ -7825,7 +7983,7 @@
     "id": 13334,
     "consoleId": 25,
     "consoleName": "Atari 2600",
-    "imageIcon": "/Images/022307.png",
+    "imageIcon": "/Images/135594.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -7995,9 +8153,24 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37686,
     "hashes": [
       "eea0da9b987d661264cce69a7c13c3bd"
+    ]
+  },
+  {
+    "title": "Zoo Fun",
+    "id": 40036,
+    "consoleId": 25,
+    "consoleName": "Atari 2600",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "fb833ed50c865a9a505a125fc9d79a7e"
     ]
   }
 ]

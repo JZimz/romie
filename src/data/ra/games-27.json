@@ -1,5 +1,22 @@
 [
   {
+    "title": "'88 Games",
+    "id": 12699,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e7c03b166b91424fbf41bb9be7b2a773",
+      "eb4af01b0e2c3fca4d61064495eae8c5",
+      "f0d28525a6bada92b10152b1e908736c"
+    ]
+  },
+  {
     "title": "~Hack~ Donkey Kong Accelerate",
     "id": 28363,
     "consoleId": 27,
@@ -28,6 +45,21 @@
     "hashes": [
       "870862b4dd953aa41b824b00deef4bae",
       "efa3e20380304fb411aa33d759e84c37"
+    ]
+  },
+  {
+    "title": "~Hack~ Donkey Kong Bowser's Takeover",
+    "id": 45795,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/166546.png",
+    "numAchievements": 17,
+    "numLeaderboards": 1,
+    "points": 220,
+    "dateModified": "2026-10-24 21:51:28",
+    "forumTopicId": 38082,
+    "hashes": [
+      "ef61a077cf4e6527c24bf68f2c9a2c8a"
     ]
   },
   {
@@ -204,7 +236,7 @@
     "numAchievements": 18,
     "numLeaderboards": 0,
     "points": 241,
-    "dateModified": "2024-12-30 20:21:57",
+    "dateModified": "2026-03-10 08:44:38",
     "forumTopicId": 29124,
     "hashes": [
       "8361700448ff0c1d2848f97d19957c26"
@@ -215,6 +247,21 @@
     "id": 37875,
     "consoleId": 27,
     "consoleName": "Arcade",
+    "imageIcon": "/Images/168942.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 38320,
+    "hashes": [
+      "709deb0a84a8a792a19eb2cdd6fab63f"
+    ]
+  },
+  {
+    "title": "~Hack~ Marvel Super Heroes Tag",
+    "id": 45546,
+    "consoleId": 27,
+    "consoleName": "Arcade",
     "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
@@ -222,7 +269,22 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "709deb0a84a8a792a19eb2cdd6fab63f"
+      "913659e842ffd1f1060e53ac65a293e2"
+    ]
+  },
+  {
+    "title": "~Hack~ Marvel vs. Capcom: Clash of Super Heroes DHC",
+    "id": 45622,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "cff21d0eeca832dd4b81fde676ff4ef5"
     ]
   },
   {
@@ -253,6 +315,21 @@
     "forumTopicId": 12704,
     "hashes": [
       "1a51e5a1434e2db3f324e29cb9c78d8a"
+    ]
+  },
+  {
+    "title": "~Hack~ Mortal Kombat II Revision 4.0",
+    "id": 45316,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4e2db8d3705195ddeab950b9ccf523b9"
     ]
   },
   {
@@ -298,6 +375,51 @@
     "forumTopicId": 22074,
     "hashes": [
       "b045a8ffb012b8fd799e4a611abbf59c"
+    ]
+  },
+  {
+    "title": "~Hack~ Samurai Shodown II Perfect",
+    "id": 45619,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "bb5cc9713e0c31f2f8577b81fd7e2a62"
+    ]
+  },
+  {
+    "title": "~Hack~ Street Fighter Alpha 2 EX",
+    "id": 45317,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c6710ce7b0db67074d4e521ddac7af71"
+    ]
+  },
+  {
+    "title": "~Hack~ Street Fighter Alpha EX: Warriors' Dreams",
+    "id": 47982,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2e9310c5aed8ee4378692864b93b6557"
     ]
   },
   {
@@ -376,6 +498,21 @@
     ]
   },
   {
+    "title": "~Hack~ Street Fighter III: 3rd Strike Tag",
+    "id": 45607,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "301b789b4653612e084ef9854cd3d340"
+    ]
+  },
+  {
     "title": "~Hack~ Street Fighter Zero 3 Mix",
     "id": 19391,
     "consoleId": 27,
@@ -406,6 +543,21 @@
     ]
   },
   {
+    "title": "~Hack~ Super Street Fighter II Turbo Tag",
+    "id": 45599,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "cf2fcccd5b0cb5863e6b85987f263890"
+    ]
+  },
+  {
     "title": "~Hack~ Tempest Tubes",
     "id": 15654,
     "consoleId": 27,
@@ -425,7 +577,7 @@
     "id": 17370,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/048912.png",
+    "imageIcon": "/Images/159110.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -440,7 +592,7 @@
     "id": 33580,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/159662.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -455,7 +607,7 @@
     "id": 16269,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/048907.png",
+    "imageIcon": "/Images/159111.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -470,7 +622,7 @@
     "id": 28804,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/112967.png",
+    "imageIcon": "/Images/158051.png",
     "numAchievements": 76,
     "numLeaderboards": 0,
     "points": 740,
@@ -485,11 +637,11 @@
     "id": 17369,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/048712.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/159676.png",
+    "numAchievements": 92,
+    "numLeaderboards": 4,
+    "points": 640,
+    "dateModified": "2026-09-17 14:12:51",
     "forumTopicId": 12184,
     "hashes": [
       "692eb761c012d9bded45de479d1b899d"
@@ -526,6 +678,51 @@
     ]
   },
   {
+    "title": "~Hack~ Ultra Street Fighter II: The Final Challengers",
+    "id": 47983,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "df68e3a441f2aea5933021962248bc55"
+    ]
+  },
+  {
+    "title": "~Hack~ Vampire Savior Arrange",
+    "id": 47984,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "762638e1f7cb25222a47f5f16197a544"
+    ]
+  },
+  {
+    "title": "~Hack~ X-Men: Children of the Atom Tag",
+    "id": 45545,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "07048216245bada6c596d4c40893daff"
+    ]
+  },
+  {
     "title": "~Homebrew~ ~Demo~ GladMort",
     "id": 30702,
     "consoleId": 27,
@@ -553,6 +750,51 @@
     "forumTopicId": null,
     "hashes": [
       "c9c9bdc92546a7745f8cc7df0ec4b836"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Hypernoid",
+    "id": 38336,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "381f040f790db301f151000d5abe9ef6"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Knight's Chance",
+    "id": 38194,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3980b5a1617728a8f9a52ccf8d26e695"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Pac Manic Miner Man",
+    "id": 38110,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e60276422b741a6abf1279f51d5e2145"
     ]
   },
   {
@@ -853,7 +1095,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "0911c6a903e0c11c01a1422afa4682a7"
+      "0911c6a903e0c11c01a1422afa4682a7",
+      "1237779539369bd821e32bb2b41353dd"
     ]
   },
   {
@@ -884,7 +1127,9 @@
     "forumTopicId": null,
     "hashes": [
       "6249ee6b8e4f1751e48968ae2f8d20fb",
-      "85165a738938659898613fc54ba7b485"
+      "85165a738938659898613fc54ba7b485",
+      "695760badcf42e2c8ae050e91bfa6d79",
+      "fd17923b0dd9de2a98cbe9e8fde33dc1"
     ]
   },
   {
@@ -892,7 +1137,7 @@
     "id": 29676,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/152190.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -945,6 +1190,22 @@
     "forumTopicId": null,
     "hashes": [
       "ca7bf51209b2f3579720edbae2e75a77"
+    ]
+  },
+  {
+    "title": "~Prototype~ Led Storm Rally 2011",
+    "id": 15823,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/100186.png",
+    "numAchievements": 33,
+    "numLeaderboards": 10,
+    "points": 107,
+    "dateModified": "2024-08-31 00:21:24",
+    "forumTopicId": 26992,
+    "hashes": [
+      "4ae7b96bde0e9aae7a1f98c7da8111e7",
+      "f995af6611429193835171725be72fd5"
     ]
   },
   {
@@ -1253,7 +1514,7 @@
     "id": 15772,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/143728.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1351,7 +1612,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "7549a0cf206fcdfe53b18581a51a3d74"
+      "7549a0cf206fcdfe53b18581a51a3d74",
+      "b553115579284ad7bd6d45f2a1433088"
     ]
   },
   {
@@ -1465,7 +1727,7 @@
     "id": 15760,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/042390.png",
+    "imageIcon": "/Images/128253.png",
     "numAchievements": 45,
     "numLeaderboards": 0,
     "points": 290,
@@ -1569,6 +1831,32 @@
     ]
   },
   {
+    "title": "~Z~ Deprecated Page 13459",
+    "id": 13459,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": []
+  },
+  {
+    "title": "~Z~ Deprecated Page 14359",
+    "id": 14359,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2022-05-06 16:57:33",
+    "forumTopicId": 8881,
+    "hashes": []
+  },
+  {
     "title": "~Z~ Kaiser Knuckle",
     "id": 13587,
     "consoleId": 27,
@@ -1599,7 +1887,7 @@
     ]
   },
   {
-    "title": "10-Yard Fight | 10-Yard Fight '85 | Vs 10-Yard Fight",
+    "title": "10-Yard Fight",
     "id": 15607,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -1770,7 +2058,7 @@
     "id": 11958,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/095360.png",
+    "imageIcon": "/Images/144477.png",
     "numAchievements": 23,
     "numLeaderboards": 1,
     "points": 245,
@@ -1781,24 +2069,7 @@
     ]
   },
   {
-    "title": "2020 Super Baseball",
-    "id": 13399,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/088049.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": 18316,
-    "hashes": [
-      "5abdadf3ed47716f0ff7bbb44fd412ae",
-      "8225c652a9b3dccdf46fe521b9b288e7",
-      "b92314f3ee7bec96b3d832efef9a4095"
-    ]
-  },
-  {
-    "title": "3 Count Bout | Fire Suplex",
+    "title": "3 Count Bout",
     "id": 13620,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -1809,7 +2080,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "73b17e9bb51c3eb81df06faacbd57c7c"
+      "73b17e9bb51c3eb81df06faacbd57c7c",
+      "c2f7ad181d77e1be258b5c2136af64c8"
     ]
   },
   {
@@ -1862,7 +2134,7 @@
     "id": 11959,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/050582.png",
+    "imageIcon": "/Images/147002.png",
     "numAchievements": 15,
     "numLeaderboards": 3,
     "points": 135,
@@ -1873,28 +2145,11 @@
     ]
   },
   {
-    "title": "88 Games | Konami 88 | Hyper Sports Special",
-    "id": 12699,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "e7c03b166b91424fbf41bb9be7b2a773",
-      "eb4af01b0e2c3fca4d61064495eae8c5",
-      "f0d28525a6bada92b10152b1e908736c"
-    ]
-  },
-  {
-    "title": "A.B. Cop | Air Bike Cop",
+    "title": "A.B. Cop",
     "id": 11964,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/164531.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1965,7 +2220,7 @@
     ]
   },
   {
-    "title": "Acrobatic Dog-Fight | Butten-Ohara's Suit-Cha Lucka Dog-Fight",
+    "title": "Acrobatic Dog-Fight",
     "id": 13832,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -2072,7 +2327,8 @@
     "dateModified": "2023-02-25 01:30:34",
     "forumTopicId": 6281,
     "hashes": [
-      "34c37a308e48622cde50f3da39687796"
+      "34c37a308e48622cde50f3da39687796",
+      "2d0c498eff06008b57e49d8eea4230a2"
     ]
   },
   {
@@ -2087,11 +2343,12 @@
     "dateModified": "2025-11-14 16:28:53",
     "forumTopicId": 6758,
     "hashes": [
-      "c52cfe7543f7cca1ec21e873c1e9746b"
+      "c52cfe7543f7cca1ec21e873c1e9746b",
+      "927e03ecd3b08a89219a208b0fc45ba2"
     ]
   },
   {
-    "title": "Aeroboto | Formation Z",
+    "title": "Aeroboto",
     "id": 13525,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -2152,7 +2409,7 @@
     ]
   },
   {
-    "title": "Aggressors of Dark Kombat | Tsuukai GANGAN Koushinkyoku",
+    "title": "Aggressors of Dark Kombat",
     "id": 13527,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -2163,7 +2420,8 @@
     "dateModified": null,
     "forumTopicId": 15032,
     "hashes": [
-      "2d9ef810ba5929dcefccb9b9c71b406c"
+      "2d9ef810ba5929dcefccb9b9c71b406c",
+      "22afd73f176227134e1b0d0f0391715a"
     ]
   },
   {
@@ -2171,15 +2429,14 @@
     "id": 13526,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/123925.png",
+    "numAchievements": 10,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 140,
+    "dateModified": "2026-01-31 16:16:53",
+    "forumTopicId": 34244,
     "hashes": [
-      "1acd16a2be0393552648bd6ae2d5e6c0",
-      "4783c6dd86d474a5462f40257f091064"
+      "1acd16a2be0393552648bd6ae2d5e6c0"
     ]
   },
   {
@@ -2198,7 +2455,7 @@
     ]
   },
   {
-    "title": "Air Assault | Fire Barrel",
+    "title": "Air Assault",
     "id": 12126,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -2237,7 +2494,7 @@
     "numAchievements": 17,
     "numLeaderboards": 0,
     "points": 175,
-    "dateModified": "2025-04-18 14:11:53",
+    "dateModified": "2026-02-16 19:17:37",
     "forumTopicId": 27797,
     "hashes": [
       "2922b7acd0d1eca0c927d4904638c0c1"
@@ -2314,7 +2571,7 @@
     "imageIcon": "/Images/112267.png",
     "numAchievements": 24,
     "numLeaderboards": 1,
-    "points": 347,
+    "points": 407,
     "dateModified": "2025-06-19 23:42:09",
     "forumTopicId": 30906,
     "hashes": [
@@ -2420,7 +2677,7 @@
     "id": 18013,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/096321.png",
+    "imageIcon": "/Images/149873.png",
     "numAchievements": 15,
     "numLeaderboards": 1,
     "points": 71,
@@ -2437,12 +2694,12 @@
     "id": 14990,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/127849.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35346,
     "hashes": [
       "cd77bdd93587814dff0975b152773a92"
     ]
@@ -2563,7 +2820,7 @@
     "numAchievements": 38,
     "numLeaderboards": 1,
     "points": 343,
-    "dateModified": "2024-12-14 20:17:42",
+    "dateModified": "2026-03-04 03:55:49",
     "forumTopicId": 7560,
     "hashes": [
       "32d0f9f324c6861605e0f948c2b68be6"
@@ -2620,7 +2877,7 @@
     ]
   },
   {
-    "title": "Alpha Mission II | ASO II: Last Guardian",
+    "title": "Alpha Mission II",
     "id": 11974,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -2632,7 +2889,8 @@
     "forumTopicId": null,
     "hashes": [
       "7c13e7edb880e027dffd83dcf522730a",
-      "f6e6ccb22ebbe8fb1dd9d50a6ee063d1"
+      "f6e6ccb22ebbe8fb1dd9d50a6ee063d1",
+      "1db64e4e704aa82bcf8041c05c5f47ca"
     ]
   },
   {
@@ -2656,7 +2914,7 @@
     "id": 11975,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/040187.png",
+    "imageIcon": "/Images/126354.png",
     "numAchievements": 25,
     "numLeaderboards": 1,
     "points": 195,
@@ -2735,14 +2993,15 @@
     "id": 13758,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/099452.png",
+    "imageIcon": "/Images/126073.png",
     "numAchievements": 32,
     "numLeaderboards": 2,
     "points": 237,
     "dateModified": "2025-03-14 05:48:49",
     "forumTopicId": 26674,
     "hashes": [
-      "72c1c347e5892efbf0c9e3fcf8e9e971"
+      "72c1c347e5892efbf0c9e3fcf8e9e971",
+      "02a7118e6b88d029bfd5b380629f4201"
     ]
   },
   {
@@ -2761,7 +3020,7 @@
     ]
   },
   {
-    "title": "Angler Dangler | Fishing (DECO Cassette)",
+    "title": "Angler Dangler (DECO Cassette)",
     "id": 13287,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -2777,7 +3036,7 @@
     ]
   },
   {
-    "title": "Animal Basket | Hustle Tamaire Kyousou",
+    "title": "Animal Basket",
     "id": 29584,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -2918,31 +3177,16 @@
     ]
   },
   {
-    "title": "Arcadia | Rapid Hero",
-    "id": 28672,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/103974.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "59137a66c5093180deb5b763c0178291"
-    ]
-  },
-  {
     "title": "Arch Rivals",
     "id": 36560,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/130763.png",
+    "numAchievements": 15,
+    "numLeaderboards": 2,
+    "points": 149,
+    "dateModified": "2026-06-08 19:50:03",
+    "forumTopicId": 36188,
     "hashes": [
       "ce43d1dc7e14463db025032bfdab178c"
     ]
@@ -3032,9 +3276,9 @@
     "id": 11948,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/050156.png",
+    "imageIcon": "/Images/139455.png",
     "numAchievements": 15,
-    "numLeaderboards": 11,
+    "numLeaderboards": 21,
     "points": 143,
     "dateModified": "2022-08-08 19:31:19",
     "forumTopicId": 11251,
@@ -3063,11 +3307,11 @@
     "id": 11994,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/095084.png",
+    "imageIcon": "/Images/127821.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 20,
     "points": 0,
-    "dateModified": "2023-09-02 18:36:49",
+    "dateModified": "2026-04-16 15:53:05",
     "forumTopicId": 23002,
     "hashes": [
       "1939e0f60025e785603a67ecaaf6bbf5",
@@ -3122,7 +3366,8 @@
     "dateModified": "2020-08-11 13:40:17",
     "forumTopicId": 6521,
     "hashes": [
-      "df4a8b32238c36921a260ed6ab784850"
+      "df4a8b32238c36921a260ed6ab784850",
+      "91f887a99b8376b37e2ec78b7f6903b7"
     ]
   },
   {
@@ -3138,7 +3383,9 @@
     "forumTopicId": 11403,
     "hashes": [
       "193e47e4c332a32fada099d99d40f32b",
-      "d297c3136b7131586b65b63b53e62b91"
+      "d297c3136b7131586b65b63b53e62b91",
+      "f710abd551dc2e573157d4268688e64c",
+      "9e377b39851bd0e1d7930073607f611f"
     ]
   },
   {
@@ -3153,7 +3400,8 @@
     "dateModified": "2025-11-13 21:46:15",
     "forumTopicId": 7804,
     "hashes": [
-      "6311bda4830fadfb4cb19bb64e0aaabc"
+      "6311bda4830fadfb4cb19bb64e0aaabc",
+      "6622206470f8c224a5bc418abcedc6c4"
     ]
   },
   {
@@ -3174,7 +3422,7 @@
     ]
   },
   {
-    "title": "Asian Dynamite | Dynamite Deka EX",
+    "title": "Asian Dynamite",
     "id": 24398,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -3266,6 +3514,21 @@
     ]
   },
   {
+    "title": "Astra Superstars",
+    "id": 38488,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/167091.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0d1fde6d281dcf71ff25129f0e612b3c"
+    ]
+  },
+  {
     "title": "Astro Fantasia (DECO Cassette)",
     "id": 13494,
     "consoleId": 27,
@@ -3305,7 +3568,7 @@
     "numAchievements": 28,
     "numLeaderboards": 0,
     "points": 230,
-    "dateModified": "2025-11-01 16:10:28",
+    "dateModified": "2026-02-23 20:56:40",
     "forumTopicId": 25172,
     "hashes": [
       "65632399f732ed971eccb79c1de44e9b"
@@ -3524,7 +3787,7 @@
     ]
   },
   {
-    "title": "B. Rap Boys | B. Rap Boys Special",
+    "title": "B. Rap Boys",
     "id": 11886,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -3605,7 +3868,7 @@
     "id": 15087,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/096925.png",
+    "imageIcon": "/Images/154361.png",
     "numAchievements": 14,
     "numLeaderboards": 9,
     "points": 80,
@@ -3642,7 +3905,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "9827892eb6457a4cffd77014f44f8acc"
+      "9827892eb6457a4cffd77014f44f8acc",
+      "3aff67b3e06717e28080daebd0bf3c8c"
     ]
   },
   {
@@ -3732,7 +3996,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "fc7020775a7cdf161ab5267985c54601"
+      "fc7020775a7cdf161ab5267985c54601",
+      "486a698edfd319334672750cd062e8ea"
     ]
   },
   {
@@ -3747,7 +4012,8 @@
     "dateModified": "2024-10-02 07:53:15",
     "forumTopicId": 27037,
     "hashes": [
-      "f19f4133f3a29af99d6f8bd028dd4fc3"
+      "f19f4133f3a29af99d6f8bd028dd4fc3",
+      "aedb3cfdae1a09662020906956433ba1"
     ]
   },
   {
@@ -3755,7 +4021,7 @@
     "id": 16786,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/151514.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3804,10 +4070,11 @@
     "numAchievements": 43,
     "numLeaderboards": 3,
     "points": 389,
-    "dateModified": "2025-12-21 04:56:50",
+    "dateModified": "2026-03-07 03:35:27",
     "forumTopicId": 20547,
     "hashes": [
-      "f0235aca225c29b7b47409be3db976b7"
+      "f0235aca225c29b7b47409be3db976b7",
+      "97c926d6474a75b250a4c72ad878bc9a"
     ]
   },
   {
@@ -3822,7 +4089,8 @@
     "dateModified": "2024-12-20 15:15:16",
     "forumTopicId": 19430,
     "hashes": [
-      "065735c18db7f1da363764d7cfce5593"
+      "065735c18db7f1da363764d7cfce5593",
+      "1ed1ab816d00088fdf1f8780ea11c582"
     ]
   },
   {
@@ -3871,7 +4139,7 @@
     ]
   },
   {
-    "title": "Battle Bakraid: Unlimited Ver. | Battle Bakraid",
+    "title": "Battle Bakraid: Unlimited Ver.",
     "id": 12592,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -3889,7 +4157,7 @@
     ]
   },
   {
-    "title": "Battle Balls | Senkyu",
+    "title": "Battle Balls",
     "id": 29671,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -3905,7 +4173,7 @@
     ]
   },
   {
-    "title": "Battle Chopper | Mr. HELI no Daibouken",
+    "title": "Battle Chopper",
     "id": 12593,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -3977,7 +4245,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "436f184bb9321f24d1e97a8b972b8f6b"
+      "436f184bb9321f24d1e97a8b972b8f6b",
+      "6d2777f2a96c74e398707d006d9c961f"
     ]
   },
   {
@@ -4048,17 +4317,17 @@
     "id": 12617,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/079996.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/125388.png",
+    "numAchievements": 11,
+    "numLeaderboards": 1,
+    "points": 85,
+    "dateModified": "2026-03-12 04:37:14",
+    "forumTopicId": 34850,
     "hashes": [
       "49b68391212d2905a2e7e6302a748b7f",
-      "979a28833bda5151275c75d15cd09fa7",
+      "e62289e5c5533840f77b6e842a93572c",
       "d3a945247b401d87aa24551c9f1776f7",
-      "e62289e5c5533840f77b6e842a93572c"
+      "979a28833bda5151275c75d15cd09fa7"
     ]
   },
   {
@@ -4066,7 +4335,7 @@
     "id": 17540,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/048857.png",
+    "imageIcon": "/Images/165198.png",
     "numAchievements": 55,
     "numLeaderboards": 3,
     "points": 417,
@@ -4126,7 +4395,7 @@
     "id": 11997,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/151510.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4332,7 +4601,7 @@
     ]
   },
   {
-    "title": "Bio-Ship Paladin | Space Battle Ship Gomorrah",
+    "title": "Bio-Ship Paladin",
     "id": 12612,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -4457,7 +4726,7 @@
     "id": 13848,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/164598.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4597,7 +4866,7 @@
     "imageIcon": "/Images/101486.png",
     "numAchievements": 12,
     "numLeaderboards": 2,
-    "points": 64,
+    "points": 109,
     "dateModified": "2024-09-01 20:22:08",
     "forumTopicId": 27867,
     "hashes": [
@@ -4677,10 +4946,11 @@
     "numAchievements": 50,
     "numLeaderboards": 1,
     "points": 580,
-    "dateModified": "2025-11-17 20:54:00",
+    "dateModified": "2026-02-28 11:42:43",
     "forumTopicId": 6269,
     "hashes": [
-      "edb0c9707493e999cf61ae4e6a335f91"
+      "edb0c9707493e999cf61ae4e6a335f91",
+      "a222c885ccd900fd66218b0a634ee347"
     ]
   },
   {
@@ -4714,37 +4984,6 @@
       "1ff0b879fba09358fbaed9c956f428b0",
       "2def80849e42ea99c11fac4fb1f40a9f",
       "dc448bc133a2e333a67c96a42681a0cb"
-    ]
-  },
-  {
-    "title": "Block Buster | Crazy Blocks",
-    "id": 13459,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "0e5c17c09f5fa4d721f73044de31a3c3",
-      "fd7b98802e9d76066f9e0bb1aa8fc61e"
-    ]
-  },
-  {
-    "title": "Block Carnival | Thunder & Lightning 2",
-    "id": 15752,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "d542dfa3c72f686d87d72627f39731b6"
     ]
   },
   {
@@ -4945,11 +5184,12 @@
     "forumTopicId": 11222,
     "hashes": [
       "42db6408e1b36d120058548dc61840fc",
-      "98a59e2482e9e4779ed2e2f36c37e462"
+      "98a59e2482e9e4779ed2e2f36c37e462",
+      "670cb34d0c6f2e62b28bb66538dacbad"
     ]
   },
   {
-    "title": "Boardwalk Casino | Atlantic City Action",
+    "title": "Boardwalk Casino",
     "id": 15754,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -5112,7 +5352,8 @@
     "dateModified": "2025-03-04 21:12:04",
     "forumTopicId": 19593,
     "hashes": [
-      "ae4f680157ee1278871eb68a4773115b"
+      "ae4f680157ee1278871eb68a4773115b",
+      "55b0b2d30ef3bfa005c49414050f8f95"
     ]
   },
   {
@@ -5146,7 +5387,7 @@
     ]
   },
   {
-    "title": "Bonk's Adventure | B.C. Kid | Kyukyoku!! PC Genjin",
+    "title": "Bonk's Adventure",
     "id": 12012,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -5158,25 +5399,6 @@
     "forumTopicId": null,
     "hashes": [
       "08ed1318b459027b83c767d36f43f085"
-    ]
-  },
-  {
-    "title": "Bonze Adventure | Jigoku Meguri",
-    "id": 11926,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/079377.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "5a1416fecc7a790deb5ef3cb6a0ef5ed",
-      "63121b46a66905701e0f45b282a46171",
-      "7d45607005a25f3db726180774a2e5bf",
-      "b26f999df4756ca1824cea406dc1ff3e",
-      "f398283d5307c848819d90228805e5ea"
     ]
   },
   {
@@ -5196,7 +5418,7 @@
     ]
   },
   {
-    "title": "Boomer Rang'r | Genesis",
+    "title": "Boomer Rang'r",
     "id": 15051,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -5274,7 +5496,7 @@
     ]
   },
   {
-    "title": "Bottom of the Ninth | Main Stadium",
+    "title": "Bottom of the Ninth",
     "id": 12013,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -5287,6 +5509,21 @@
     "hashes": [
       "ca6e239d97782585750b665d51cc3415",
       "d8598e7a92e8e709cfae8c8c2c5141f2"
+    ]
+  },
+  {
+    "title": "Boulder Dash",
+    "id": 15050,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/095796.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7dc69e4d850a0107a0caa55713382e3e"
     ]
   },
   {
@@ -5305,26 +5542,11 @@
     ]
   },
   {
-    "title": "Boulder Dash | Boulder Dash Part 2",
-    "id": 15050,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/095796.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "7dc69e4d850a0107a0caa55713382e3e"
-    ]
-  },
-  {
     "title": "Bowl-O-Rama",
     "id": 15120,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/170971.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5340,11 +5562,11 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/097363.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 63,
+    "numLeaderboards": 53,
+    "points": 330,
+    "dateModified": "2026-08-20 23:15:54",
+    "forumTopicId": 37159,
     "hashes": [
       "ce864032315862b02e58e9450306dbf0",
       "ced46190ef09156deaa2e11f7bd0e09a"
@@ -5392,7 +5614,8 @@
     "dateModified": "2025-11-21 05:28:16",
     "forumTopicId": 9650,
     "hashes": [
-      "4af3f971f26f1e78fa672da2312bb861"
+      "4af3f971f26f1e78fa672da2312bb861",
+      "ed405ed14132353de9a2e317384fd2d5"
     ]
   },
   {
@@ -5407,7 +5630,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "a416af718d16d91a017f185007e0466a"
+      "a416af718d16d91a017f185007e0466a",
+      "eac3f5e1b8463f3103557a903b322fe7"
     ]
   },
   {
@@ -5678,7 +5902,9 @@
       "504d6fc6bb4a767eca363474d9bb644d",
       "5d43cd3332f65ceb9f9a9f780408f730",
       "62726b181c25c497d2f2a9f28ed125cc",
-      "80252956725fdad94a2133d7b60d977a"
+      "80252956725fdad94a2133d7b60d977a",
+      "4582d4a839d864bcfc181f7b6ccef838",
+      "6f2140518cfa789d8a0ee7bb2f44fa7b"
     ]
   },
   {
@@ -6035,7 +6261,7 @@
     "numAchievements": 24,
     "numLeaderboards": 1,
     "points": 260,
-    "dateModified": "2024-12-15 01:41:24",
+    "dateModified": "2026-02-01 05:29:52",
     "forumTopicId": 7460,
     "hashes": [
       "0e8f30dd57f7973764980ba991c6d396",
@@ -6052,7 +6278,7 @@
     "id": 11726,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/028296.png",
+    "imageIcon": "/Images/150406.png",
     "numAchievements": 54,
     "numLeaderboards": 2,
     "points": 830,
@@ -6094,7 +6320,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "b827d78fe69cd5afa3b5993d5d540bb6"
+      "b827d78fe69cd5afa3b5993d5d540bb6",
+      "dc942d78d35ce9aa28649b86a6a68f1d"
     ]
   },
   {
@@ -6221,12 +6448,12 @@
     "id": 11883,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/079360.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": 22264,
+    "imageIcon": "/Images/167470.png",
+    "numAchievements": 25,
+    "numLeaderboards": 1,
+    "points": 215,
+    "dateModified": "2026-11-27 02:09:40",
+    "forumTopicId": 38203,
     "hashes": [
       "30e74ce9ab4f90150919617c227c779b",
       "f83046e09537cf94fcc717dea659126c"
@@ -6508,7 +6735,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "f82f6ff7b1d3ced56ed4e633fd760abd"
+      "f82f6ff7b1d3ced56ed4e633fd760abd",
+      "1423451b3f7fbb4fd02a46ccae51ca13"
     ]
   },
   {
@@ -6547,7 +6775,7 @@
     "id": 15139,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/152267.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -7205,7 +7433,7 @@
     "id": 11870,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/059015.png",
+    "imageIcon": "/Images/172231.png",
     "numAchievements": 28,
     "numLeaderboards": 2,
     "points": 400,
@@ -7300,7 +7528,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 34288,
     "hashes": [
       "02ad6806aead3975b9127b9a9d1b3e17"
     ]
@@ -7457,7 +7685,8 @@
     "dateModified": null,
     "forumTopicId": 26810,
     "hashes": [
-      "aa6be49ade69ca2a4f6de97eb71150b5"
+      "aa6be49ade69ca2a4f6de97eb71150b5",
+      "5ab7afe440a7cfc1e0f8214c6df74aa2"
     ]
   },
   {
@@ -7517,7 +7746,7 @@
     "id": 15046,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129564.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -7568,7 +7797,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38263,
     "hashes": [
       "872e26f8762aaaae67b10e5ace5a8bc6"
     ]
@@ -7608,14 +7837,15 @@
     "id": 13767,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/062607.png",
+    "imageIcon": "/Images/152468.png",
     "numAchievements": 48,
     "numLeaderboards": 1,
     "points": 600,
     "dateModified": "2025-11-16 12:35:36",
     "forumTopicId": 9887,
     "hashes": [
-      "db42d9fb2f27e14ea4d97a0bd5aa2c67"
+      "db42d9fb2f27e14ea4d97a0bd5aa2c67",
+      "4e0e2c78e8a8c8d2356638a6f4bd8374"
     ]
   },
   {
@@ -7825,9 +8055,7 @@
     "dateModified": "2025-12-08 00:46:26",
     "forumTopicId": 33350,
     "hashes": [
-      "0bcf46bb45ce206dd7fb32fb8fc400a5",
-      "1a80fc344526b04325db74c021ce34f4",
-      "c41a7383877548437af91a9d2f99c45f"
+      "0bcf46bb45ce206dd7fb32fb8fc400a5"
     ]
   },
   {
@@ -7891,37 +8119,6 @@
     "forumTopicId": null,
     "hashes": [
       "d8a3ec41ba8bcae88b161b0f94ac0ae8"
-    ]
-  },
-  {
-    "title": "Dark Seal",
-    "id": 12077,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/019676.png",
-    "numAchievements": 10,
-    "numLeaderboards": 0,
-    "points": 144,
-    "dateModified": "2024-10-31 23:26:23",
-    "forumTopicId": 28556,
-    "hashes": [
-      "6863bf5dcdf0b87432aa49da67551917",
-      "f9328b039873c877f41042257086a9d1"
-    ]
-  },
-  {
-    "title": "Dark Seal II",
-    "id": 11890,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/097863.png",
-    "numAchievements": 15,
-    "numLeaderboards": 1,
-    "points": 195,
-    "dateModified": "2024-09-05 08:28:46",
-    "forumTopicId": 26733,
-    "hashes": [
-      "844337b3335affd9a63e101b9e949694"
     ]
   },
   {
@@ -7993,12 +8190,12 @@
     "id": 12085,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/093972.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/125595.png",
+    "numAchievements": 20,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 125,
+    "dateModified": "2026-03-09 15:40:39",
+    "forumTopicId": 34819,
     "hashes": [
       "3cb6a88957d06c3cb9737132ad3c2aca"
     ]
@@ -8008,7 +8205,7 @@
     "id": 28664,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/111866.png",
+    "imageIcon": "/Images/130209.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8150,7 +8347,7 @@
     "id": 14880,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/035897.png",
+    "imageIcon": "/Images/137139.png",
     "numAchievements": 32,
     "numLeaderboards": 28,
     "points": 400,
@@ -8256,7 +8453,7 @@
     ]
   },
   {
-    "title": "Detana!! TwinBee | Bells & Whistles",
+    "title": "Detana!! TwinBee",
     "id": 12005,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -8276,7 +8473,7 @@
     "id": 12090,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/152269.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8351,7 +8548,7 @@
     "id": 37470,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171034.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8366,11 +8563,11 @@
     "id": 11849,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/079274.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/126027.png",
+    "numAchievements": 32,
+    "numLeaderboards": 4,
+    "points": 283,
+    "dateModified": "2026-04-11 17:53:33",
     "forumTopicId": 7456,
     "hashes": [
       "add52d6fa6ea8653533bd5d1a682c7a7"
@@ -8422,7 +8619,7 @@
     ]
   },
   {
-    "title": "Dimahoo | Great Mahou Daisakusen",
+    "title": "Dimahoo",
     "id": 12093,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -8765,7 +8962,7 @@
     "id": 20394,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/088146.png",
+    "imageIcon": "/Images/137140.png",
     "numAchievements": 28,
     "numLeaderboards": 7,
     "points": 420,
@@ -8872,7 +9069,7 @@
     "id": 11944,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/035728.png",
+    "imageIcon": "/Images/172687.png",
     "numAchievements": 22,
     "numLeaderboards": 1,
     "points": 295,
@@ -8971,7 +9168,8 @@
     "dateModified": "2023-09-05 19:34:10",
     "forumTopicId": 15986,
     "hashes": [
-      "c195a4aab39ed2ce2cd7011356a15f29"
+      "c195a4aab39ed2ce2cd7011356a15f29",
+      "67e367e8b8f707c33e47884fe1612d65"
     ]
   },
   {
@@ -8979,7 +9177,7 @@
     "id": 12574,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129591.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -9102,7 +9300,7 @@
     "id": 12742,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/115879.png",
+    "imageIcon": "/Images/159522.png",
     "numAchievements": 42,
     "numLeaderboards": 1,
     "points": 285,
@@ -9117,7 +9315,7 @@
     "id": 12741,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/110049.png",
+    "imageIcon": "/Images/159523.png",
     "numAchievements": 40,
     "numLeaderboards": 1,
     "points": 273,
@@ -9192,7 +9390,7 @@
     "id": 12102,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171457.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -9343,12 +9541,12 @@
     "id": 15774,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/150549.png",
+    "numAchievements": 17,
+    "numLeaderboards": 2,
+    "points": 239,
+    "dateModified": "2026-07-21 18:57:26",
+    "forumTopicId": 36679,
     "hashes": [
       "3fd403865bffb2a0735f8baa01260715"
     ]
@@ -9359,15 +9557,13 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/064262.png",
-    "numAchievements": 16,
+    "numAchievements": 15,
     "numLeaderboards": 8,
-    "points": 110,
+    "points": 100,
     "dateModified": "2023-07-09 16:27:06",
     "forumTopicId": 16067,
     "hashes": [
-      "4be78e8e30561a4cb05367ce596b6747",
-      "641617fb1087bf53b5cc2f34d3a85acc",
-      "b593e21f66b0f84d90f8bf3e05bf5d6a"
+      "4be78e8e30561a4cb05367ce596b6747"
     ]
   },
   {
@@ -9574,7 +9770,7 @@
     "id": 12106,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/152191.png",
     "numAchievements": 0,
     "numLeaderboards": 1,
     "points": 0,
@@ -9683,8 +9879,8 @@
     "imageIcon": "/Images/102057.png",
     "numAchievements": 31,
     "numLeaderboards": 23,
-    "points": 303,
-    "dateModified": "2024-09-18 19:24:26",
+    "points": 318,
+    "dateModified": "2026-02-21 18:14:10",
     "forumTopicId": 27565,
     "hashes": [
       "26d362b97c82ef1c1aa9e56c6ac0e479",
@@ -9808,7 +10004,8 @@
     "dateModified": "2025-11-16 01:58:57",
     "forumTopicId": 11617,
     "hashes": [
-      "5e38e0ffa34dafe5053110568dc0cd3f"
+      "5e38e0ffa34dafe5053110568dc0cd3f",
+      "ee2df237e0fea298f16f7d3d413fd0ed"
     ]
   },
   {
@@ -9842,7 +10039,7 @@
     ]
   },
   {
-    "title": "Elevator Action Returns | Elevator Action II",
+    "title": "Elevator Action Returns",
     "id": 12111,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -9975,7 +10172,7 @@
     "id": 15779,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171252.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10025,7 +10222,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 34923,
     "hashes": [
       "0c1d466451f9533e606ea06c41280790"
     ]
@@ -10426,7 +10623,7 @@
     "id": 29652,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124594.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10542,7 +10739,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "fbfe71c6e74ab201017b28d5c4e0a636"
+      "fbfe71c6e74ab201017b28d5c4e0a636",
+      "99f845efd84fbc6d0548ef72d4f49581"
     ]
   },
   {
@@ -10620,7 +10818,8 @@
     "dateModified": "2024-12-28 17:22:10",
     "forumTopicId": 19395,
     "hashes": [
-      "960a8c064f1d7f5a316d420bbe36cae7"
+      "960a8c064f1d7f5a316d420bbe36cae7",
+      "0b95d283e4198a553184f49d0d3b3e8a"
     ]
   },
   {
@@ -10636,7 +10835,8 @@
     "forumTopicId": 19724,
     "hashes": [
       "6c85b5d3bc968b68634bf17e1e09065c",
-      "78ac5e9c23dbdf9c5e2fe55781b42dbe"
+      "78ac5e9c23dbdf9c5e2fe55781b42dbe",
+      "977e7b41d9fd986c4299c386f578b0a1"
     ]
   },
   {
@@ -10652,7 +10852,9 @@
     "forumTopicId": 19916,
     "hashes": [
       "3020ffcb129267e20384fe60aa59f355",
-      "b6e6d63bb0fd46c5e0345323f8126b6a"
+      "b6e6d63bb0fd46c5e0345323f8126b6a",
+      "9a9668f2156f413846eacd26df628201",
+      "ac200cf848723796b62986dcff5b15f5"
     ]
   },
   {
@@ -10667,7 +10869,8 @@
     "dateModified": "2022-11-20 19:53:53",
     "forumTopicId": 6646,
     "hashes": [
-      "715b50388fc01b4e356b7227aec29722"
+      "715b50388fc01b4e356b7227aec29722",
+      "7453a46ffaa930f4f0de24416e736eb0"
     ]
   },
   {
@@ -10683,7 +10886,9 @@
     "forumTopicId": null,
     "hashes": [
       "418956704b33d32b30a14783dab88ed6",
-      "ddac630cd51de5668e79d65d45885c9a"
+      "ddac630cd51de5668e79d65d45885c9a",
+      "134d7238a9f64d75cc8ff654953a5d4f",
+      "9e91273619826c74b945cbaa9e726638"
     ]
   },
   {
@@ -11148,7 +11353,8 @@
     "dateModified": "2024-10-12 08:28:36",
     "forumTopicId": 28347,
     "hashes": [
-      "62f8167c16b6fbe3968cc368f409f52c"
+      "62f8167c16b6fbe3968cc368f409f52c",
+      "ced86001179841c25b0303edde4471f1"
     ]
   },
   {
@@ -11554,10 +11760,11 @@
     "numAchievements": 30,
     "numLeaderboards": 6,
     "points": 270,
-    "dateModified": "2026-01-29 01:59:10",
+    "dateModified": "2026-02-04 02:24:42",
     "forumTopicId": 33228,
     "hashes": [
-      "abb7d5e98313243a659518c407f0c59a"
+      "abb7d5e98313243a659518c407f0c59a",
+      "c2704698ab2ad6f3ff3c5fc92f3cbfd9"
     ]
   },
   {
@@ -11867,7 +12074,8 @@
     "dateModified": null,
     "forumTopicId": 29624,
     "hashes": [
-      "1af6c152fe011df3ec1301b9b07518df"
+      "1af6c152fe011df3ec1301b9b07518df",
+      "ded88669fc581f5572dfc45ea2b6cc56"
     ]
   },
   {
@@ -11919,7 +12127,8 @@
     "dateModified": "2025-08-30 16:37:35",
     "forumTopicId": 6272,
     "hashes": [
-      "577029dbc6e6bb60afdb832cef943eb1"
+      "577029dbc6e6bb60afdb832cef943eb1",
+      "9e3eefedb4551ec00a244b1a1cbcde66"
     ]
   },
   {
@@ -11935,6 +12144,22 @@
     "forumTopicId": null,
     "hashes": [
       "87de6a00487b35b972661b0c6c1b783c"
+    ]
+  },
+  {
+    "title": "Gate of Doom",
+    "id": 12077,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/125176.png",
+    "numAchievements": 10,
+    "numLeaderboards": 0,
+    "points": 144,
+    "dateModified": "2024-10-31 23:26:23",
+    "forumTopicId": 28556,
+    "hashes": [
+      "6863bf5dcdf0b87432aa49da67551917",
+      "f9328b039873c877f41042257086a9d1"
     ]
   },
   {
@@ -12042,7 +12267,9 @@
     "forumTopicId": 27608,
     "hashes": [
       "16fe9c9d1350297c299034812394ebdb",
-      "6d3c7153a85a30717da03786217d4abe"
+      "6d3c7153a85a30717da03786217d4abe",
+      "abd0356162bfc7fcee82daed41b3e827",
+      "5ef13df49d25ebb701205a0e296801ac"
     ]
   },
   {
@@ -12051,14 +12278,13 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/119126.png",
-    "numAchievements": 42,
+    "numAchievements": 40,
     "numLeaderboards": 2,
-    "points": 650,
+    "points": 500,
     "dateModified": "2022-02-20 15:22:22",
     "forumTopicId": 15198,
     "hashes": [
-      "4dc5c37d2056ea8be1f968ebecc66ea0",
-      "64fb7d782f2be42feb84fef5d0530776"
+      "4dc5c37d2056ea8be1f968ebecc66ea0"
     ]
   },
   {
@@ -12273,7 +12499,8 @@
     "dateModified": "2024-12-12 21:31:08",
     "forumTopicId": 6923,
     "hashes": [
-      "cbba5a255ac88f685bdd8f37248e08cb"
+      "cbba5a255ac88f685bdd8f37248e08cb",
+      "0663b9aed11b0230f1e14cd1d9aa58bb"
     ]
   },
   {
@@ -12292,16 +12519,16 @@
     ]
   },
   {
-    "title": "Gogetsuji Legends | Gouketsuji Gaiden: Saikyou Densetsu",
+    "title": "Gogetsuji Legends",
     "id": 13791,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/104064.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/128082.png",
+    "numAchievements": 48,
+    "numLeaderboards": 3,
+    "points": 357,
+    "dateModified": "2026-05-07 23:33:12",
+    "forumTopicId": 35604,
     "hashes": [
       "17de5ec2342b3018c892a13e3cb37660",
       "ff18055c04906c1ed218e4ab27b8a91c"
@@ -12547,14 +12774,30 @@
     "id": 15080,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/159066.png",
+    "numAchievements": 41,
+    "numLeaderboards": 5,
+    "points": 450,
+    "dateModified": "2026-07-02 17:06:02",
+    "forumTopicId": 36044,
     "hashes": [
       "66290536a3c25585763d26dbee36ad8f"
+    ]
+  },
+  {
+    "title": "Green Beret",
+    "id": 12431,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/037011.png",
+    "numAchievements": 34,
+    "numLeaderboards": 4,
+    "points": 485,
+    "dateModified": "2025-12-08 17:40:26",
+    "forumTopicId": 11471,
+    "hashes": [
+      "3062538fc1a23d3cf8b1390c18a828bf",
+      "bd7722a998dbb4cfed80080088f3d4c2"
     ]
   },
   {
@@ -12579,16 +12822,14 @@
     "id": 13651,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124054.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 1,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-11 23:58:33",
+    "forumTopicId": 38253,
     "hashes": [
-      "07eb246a7b5c9ac6937732f619c91e16",
-      "742694ae8293beea8e52b09ac35349be",
-      "b05fcdd04fde9b31c86fe1b0ee49b249"
+      "07eb246a7b5c9ac6937732f619c91e16"
     ]
   },
   {
@@ -12604,6 +12845,21 @@
     "forumTopicId": null,
     "hashes": [
       "38336c79cf015719ce28248e9a71cc24"
+    ]
+  },
+  {
+    "title": "Groove on Fight: Gouketsuji Ichizoku 3",
+    "id": 45046,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/163453.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e1b512d09ddfab32289a54ccc69ed6bb"
     ]
   },
   {
@@ -12734,7 +12990,7 @@
     "id": 34410,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/119960.png",
+    "imageIcon": "/Images/153523.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12749,7 +13005,7 @@
     "id": 17686,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/098568.png",
+    "imageIcon": "/Images/153319.png",
     "numAchievements": 42,
     "numLeaderboards": 2,
     "points": 370,
@@ -12764,7 +13020,7 @@
     "id": 33595,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/111623.png",
+    "imageIcon": "/Images/167144.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12779,7 +13035,7 @@
     "id": 34411,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/153520.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12794,7 +13050,7 @@
     "id": 20242,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/110776.png",
+    "imageIcon": "/Images/167725.png",
     "numAchievements": 51,
     "numLeaderboards": 2,
     "points": 285,
@@ -12809,7 +13065,7 @@
     "id": 33594,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/116048.png",
+    "imageIcon": "/Images/153897.png",
     "numAchievements": 88,
     "numLeaderboards": 96,
     "points": 887,
@@ -13069,7 +13325,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "6b602ad38d91765e473f4b3fbeb6809b"
+      "6b602ad38d91765e473f4b3fbeb6809b",
+      "f0f0a505cf7b3b70eaab7bb751c5453f"
     ]
   },
   {
@@ -13261,7 +13518,7 @@
     "id": 12175,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/053130.png",
+    "imageIcon": "/Images/152220.png",
     "numAchievements": 20,
     "numLeaderboards": 1,
     "points": 170,
@@ -13277,9 +13534,9 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/071124.png",
-    "numAchievements": 26,
+    "numAchievements": 21,
     "numLeaderboards": 3,
-    "points": 284,
+    "points": 219,
     "dateModified": "2023-04-09 19:34:15",
     "forumTopicId": 21039,
     "hashes": [
@@ -13684,7 +13941,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 34498,
     "hashes": [
       "2dd246ea955e061e32ea7042e3b8b195"
     ]
@@ -13998,7 +14255,7 @@
     ]
   },
   {
-    "title": "Hunch Back",
+    "title": "Hunchback",
     "id": 15806,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -14343,7 +14600,7 @@
     "id": 19006,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/096417.png",
+    "imageIcon": "/Images/139718.png",
     "numAchievements": 70,
     "numLeaderboards": 18,
     "points": 514,
@@ -14661,7 +14918,27 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "d4e4aa2cd73109bb2b379739857b0cde"
+      "d4e4aa2cd73109bb2b379739857b0cde",
+      "3ac752f70932abc330365854638b2a58"
+    ]
+  },
+  {
+    "title": "Jigoku Meguri",
+    "id": 11926,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/079377.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5a1416fecc7a790deb5ef3cb6a0ef5ed",
+      "63121b46a66905701e0f45b282a46171",
+      "7d45607005a25f3db726180774a2e5bf",
+      "b26f999df4756ca1824cea406dc1ff3e",
+      "f398283d5307c848819d90228805e5ea"
     ]
   },
   {
@@ -14722,7 +14999,9 @@
     "forumTopicId": null,
     "hashes": [
       "20d50380bd43af17c2e37e1ddd13167d",
-      "95c9efe220958a95106afaffe92c1fdd"
+      "95c9efe220958a95106afaffe92c1fdd",
+      "b471e38d998bc88c5b5eccb712ef5c08",
+      "bab60244e13140439be10c78b7bd0552"
     ]
   },
   {
@@ -14760,11 +15039,11 @@
     "id": 11817,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/104672.png",
-    "numAchievements": 68,
+    "imageIcon": "/Images/154359.png",
+    "numAchievements": 69,
     "numLeaderboards": 88,
-    "points": 555,
-    "dateModified": "2024-09-01 01:22:22",
+    "points": 580,
+    "dateModified": "2026-02-19 23:26:16",
     "forumTopicId": 27018,
     "hashes": [
       "f5f66e2dad4d99670da708a39ae3459c"
@@ -14776,14 +15055,12 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/123423.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2026-01-22 07:21:14",
+    "numAchievements": 44,
+    "numLeaderboards": 19,
+    "points": 415,
+    "dateModified": "2026-02-19 23:28:41",
     "forumTopicId": 34098,
-    "hashes": [
-      "db91b9a7f61f710df2cec27f72c1f70c"
-    ]
+    "hashes": []
   },
   {
     "title": "JoJo's Venture",
@@ -14820,12 +15097,12 @@
     "id": 15176,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/139079.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37998,
     "hashes": [
       "98dc0157e90a9b28306967d14bdd2f4f"
     ]
@@ -15245,10 +15522,11 @@
     "numAchievements": 57,
     "numLeaderboards": 7,
     "points": 400,
-    "dateModified": "2025-10-12 20:14:30",
+    "dateModified": "2026-04-13 01:30:51",
     "forumTopicId": 32581,
     "hashes": [
-      "b853bc7ea4064d08d570819b42594034"
+      "b853bc7ea4064d08d570819b42594034",
+      "ae2ee09128905deaf789ce6fc9eb83d3"
     ]
   },
   {
@@ -15423,6 +15701,22 @@
     ]
   },
   {
+    "title": "Kidou Senshi Gundam",
+    "id": 15836,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/128442.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0102144e053846ffde929b5746b9a345",
+      "7ce95859e721e869d8c79b754577b0f3"
+    ]
+  },
+  {
     "title": "KiKi KaiKai",
     "id": 15144,
     "consoleId": 27,
@@ -15495,7 +15789,9 @@
     "forumTopicId": 10518,
     "hashes": [
       "057827b74ba1259423d9c00de10b4300",
-      "f9d2719b2430d598bc155a58b4be0e3c"
+      "f9d2719b2430d598bc155a58b4be0e3c",
+      "2ac7a155090bba672e010a13393f4bf1",
+      "b67bfb90b0ba3e881a6ada01e7ce7bd8"
     ]
   },
   {
@@ -15512,11 +15808,13 @@
     "hashes": [
       "45c0555a27de925658bee12740326ba9",
       "c1f945cb2b54b9df0e71afb2147bdb8f",
-      "e1c1bafd01b4068807fe509cbb974fb7"
+      "e1c1bafd01b4068807fe509cbb974fb7",
+      "d85183d0e17e6d2455256cb312abd353",
+      "6fa12b2ccfa78dbb658280e7269c1c1c"
     ]
   },
   {
-    "title": "Kingdom Grand Prix | Shippu Mahou Daisakusen",
+    "title": "Kingdom Grandprix",
     "id": 13575,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -15574,7 +15872,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "e684b7d87e24e163ca6d63f44cb2b1e2"
+      "e684b7d87e24e163ca6d63f44cb2b1e2",
+      "5a4a5924f84f1891b33718e68d9836f8"
     ]
   },
   {
@@ -15608,31 +15907,32 @@
     ]
   },
   {
-    "title": "Knights of Valour | Sanguo Zhan Ji",
+    "title": "Knights of Valour",
     "id": 14890,
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/104598.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 72,
+    "numLeaderboards": 12,
+    "points": 442,
+    "dateModified": "2026-04-05 03:26:39",
+    "forumTopicId": 34376,
     "hashes": [
-      "a9e888a7a1585f349ffd77cc99bb2996"
+      "a9e888a7a1585f349ffd77cc99bb2996",
+      "8a25e9d131f5acb2849981878e5df7ad"
     ]
   },
   {
-    "title": "Knights of Valour 2 | Sanguo Zhan Ji 2",
+    "title": "Knights of Valour 2",
     "id": 14893,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/125514.png",
+    "numAchievements": 50,
+    "numLeaderboards": 10,
+    "points": 488,
+    "dateModified": "2026-08-03 14:56:27",
+    "forumTopicId": 34891,
     "hashes": [
       "87ca6ae89b1fb54735da2a19db96ea78"
     ]
@@ -15779,12 +16079,12 @@
     "id": 13558,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/171759.png",
+    "numAchievements": 17,
+    "numLeaderboards": 1,
+    "points": 219,
+    "dateModified": "2026-11-22 17:07:00",
+    "forumTopicId": 36943,
     "hashes": [
       "233d2ff2c72d70887d08aa2ee552a46d"
     ]
@@ -15972,7 +16272,7 @@
     ]
   },
   {
-    "title": "Kung-Fu Master | Spartan X",
+    "title": "Kung-Fu Master",
     "id": 12285,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -16135,7 +16435,7 @@
     "id": 12295,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/151895.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -16205,7 +16505,8 @@
     "forumTopicId": 6864,
     "hashes": [
       "6fce0b952d5398f99ddb040344310f65",
-      "deff1024b8ce1c7f02c4ea5fe26c95bb"
+      "deff1024b8ce1c7f02c4ea5fe26c95bb",
+      "231453331ff66dc2c2c6e5a17f3ff021"
     ]
   },
   {
@@ -16250,23 +16551,8 @@
     "dateModified": "2020-02-25 18:24:46",
     "forumTopicId": 7857,
     "hashes": [
-      "cee8c9264320a0b32eb4efb1496e5c2b"
-    ]
-  },
-  {
-    "title": "Led Storm Rally 2011",
-    "id": 15823,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/100186.png",
-    "numAchievements": 33,
-    "numLeaderboards": 10,
-    "points": 107,
-    "dateModified": "2024-08-31 00:21:24",
-    "forumTopicId": 26992,
-    "hashes": [
-      "4ae7b96bde0e9aae7a1f98c7da8111e7",
-      "f995af6611429193835171725be72fd5"
+      "cee8c9264320a0b32eb4efb1496e5c2b",
+      "b46b5244a30d222009778eb6d290bdb3"
     ]
   },
   {
@@ -16347,16 +16633,16 @@
     ]
   },
   {
-    "title": "Legend of Success Joe | Ashita no Joe Densetsu",
+    "title": "Legend of Success Joe",
     "id": 13598,
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/104600.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 20,
+    "numLeaderboards": 12,
+    "points": 180,
+    "dateModified": "2026-07-17 02:59:15",
+    "forumTopicId": 36664,
     "hashes": [
       "ebd3cddeb83c929ca8c65fc76525e9d7"
     ]
@@ -16397,7 +16683,7 @@
     "id": 15200,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/104630.png",
+    "imageIcon": "/Images/152230.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -16521,7 +16807,7 @@
     "id": 11917,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/086979.png",
+    "imageIcon": "/Images/152466.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -16787,12 +17073,12 @@
     "id": 14460,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/031503.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/164898.png",
+    "numAchievements": 26,
+    "numLeaderboards": 2,
+    "points": 191,
+    "dateModified": "2026-07-05 19:33:33",
+    "forumTopicId": 36480,
     "hashes": [
       "938beac2192f869559b2f07048a3f84b"
     ]
@@ -16983,7 +17269,7 @@
     "id": 31645,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/162559.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -17166,7 +17452,7 @@
     "id": 12220,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/095122.png",
+    "imageIcon": "/Images/126745.png",
     "numAchievements": 35,
     "numLeaderboards": 0,
     "points": 187,
@@ -17185,7 +17471,7 @@
     "numAchievements": 23,
     "numLeaderboards": 4,
     "points": 190,
-    "dateModified": "2026-01-18 15:16:19",
+    "dateModified": "2026-04-09 04:05:05",
     "forumTopicId": 33979,
     "hashes": [
       "7606fa031c680b64074185401b82bb0a"
@@ -17207,19 +17493,18 @@
     ]
   },
   {
-    "title": "Magical Drop | Chain Reaction",
+    "title": "Magical Drop",
     "id": 12059,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/125846.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "6acac0634028196e6e17f0a00f7ab196",
-      "ffada5a3a609984b563ee260b228f066"
+      "6acac0634028196e6e17f0a00f7ab196"
     ]
   },
   {
@@ -17227,14 +17512,15 @@
     "id": 12537,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/095776.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/125410.png",
+    "numAchievements": 30,
+    "numLeaderboards": 4,
+    "points": 235,
+    "dateModified": "2026-06-06 16:29:40",
+    "forumTopicId": 34821,
     "hashes": [
-      "522314f93c7d9827bc1aa1b2dae0f1ed"
+      "522314f93c7d9827bc1aa1b2dae0f1ed",
+      "f096d2f7cf18b141fd17292c76417f1a"
     ]
   },
   {
@@ -17249,7 +17535,8 @@
     "dateModified": "2025-04-08 07:15:02",
     "forumTopicId": 22148,
     "hashes": [
-      "dac0036db4cdfeab8d77e855105fb896"
+      "dac0036db4cdfeab8d77e855105fb896",
+      "f45ec302017a74229a83c234b793b571"
     ]
   },
   {
@@ -17257,7 +17544,7 @@
     "id": 12536,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/159255.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -17310,7 +17597,9 @@
     "forumTopicId": 11449,
     "hashes": [
       "14ebcd8fa440a279fae066617a13cabc",
-      "a6d3d9e652596888cef11a0083d577f6"
+      "a6d3d9e652596888cef11a0083d577f6",
+      "46416bf67c7333354d0440ee0657eeb7",
+      "ceecc30f32fd459633d575961fa313fd"
     ]
   },
   {
@@ -17416,7 +17705,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "cf9a5cce2df11cfc46680bfd7549bd12"
+      "cf9a5cce2df11cfc46680bfd7549bd12",
+      "11122f7f819779cbe3bb3749e60182be"
     ]
   },
   {
@@ -17611,6 +17901,22 @@
     ]
   },
   {
+    "title": "Manic Panic Ghosts!",
+    "id": 43586,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9c1eba422d0127fee26a5f98fc0c741a",
+      "a304d1c0a404706b9dde0677c84cb9f5"
+    ]
+  },
+  {
     "title": "Mappy",
     "id": 12299,
     "consoleId": 27,
@@ -17631,11 +17937,11 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/094016.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 24,
+    "numLeaderboards": 1,
+    "points": 214,
+    "dateModified": "2026-06-28 21:44:14",
+    "forumTopicId": 36196,
     "hashes": [
       "4ff5d1d03e562385d46962dc4d501e4a"
     ]
@@ -17785,7 +18091,7 @@
     "numAchievements": 43,
     "numLeaderboards": 2,
     "points": 315,
-    "dateModified": "2025-05-14 14:08:06",
+    "dateModified": "2026-03-19 12:41:10",
     "forumTopicId": 6334,
     "hashes": [
       "1c90c082845e4b6a52ef8b5f2a0050a0",
@@ -17925,19 +18231,18 @@
     ]
   },
   {
-    "title": "Match It | Shisensho: Joshiryo-hen",
+    "title": "Match It",
     "id": 15240,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/125309.png",
+    "numAchievements": 13,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 92,
+    "dateModified": "2026-04-29 05:21:07",
+    "forumTopicId": 34385,
     "hashes": [
-      "5695d715317703c490686296f9fe0644",
-      "89531f896b5010656cf9bc7cd0ab7e87"
+      "5695d715317703c490686296f9fe0644"
     ]
   },
   {
@@ -17976,12 +18281,12 @@
     "id": 29590,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/104389.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/157731.png",
+    "numAchievements": 30,
+    "numLeaderboards": 18,
+    "points": 186,
+    "dateModified": "2026-08-22 21:55:47",
+    "forumTopicId": 37220,
     "hashes": [
       "89cf9beeb9ea18529e4bd86703ab5392"
     ]
@@ -18361,7 +18666,8 @@
     "forumTopicId": 8178,
     "hashes": [
       "b1475b391ad385c16feae3a2bfbfc2a0",
-      "f087f651195daea0e84cf6644a76ff4b"
+      "f087f651195daea0e84cf6644a76ff4b",
+      "a6a4cbb3efe8e7c94d7ba0cf62e7eb50"
     ]
   },
   {
@@ -18376,7 +18682,8 @@
     "dateModified": "2023-07-07 22:41:22",
     "forumTopicId": 6593,
     "hashes": [
-      "f69dc77532431c03d1dfbd31835bc4dd"
+      "f69dc77532431c03d1dfbd31835bc4dd",
+      "07f4a25e58485f4f9f099a9e3f925f88"
     ]
   },
   {
@@ -18391,7 +18698,8 @@
     "dateModified": "2022-04-10 01:34:14",
     "forumTopicId": 7927,
     "hashes": [
-      "d5d7199eda7492cd9ee24173357e781b"
+      "d5d7199eda7492cd9ee24173357e781b",
+      "271dad02a6e96d86e254114865c751d1"
     ]
   },
   {
@@ -18407,7 +18715,8 @@
     "forumTopicId": 7983,
     "hashes": [
       "024e350be5736b014d80c32330f03e2a",
-      "ac81f93f04be5d5a385f8e97ea595dbc"
+      "ac81f93f04be5d5a385f8e97ea595dbc",
+      "d4310a5ba1983ed257182c94799ac088"
     ]
   },
   {
@@ -18437,7 +18746,8 @@
     "dateModified": "2025-07-31 15:06:21",
     "forumTopicId": 6278,
     "hashes": [
-      "320a36c48c06dce51438108df9defb90"
+      "320a36c48c06dce51438108df9defb90",
+      "6da2b638bec64ef2fc755fb2b3187d02"
     ]
   },
   {
@@ -18452,7 +18762,8 @@
     "dateModified": "2024-11-14 15:47:58",
     "forumTopicId": 6387,
     "hashes": [
-      "b43c8b4ec999588c04dad79bb8bcc745"
+      "b43c8b4ec999588c04dad79bb8bcc745",
+      "53b94ed72e6b82a2a2fa78fa05adf4c5"
     ]
   },
   {
@@ -18521,7 +18832,7 @@
     "id": 11927,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/049915.png",
+    "imageIcon": "/Images/133951.png",
     "numAchievements": 17,
     "numLeaderboards": 2,
     "points": 179,
@@ -18679,7 +18990,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "1c028fc6329ef86816206c783fcf8987"
+      "1c028fc6329ef86816206c783fcf8987",
+      "33e94e59e3fc725ca2370bcf554e6439"
     ]
   },
   {
@@ -18757,6 +19069,21 @@
     "hashes": [
       "28affcd518b8dd6b808778db3f4de52f",
       "dba7c83836af25ea08397f5d20d6f12d"
+    ]
+  },
+  {
+    "title": "Miss World '96",
+    "id": 38449,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f850816a5d2bdf4d9f84f5cb647801fa"
     ]
   },
   {
@@ -18838,27 +19165,11 @@
     ]
   },
   {
-    "title": "Mobile Suit Gundam | Kidou Senshi Gundam",
-    "id": 15836,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "0102144e053846ffde929b5746b9a345",
-      "7ce95859e721e869d8c79b754577b0f3"
-    ]
-  },
-  {
     "title": "Mobile Suit Gundam EX Revue",
     "id": 15794,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128444.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -18918,12 +19229,12 @@
     "id": 12307,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/095855.png",
+    "imageIcon": "/Images/171182.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38468,
     "hashes": [
       "3be93abd31170e3a4f35cf2c48187a21",
       "7ca5e80b864772bb41ee872c03311395"
@@ -18956,7 +19267,8 @@
     "dateModified": "2026-01-11 15:02:56",
     "forumTopicId": 22357,
     "hashes": [
-      "d2b5db2b9c36e4caa37ed7eea04ecdf9"
+      "d2b5db2b9c36e4caa37ed7eea04ecdf9",
+      "82217f4364e9e3978891ce4b8042fac7"
     ]
   },
   {
@@ -19060,7 +19372,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38215,
     "hashes": [
       "d07d295c273510a7167cc4b1c4d18bd5"
     ]
@@ -19074,7 +19386,7 @@
     "numAchievements": 26,
     "numLeaderboards": 1,
     "points": 384,
-    "dateModified": "2023-09-13 21:13:20",
+    "dateModified": "2026-03-10 10:11:54",
     "forumTopicId": 12900,
     "hashes": [
       "061555cc74fbca251edf86aa99cfeab7",
@@ -19273,7 +19585,7 @@
     "id": 12310,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/039626.png",
+    "imageIcon": "/Images/124334.png",
     "numAchievements": 22,
     "numLeaderboards": 1,
     "points": 315,
@@ -19288,11 +19600,11 @@
     "id": 12097,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/073429.png",
-    "numAchievements": 0,
-    "numLeaderboards": 1,
-    "points": 0,
-    "dateModified": "2026-01-25 14:01:18",
+    "imageIcon": "/Images/124250.png",
+    "numAchievements": 17,
+    "numLeaderboards": 2,
+    "points": 183,
+    "dateModified": "2026-02-12 20:27:39",
     "forumTopicId": 33618,
     "hashes": [
       "4937334230c9928783dda56ca4f5c00e"
@@ -19514,15 +19826,14 @@
     "id": 22029,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/104080.png",
+    "imageIcon": "/Images/158715.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 6,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38405,
     "hashes": [
-      "102857f3247dcc2d6791bac556024f68",
-      "f62eb00ca185ca98733f0a9cd6567898"
+      "102857f3247dcc2d6791bac556024f68"
     ]
   },
   {
@@ -19598,7 +19909,8 @@
     "dateModified": "2023-09-06 14:49:56",
     "forumTopicId": 10549,
     "hashes": [
-      "3160045ee842fc9ab77b96e32e98fa34"
+      "3160045ee842fc9ab77b96e32e98fa34",
+      "97cb092cd0db5071c230ff01f403019c"
     ]
   },
   {
@@ -19673,18 +19985,14 @@
     "id": 15674,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/104397.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/151006.png",
+    "numAchievements": 30,
+    "numLeaderboards": 14,
+    "points": 315,
+    "dateModified": "2026-08-29 07:50:11",
     "forumTopicId": 19929,
     "hashes": [
-      "2c310979c1b31f460ff516a06d9cd125",
-      "4547653eb8acfd35571e77f4775c7e2b",
-      "59ce2fb979b6d3953ee2abd6273e3da7",
-      "7f9d5004c906aefcfdd840c3a28934c0",
-      "8fa3ea5bc3e9ecc5daf98fa5dbf7dc59"
+      "7f9d5004c906aefcfdd840c3a28934c0"
     ]
   },
   {
@@ -19714,7 +20022,8 @@
     "dateModified": null,
     "forumTopicId": 10491,
     "hashes": [
-      "4087b322e11ed40d6566bda0a1be11fe"
+      "4087b322e11ed40d6566bda0a1be11fe",
+      "eca5800765e019ca2de109c75328f718"
     ]
   },
   {
@@ -19806,7 +20115,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 36128,
     "hashes": [
       "760ade58f6fd0800487873b6c351e80c"
     ]
@@ -19866,7 +20175,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38188,
     "hashes": [
       "aede0649a27da06768efda0d1dacced7"
     ]
@@ -19913,7 +20222,8 @@
     "dateModified": "2023-09-05 18:05:57",
     "forumTopicId": 6835,
     "hashes": [
-      "1380a4e5e4e91a812a86b9f925fa6581"
+      "1380a4e5e4e91a812a86b9f925fa6581",
+      "ec550eb75ac3492cf013cc83c83bf3cc"
     ]
   },
   {
@@ -19928,7 +20238,8 @@
     "dateModified": "2025-05-06 20:30:41",
     "forumTopicId": 10601,
     "hashes": [
-      "49608f90881c51825b3bd2c414f21fba"
+      "49608f90881c51825b3bd2c414f21fba",
+      "81153aa13f0811f1b2574e450c0023ec"
     ]
   },
   {
@@ -19943,7 +20254,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "edb22f6f4662763b65fa34b6782a4046"
+      "edb22f6f4662763b65fa34b6782a4046",
+      "a18e184e7dec431dfd84763c4a797a0d"
     ]
   },
   {
@@ -19958,7 +20270,8 @@
     "dateModified": "2025-10-20 20:02:26",
     "forumTopicId": 28464,
     "hashes": [
-      "dd53691a8b5423224e5f97ff08d1704b"
+      "dd53691a8b5423224e5f97ff08d1704b",
+      "9ffe991d4969cfb696f48b92f1445380"
     ]
   },
   {
@@ -19968,12 +20281,13 @@
     "consoleName": "Arcade",
     "imageIcon": "/Images/029954.png",
     "numAchievements": 25,
-    "numLeaderboards": 4,
+    "numLeaderboards": 8,
     "points": 525,
     "dateModified": "2023-09-25 16:41:25",
     "forumTopicId": 8511,
     "hashes": [
-      "86a5e87842b12616c52f467f5693348f"
+      "86a5e87842b12616c52f467f5693348f",
+      "4f1f607409b412b85ace58ab4e5ca757"
     ]
   },
   {
@@ -20170,7 +20484,7 @@
     "consoleName": "Arcade",
     "imageIcon": "/Images/054477.png",
     "numAchievements": 6,
-    "numLeaderboards": 1,
+    "numLeaderboards": 2,
     "points": 50,
     "dateModified": "2022-03-15 20:09:56",
     "forumTopicId": 15639,
@@ -20236,7 +20550,7 @@
     "numAchievements": 49,
     "numLeaderboards": 2,
     "points": 340,
-    "dateModified": "2026-01-25 23:19:49",
+    "dateModified": "2026-04-13 01:09:10",
     "forumTopicId": 6522,
     "hashes": [
       "8f90a6e435ce46037177617740ca644b",
@@ -20255,7 +20569,8 @@
     "dateModified": "2022-12-02 14:17:58",
     "forumTopicId": 7329,
     "hashes": [
-      "c49db6febda650eb59149c52852df9e5"
+      "c49db6febda650eb59149c52852df9e5",
+      "d417d73ce62bda0794b3622b67b8361d"
     ]
   },
   {
@@ -20278,7 +20593,7 @@
     "id": 12321,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/051568.png",
+    "imageIcon": "/Images/150404.png",
     "numAchievements": 32,
     "numLeaderboards": 2,
     "points": 484,
@@ -20318,7 +20633,9 @@
     "forumTopicId": 12806,
     "hashes": [
       "039dc12553654c56e3c78f321ad6e620",
-      "77401c41d6adf4e2ae03f0ddbf3c7d44"
+      "77401c41d6adf4e2ae03f0ddbf3c7d44",
+      "8a8ba231d928a3779458d17a4da90e06",
+      "8caf6d31b37731def857167827a82e33"
     ]
   },
   {
@@ -20333,7 +20650,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "cc87ec28ee9628b09587b1e62bedf289"
+      "cc87ec28ee9628b09587b1e62bedf289",
+      "c0df14bd3c6c8c5cf52579a9ecda4500"
     ]
   },
   {
@@ -20387,7 +20705,7 @@
     ]
   },
   {
-    "title": "Ninja Master's: Haou Ninou Chou",
+    "title": "Ninja Master's: Haou Ninpou Chou",
     "id": 13799,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -20398,7 +20716,8 @@
     "dateModified": "2020-11-21 18:08:33",
     "forumTopicId": 11903,
     "hashes": [
-      "247d7dc079da278eceafc4a0569268a1"
+      "247d7dc079da278eceafc4a0569268a1",
+      "1e4dc8b4e692aed6d3c2f7eabc6539bc"
     ]
   },
   {
@@ -20515,11 +20834,11 @@
     "id": 28685,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/093694.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/128402.png",
+    "numAchievements": 28,
+    "numLeaderboards": 32,
+    "points": 179,
+    "dateModified": "2026-05-01 17:45:30",
     "forumTopicId": 26082,
     "hashes": [
       "fc8117c3f262a6a55e4c09b08ece7b04"
@@ -20867,17 +21186,12 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/121812.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2026-01-30 00:12:21",
+    "numAchievements": 30,
+    "numLeaderboards": 12,
+    "points": 287,
+    "dateModified": "2026-04-01 16:32:44",
     "forumTopicId": 33609,
     "hashes": [
-      "54f21231fc6939dcce0ff6ef3bae7cfd",
-      "5a6c39a6c66789232c9986d2f9ec3747",
-      "b6fc37d0f3c20dff51cd0f6dd412895c",
-      "df9c2d6e78314e4463ab0a0767f3115c",
-      "eebfe222215d3a49eb591f1d23a3f0fa",
       "fbd2c46eee483945592ef763041cbd39"
     ]
   },
@@ -20940,7 +21254,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "875c9d92832d5cd76c418c9edb3d473c"
+      "875c9d92832d5cd76c418c9edb3d473c",
+      "4a21878bceb4746e30702e9e8b593a1c"
     ]
   },
   {
@@ -21005,11 +21320,11 @@
     ]
   },
   {
-    "title": "P.O.W.: Prisoners of War | Datsugoku: Prisoners of War",
+    "title": "P.O.W.: Prisoners of War",
     "id": 12340,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129511.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -21042,10 +21357,10 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/115454.png",
-    "numAchievements": 28,
+    "numAchievements": 29,
     "numLeaderboards": 2,
-    "points": 362,
-    "dateModified": "2025-10-05 16:44:23",
+    "points": 415,
+    "dateModified": "2026-04-15 06:07:06",
     "forumTopicId": 31326,
     "hashes": [
       "88f75c681d985805b3d2c500f21f6db2"
@@ -21101,7 +21416,7 @@
     "id": 11919,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/095997.png",
+    "imageIcon": "/Images/166553.png",
     "numAchievements": 20,
     "numLeaderboards": 2,
     "points": 185,
@@ -21120,7 +21435,7 @@
     "numAchievements": 35,
     "numLeaderboards": 1,
     "points": 275,
-    "dateModified": "2024-04-01 00:36:21",
+    "dateModified": "2026-03-26 10:09:41",
     "forumTopicId": 25003,
     "hashes": [
       "0c79420486ab2160184963b1c25ce70d"
@@ -21361,7 +21676,7 @@
     "id": 12332,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124543.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -21387,18 +21702,36 @@
     ]
   },
   {
-    "title": "Pengo",
-    "id": 11914,
+    "title": "Peggle",
+    "id": 43328,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/016576.png",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c6aafadac0b26ced9d625018ca9de0fb"
+    ]
+  },
+  {
+    "title": "Pengo",
+    "id": 11914,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/126320.png",
+    "numAchievements": 23,
+    "numLeaderboards": 4,
+    "points": 225,
+    "dateModified": "2026-04-05 06:51:54",
     "forumTopicId": 13628,
     "hashes": [
-      "7cdb5efe98f456512df2e90de54ac85e"
+      "7cdb5efe98f456512df2e90de54ac85e",
+      "b0bc7cc5cbb2c885c4713202a940a4c1",
+      "faa432a099ad166025ee41835a797928",
+      "644cc9639ba2c203c7baa1fbecda0792"
     ]
   },
   {
@@ -21437,12 +21770,12 @@
     "id": 13276,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/158243.png",
+    "numAchievements": 13,
+    "numLeaderboards": 1,
+    "points": 120,
+    "dateModified": "2026-08-29 14:38:36",
+    "forumTopicId": 36973,
     "hashes": [
       "9348ab0688f662882f384d7d45bd7730"
     ]
@@ -21497,7 +21830,7 @@
     "id": 12224,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/104239.png",
+    "imageIcon": "/Images/163499.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -21559,11 +21892,11 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/090003.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 16,
+    "numLeaderboards": 1,
+    "points": 203,
+    "dateModified": "2026-04-14 20:09:25",
+    "forumTopicId": 34783,
     "hashes": [
       "a2f8d5378116d3c5f8108ef96b864002"
     ]
@@ -21896,15 +22229,16 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "e0cbbfb00f2cb49838e2ab1b23cf2392"
+      "e0cbbfb00f2cb49838e2ab1b23cf2392",
+      "5cf8c63b6a25e0df0ec063a9e2e44bca"
     ]
   },
   {
-    "title": "Pleiads | Capitol",
+    "title": "Pleiades",
     "id": 12338,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/127241.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -22124,7 +22458,8 @@
     "dateModified": null,
     "forumTopicId": 12680,
     "hashes": [
-      "0f462776370446d8e78a8fa2785c62f5"
+      "0f462776370446d8e78a8fa2785c62f5",
+      "201b1a03f097bce8297527567aabd021"
     ]
   },
   {
@@ -22306,14 +22641,13 @@
     "id": 12350,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/118340.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/126105.png",
+    "numAchievements": 35,
+    "numLeaderboards": 3,
+    "points": 305,
+    "dateModified": "2026-04-23 22:12:41",
+    "forumTopicId": 35121,
     "hashes": [
-      "383cc84f4c8a6ae0f24494b0c60dc64d",
       "ef85a049d9f4cb0e23a26a95c1e284f3"
     ]
   },
@@ -22322,14 +22656,16 @@
     "id": 13790,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/047774.png",
+    "imageIcon": "/Images/172510.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": "2023-07-28 01:12:19",
+    "dateModified": "2026-11-16 16:48:50",
     "forumTopicId": 16118,
     "hashes": [
-      "4bf46d93cdc05b1235a08a287ee9174b"
+      "4bf46d93cdc05b1235a08a287ee9174b",
+      "db925b4710e7c4f2bb1cc00df0035ecd",
+      "2b01f0c4572ae6ecb8502dc1cb9832fd"
     ]
   },
   {
@@ -22337,12 +22673,12 @@
     "id": 12344,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/129667.png",
+    "numAchievements": 10,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 144,
+    "dateModified": "2026-05-25 16:43:38",
+    "forumTopicId": 35980,
     "hashes": [
       "3a6f1f35de8bb97a1e3a3e7025df78ae"
     ]
@@ -22352,14 +22688,15 @@
     "id": 12544,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/130182.png",
+    "numAchievements": 20,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 188,
+    "dateModified": "2026-06-04 00:16:19",
+    "forumTopicId": 36047,
     "hashes": [
-      "37eb48a2bdafb4226e8d3982fe9f1c4c"
+      "37eb48a2bdafb4226e8d3982fe9f1c4c",
+      "21b11a07af6dbfbe05710f90945fdbd4"
     ]
   },
   {
@@ -22367,11 +22704,11 @@
     "id": 28666,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/111922.png",
+    "imageIcon": "/Images/124006.png",
     "numAchievements": 29,
     "numLeaderboards": 0,
     "points": 99,
-    "dateModified": "2025-12-02 22:45:30",
+    "dateModified": "2026-02-06 22:33:46",
     "forumTopicId": 33208,
     "hashes": [
       "c4e93e077549ca2ae6804f9bc97d856c"
@@ -22387,7 +22724,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 34255,
     "hashes": [
       "e31c2e0a4317064508e05410b1c75daf"
     ]
@@ -22434,7 +22771,8 @@
     "dateModified": "2024-10-18 01:11:52",
     "forumTopicId": 26324,
     "hashes": [
-      "b693a2560b6f671f495b11c357853a16"
+      "b693a2560b6f671f495b11c357853a16",
+      "1baaa1ef85ad72d85b00a886281ee1b5"
     ]
   },
   {
@@ -22536,10 +22874,10 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/113355.png",
-    "numAchievements": 30,
-    "numLeaderboards": 0,
-    "points": 370,
-    "dateModified": "2023-12-26 22:04:13",
+    "numAchievements": 42,
+    "numLeaderboards": 2,
+    "points": 520,
+    "dateModified": "2026-09-17 14:41:58",
     "forumTopicId": 6369,
     "hashes": [
       "4884009c430ddae8038d9b52208f997b",
@@ -22755,7 +23093,8 @@
     "dateModified": "2022-11-20 22:08:39",
     "forumTopicId": 6304,
     "hashes": [
-      "bb8be21788196f32b3771e2bc0561e60"
+      "bb8be21788196f32b3771e2bc0561e60",
+      "638e56e6ae26dde008c23d94bfc78f7c"
     ]
   },
   {
@@ -22806,7 +23145,22 @@
     ]
   },
   {
-    "title": "Puyo Puyo 2",
+    "title": "Puyo Puyo Da! Featuring Ellena System",
+    "id": 45926,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/168936.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4f74005d5a6bf5f45da556047766aced"
+    ]
+  },
+  {
+    "title": "Puyo Puyo Tsuu",
     "id": 29605,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -22892,7 +23246,8 @@
     "dateModified": "2023-09-26 17:37:13",
     "forumTopicId": 6662,
     "hashes": [
-      "0bef9fa16cd52606f5c7b4363e726085"
+      "0bef9fa16cd52606f5c7b4363e726085",
+      "b6ad9c1e52936d72bc1fa0e596852900"
     ]
   },
   {
@@ -22922,7 +23277,8 @@
     "dateModified": "2024-09-05 09:36:01",
     "forumTopicId": 10438,
     "hashes": [
-      "e0d17d88ad08e13d3a2cd4ef38f7c4d5"
+      "e0d17d88ad08e13d3a2cd4ef38f7c4d5",
+      "fb39a99e2ce874a100ecf65a39b75b50"
     ]
   },
   {
@@ -23035,7 +23391,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "e107490264977f502e2920824323367a"
+      "e107490264977f502e2920824323367a",
+      "bf1328b62e76609907c439f3039a7ea5"
     ]
   },
   {
@@ -23050,7 +23407,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "e0ac2e3b64cefa8cd44677fba05b2b68"
+      "e0ac2e3b64cefa8cd44677fba05b2b68",
+      "12b425ec5350fe83cc5f40f22777f040"
     ]
   },
   {
@@ -23125,7 +23483,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "2abb21d7a93e938ae27c6fd6d668cace"
+      "2abb21d7a93e938ae27c6fd6d668cace",
+      "7feda3a5d2df1645e285fe7d2aeb40a1"
     ]
   },
   {
@@ -23421,7 +23780,9 @@
     "forumTopicId": null,
     "hashes": [
       "8863bc0bef621333910e77cc8d72eabd",
-      "e054310488ca872ffd7079b6eaf3f423"
+      "e054310488ca872ffd7079b6eaf3f423",
+      "ed13d5dee2c90330141958226c9e640c",
+      "35df240b2a7c32de972aff469691964a"
     ]
   },
   {
@@ -23527,7 +23888,9 @@
     "forumTopicId": null,
     "hashes": [
       "8ab3a1633fc7b8bceb61871832a8d345",
-      "d3d6da816a7b379160e221751cdd87cc"
+      "d3d6da816a7b379160e221751cdd87cc",
+      "08897ede1b057b060b5e8a07c8ee2672",
+      "caf15febf05e496ec6c8146aecb8639b"
     ]
   },
   {
@@ -23572,7 +23935,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "1b5dd9233ad7a0407f6d59f134875288"
+      "1b5dd9233ad7a0407f6d59f134875288",
+      "68ffbb5aac0f8a57f6d8fdbc8c09b963"
     ]
   },
   {
@@ -23827,7 +24191,7 @@
     "id": 15910,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/104050.png",
+    "imageIcon": "/Images/165984.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -24035,11 +24399,12 @@
     "numAchievements": 42,
     "numLeaderboards": 9,
     "points": 285,
-    "dateModified": "2026-01-25 23:36:34",
+    "dateModified": "2026-01-31 20:01:21",
     "forumTopicId": 12755,
     "hashes": [
       "6a8f93c8604f7ce5feb3598abfda4a03",
-      "8c081dd74a81d7551cb487605c7a0a6e"
+      "8c081dd74a81d7551cb487605c7a0a6e",
+      "199e346b0e1b15b0efb8d7138874b1d6"
     ]
   },
   {
@@ -24054,7 +24419,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "f40def4ca97a9decac94118fdec08ef0"
+      "f40def4ca97a9decac94118fdec08ef0",
+      "71ae712315512f933c99680cfd02a277"
     ]
   },
   {
@@ -24197,7 +24563,7 @@
     "id": 11897,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/064238.png",
+    "imageIcon": "/Images/151893.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -24278,7 +24644,7 @@
     "imageIcon": "/Images/067917.png",
     "numAchievements": 9,
     "numLeaderboards": 2,
-    "points": 111,
+    "points": 221,
     "dateModified": "2024-11-04 23:06:54",
     "forumTopicId": 6580,
     "hashes": [
@@ -24365,14 +24731,29 @@
     ]
   },
   {
+    "title": "Rapid Hero",
+    "id": 28672,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/103974.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "59137a66c5093180deb5b763c0178291"
+    ]
+  },
+  {
     "title": "Rastan",
     "id": 12360,
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/082259.png",
-    "numAchievements": 0,
+    "numAchievements": 19,
     "numLeaderboards": 4,
-    "points": 0,
+    "points": 219,
     "dateModified": "2025-08-29 22:38:47",
     "forumTopicId": 23250,
     "hashes": [
@@ -24452,7 +24833,9 @@
     "forumTopicId": 19974,
     "hashes": [
       "c536ab83917a1c7d626ed5be7cd312b7",
-      "cf35c51033f912220440deb5d4c88dd1"
+      "cf35c51033f912220440deb5d4c88dd1",
+      "6fd25e551aa3fc9c2a9dc0a593fbe567",
+      "c6c5aa9b4967a181fe2550b035b1ebc9"
     ]
   },
   {
@@ -24460,7 +24843,7 @@
     "id": 12710,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/114367.png",
+    "imageIcon": "/Images/144175.png",
     "numAchievements": 53,
     "numLeaderboards": 0,
     "points": 485,
@@ -24469,7 +24852,10 @@
     "hashes": [
       "13e11e70ad7adebe942bc00fd3c6e892",
       "8c26072bf9819a2ffd819fef949d2836",
-      "b993b1700f70d4712647b17e282a44e4"
+      "b993b1700f70d4712647b17e282a44e4",
+      "6d399269b1b1f93bb752a6df3abc7257",
+      "bc2db89df09b240d26d6a078e6ab995d",
+      "c04e715b6cfdedcc38be011943f26127"
     ]
   },
   {
@@ -24485,7 +24871,9 @@
     "forumTopicId": 6869,
     "hashes": [
       "401fa29e9f7cb9ffb490f9984ba7086b",
-      "78883dde65ba8ffb3b7801aab9fefea7"
+      "78883dde65ba8ffb3b7801aab9fefea7",
+      "431341f375708f9b2be7a180f8bf22bd",
+      "01ff67a7aac5df6b26712cdda0bb0b9b"
     ]
   },
   {
@@ -24640,7 +25028,7 @@
     "numAchievements": 15,
     "numLeaderboards": 6,
     "points": 105,
-    "dateModified": "2024-08-31 23:31:36",
+    "dateModified": "2026-04-15 21:25:17",
     "forumTopicId": 26737,
     "hashes": [
       "3db5384def2da89ae6ff0642e79d51dc"
@@ -24711,7 +25099,7 @@
     "id": 15972,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/063380.png",
+    "imageIcon": "/Images/130317.png",
     "numAchievements": 36,
     "numLeaderboards": 9,
     "points": 935,
@@ -24726,12 +25114,12 @@
     "id": 29608,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/168014.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38205,
     "hashes": [
       "9f75291cb6d2c550fc5bcdc1370745c0"
     ]
@@ -24782,12 +25170,12 @@
     "id": 12361,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/104577.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/125511.png",
+    "numAchievements": 16,
+    "numLeaderboards": 2,
+    "points": 131,
+    "dateModified": "2026-03-22 08:21:20",
+    "forumTopicId": 34881,
     "hashes": [
       "66213b6ccc2698ac096bb9ae22963e02",
       "85607663f054701b66ef3ab70ed2a53a",
@@ -24807,7 +25195,9 @@
     "forumTopicId": null,
     "hashes": [
       "212a09381bef3e8948890da8ec52f2db",
-      "47d06a81458ff7282610a34c0eeafe61"
+      "47d06a81458ff7282610a34c0eeafe61",
+      "b60d1d7ef9c7f68ca665a3e4eb01529c",
+      "13fea6aa0cd872524af55165b2348d99"
     ]
   },
   {
@@ -24828,19 +25218,18 @@
     ]
   },
   {
-    "title": "Ring King | King of Boxer",
+    "title": "Ring King",
     "id": 15565,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/124198.png",
+    "numAchievements": 12,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 50,
+    "dateModified": "2026-02-17 15:23:20",
+    "forumTopicId": 34389,
     "hashes": [
-      "5bd89e3945dcd7212c5e1682f32d3159",
-      "8c16761049441b0e25d8a495ac9da1c4"
+      "5bd89e3945dcd7212c5e1682f32d3159"
     ]
   },
   {
@@ -24849,10 +25238,10 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/120684.png",
-    "numAchievements": 0,
+    "numAchievements": 38,
     "numLeaderboards": 1,
-    "points": 0,
-    "dateModified": "2025-12-03 20:35:43",
+    "points": 340,
+    "dateModified": "2026-02-04 15:26:35",
     "forumTopicId": 33270,
     "hashes": [
       "8c3aa38f1a711497ca884b310cd2c90c"
@@ -24944,12 +25333,11 @@
     "imageIcon": "/Images/077448.png",
     "numAchievements": 26,
     "numLeaderboards": 1,
-    "points": 223,
+    "points": 238,
     "dateModified": "2022-11-21 02:32:33",
     "forumTopicId": 11651,
     "hashes": [
-      "13b4d77d6491b9bfb59d7841986d5ea4",
-      "1698eef3763cb81425a153c0d24937c4"
+      "13b4d77d6491b9bfb59d7841986d5ea4"
     ]
   },
   {
@@ -25007,11 +25395,12 @@
     "numAchievements": 0,
     "numLeaderboards": 2,
     "points": 0,
-    "dateModified": "2025-02-02 03:08:33",
+    "dateModified": "2026-11-28 04:49:09",
     "forumTopicId": 17773,
     "hashes": [
       "656aefb80b236d5e86412607b50e5156",
-      "a7a62340c122a10a5ba73cf69cbfecf0"
+      "a7a62340c122a10a5ba73cf69cbfecf0",
+      "f70a3aaaf6335095878d40d28f840d1a"
     ]
   },
   {
@@ -25145,7 +25534,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38291,
     "hashes": [
       "4c1e62541133f4bf3011c195037fd8c4"
     ]
@@ -25157,25 +25546,25 @@
     "consoleName": "Arcade",
     "imageIcon": "/Images/103267.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 1,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-26 15:59:44",
+    "forumTopicId": 38297,
     "hashes": [
       "4b439581d5bfaeabbd68bc0a2bf5f57d"
     ]
   },
   {
-    "title": "Rootin' Tootin' | La-Pa-Pa (DECO Cassette)",
+    "title": "Rootin' Tootin' (DECO Cassette)",
     "id": 13285,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/078013.png",
+    "imageIcon": "/Images/159696.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 2,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-09 15:05:47",
+    "forumTopicId": 38187,
     "hashes": [
       "071c1558e8f4f24daef4ba43f7338cc2",
       "a8f2cc423e5741074fe0e65bcae99070"
@@ -25257,22 +25646,6 @@
     "forumTopicId": null,
     "hashes": [
       "077f6918b5d2260b0bff5868ead26fb6"
-    ]
-  },
-  {
-    "title": "Rush'n Attack | Green Beret",
-    "id": 12431,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/037011.png",
-    "numAchievements": 34,
-    "numLeaderboards": 4,
-    "points": 485,
-    "dateModified": "2025-12-08 17:40:26",
-    "forumTopicId": 11471,
-    "hashes": [
-      "3062538fc1a23d3cf8b1390c18a828bf",
-      "bd7722a998dbb4cfed80080088f3d4c2"
     ]
   },
   {
@@ -25502,7 +25875,9 @@
     "forumTopicId": 9868,
     "hashes": [
       "71584ce454046d8b5c63ce863e8b6a42",
-      "f39ab67bb4de0ca120e7ecd5117b2396"
+      "f39ab67bb4de0ca120e7ecd5117b2396",
+      "94bdb2ad0e1e92f87da14b1c50f21265",
+      "00072b8e2984234eafd48a4434d646fa"
     ]
   },
   {
@@ -25519,7 +25894,8 @@
     "hashes": [
       "d32b94ad2780e0de66615bb2effae910",
       "d946e070ea1a49ae246c8abc169e6a9c",
-      "f1170bcbe7bc8fffdb76dc390052aed1"
+      "f1170bcbe7bc8fffdb76dc390052aed1",
+      "a2f0d7501a7b021f57c3a42b5d70c128"
     ]
   },
   {
@@ -25536,7 +25912,10 @@
     "hashes": [
       "42557655bd7484156c2d1287392374b0",
       "6b854f2a57cdbabc9e43e7d201841dc3",
-      "eda3599af1b0e1ba961fe63f90d73a02"
+      "eda3599af1b0e1ba961fe63f90d73a02",
+      "92c798d727e482d894f53301bca2fd4f",
+      "71208397f398db98770e29bb1dd92a0d",
+      "0be33ef1e1b7ce4378988113a19232c9"
     ]
   },
   {
@@ -25552,7 +25931,8 @@
     "forumTopicId": 19666,
     "hashes": [
       "7d5a57459445a7a53fd8bed210d386fc",
-      "f1b0e1dd18eb6df18ddbe5db53e1d8b2"
+      "f1b0e1dd18eb6df18ddbe5db53e1d8b2",
+      "d2106ad377faecee1329826e13102f3c"
     ]
   },
   {
@@ -25570,7 +25950,8 @@
       "20377b09412cd263816c0ed1e5656210",
       "59d152b6cb26246a22ffb8d51a62470a",
       "9df8439ed5c3deb218681beaad70d07a",
-      "f9aed7c06e0195344dde1572f11d0f50"
+      "f9aed7c06e0195344dde1572f11d0f50",
+      "cd110bbf0de4e1724bbb3dfbe4bf9c2b"
     ]
   },
   {
@@ -25578,16 +25959,15 @@
     "id": 12796,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/108419.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/126787.png",
+    "numAchievements": 75,
+    "numLeaderboards": 8,
+    "points": 621,
+    "dateModified": "2026-04-07 01:48:04",
     "forumTopicId": 6876,
     "hashes": [
-      "221e5a098498c89ad1296b07632c98a0",
       "d585df49cbc106b84e3c6cb4d0ef22b7",
-      "efd272d9b8d012e85bd20808b811be6f"
+      "83b2e4c155cfa9bffea4b5d619d29d2f"
     ]
   },
   {
@@ -25752,7 +26132,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "514154f31e1aef911b53ee3d60a489dc"
+      "514154f31e1aef911b53ee3d60a489dc",
+      "dcd20b063fbe05c733599f173760ddc6"
     ]
   },
   {
@@ -25912,7 +26293,7 @@
     "id": 15840,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128440.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -25920,6 +26301,21 @@
     "forumTopicId": null,
     "hashes": [
       "37755f03ee93a0b913ad2d35bf46ac37"
+    ]
+  },
+  {
+    "title": "SD Gundam: Psycho Salamander no Kyoui",
+    "id": 38432,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/128436.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b4d51969e63b9d2c79888c64f32b6588"
     ]
   },
   {
@@ -26178,7 +26574,9 @@
     "forumTopicId": null,
     "hashes": [
       "65757f769436bffe9924001f4fc01481",
-      "bf7fc60c84ec40db9d48fdc43c93865b"
+      "bf7fc60c84ec40db9d48fdc43c93865b",
+      "4b4404e4c0506f4a5e61d382de5b09ae",
+      "7ae6c443a6544af8b5183b46200cdd89"
     ]
   },
   {
@@ -26193,7 +26591,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "d0479c49e9cdaf32d9cd6cf39f8883fd"
+      "d0479c49e9cdaf32d9cd6cf39f8883fd",
+      "2584d23e74848d2245527097b662da30"
     ]
   },
   {
@@ -26208,7 +26607,8 @@
     "dateModified": "2023-07-13 22:22:43",
     "forumTopicId": 20452,
     "hashes": [
-      "f02ef978fd0ec8736cbb7e2b3c9d96b9"
+      "f02ef978fd0ec8736cbb7e2b3c9d96b9",
+      "f6ba4e7c1bd694135ac4d8b3e55ace4a"
     ]
   },
   {
@@ -26219,8 +26619,8 @@
     "imageIcon": "/Images/062938.png",
     "numAchievements": 59,
     "numLeaderboards": 6,
-    "points": 429,
-    "dateModified": "2022-10-22 15:48:43",
+    "points": 594,
+    "dateModified": "2026-03-03 05:49:14",
     "forumTopicId": 18524,
     "hashes": [
       "22fdc9c5a205d18516d3782ae8c40a8a",
@@ -26339,7 +26739,7 @@
     "id": 12231,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/152467.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -26511,7 +26911,8 @@
     "dateModified": "2023-09-17 18:28:27",
     "forumTopicId": 6271,
     "hashes": [
-      "4af54168a800f0ff32f7f9377d5329a9"
+      "4af54168a800f0ff32f7f9377d5329a9",
+      "69a712b2168c4b7a9c2d72ebb1d91c74"
     ]
   },
   {
@@ -26604,7 +27005,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "105620183d6708fe7024bfc9e4c1b990"
+      "105620183d6708fe7024bfc9e4c1b990",
+      "52dfb545c22f1a67a935b42cf1dbfdb4"
     ]
   },
   {
@@ -27007,7 +27409,7 @@
     ]
   },
   {
-    "title": "Sly Spy | Secret Agent",
+    "title": "Sly Spy",
     "id": 12383,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -27027,12 +27429,12 @@
     "id": 29682,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/129499.png",
+    "numAchievements": 24,
+    "numLeaderboards": 3,
+    "points": 230,
+    "dateModified": "2026-05-24 18:29:33",
+    "forumTopicId": 35902,
     "hashes": [
       "474f55e11bd7930e9213472eb2396cfd"
     ]
@@ -27082,7 +27484,9 @@
       "3aec393b257a3e4d30dbc0d5c22fb2cf",
       "4095f20aad3a6f24baa34e5a443d71d5",
       "961e38b5146c0b07d078f53dec9b699a",
-      "ba2484bf7a03538d3e610aca5c7b5359"
+      "ba2484bf7a03538d3e610aca5c7b5359",
+      "1af92bfbb328656d771e46c117ba243d",
+      "da87487ee6f81811f975cd14380e2813"
     ]
   },
   {
@@ -27150,7 +27554,9 @@
     "forumTopicId": 10427,
     "hashes": [
       "39a754c03464c2d58a8dd815cad61962",
-      "4c56ad041c708f398cf553591d81caa1"
+      "4c56ad041c708f398cf553591d81caa1",
+      "e4683fc100af6e8663cd4172fe2f0717",
+      "8266e26ebb333cd452290c66cb67a772"
     ]
   },
   {
@@ -27320,7 +27726,7 @@
     ]
   },
   {
-    "title": "Sonic Championship | Sonic The Fighters",
+    "title": "Sonic the Fighters",
     "id": 20629,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -27333,7 +27739,7 @@
     "hashes": []
   },
   {
-    "title": "Sorcer Striker | Mahou Daisakusen",
+    "title": "Sorcer Striker",
     "id": 13574,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -27507,12 +27913,12 @@
     "id": 15160,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/124024.png",
+    "numAchievements": 13,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 101,
+    "dateModified": "2026-02-13 18:27:35",
+    "forumTopicId": 34253,
     "hashes": [
       "78ab5f405b8c5f733036301fe75b7684",
       "be3303a2d4f876dc61786b0e0cad5c76"
@@ -27560,7 +27966,7 @@
     "id": 13614,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/151446.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -27772,22 +28178,6 @@
     ]
   },
   {
-    "title": "Speak & Rescue | Stratovox",
-    "id": 15282,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "462a433a29a54b39b7d675df1f4a424c",
-      "6e45604de4e5df4fec539128f77391b4"
-    ]
-  },
-  {
     "title": "Special Criminal Investigation",
     "id": 11936,
     "consoleId": 27,
@@ -27940,7 +28330,8 @@
     "dateModified": "2021-03-16 18:32:19",
     "forumTopicId": 6282,
     "hashes": [
-      "44d6eb63bfac741a7f3c987f75b85bbe"
+      "44d6eb63bfac741a7f3c987f75b85bbe",
+      "793c85d522d7dac515104eda5440541f"
     ]
   },
   {
@@ -27979,11 +28370,11 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/057186.png",
-    "numAchievements": 10,
+    "numAchievements": 22,
     "numLeaderboards": 1,
-    "points": 65,
-    "dateModified": "2025-12-17 12:48:23",
-    "forumTopicId": 7870,
+    "points": 212,
+    "dateModified": "2026-05-08 00:39:18",
+    "forumTopicId": 35810,
     "hashes": [
       "b811200981f92189f52007b5f415d6b3"
     ]
@@ -28168,7 +28559,8 @@
     "dateModified": "2025-11-13 06:35:53",
     "forumTopicId": 11137,
     "hashes": [
-      "cc7d39b1ffe850ce8aa1f7842a6ee1e6"
+      "cc7d39b1ffe850ce8aa1f7842a6ee1e6",
+      "3e84b291c0b77b0b2de626739c3e152d"
     ]
   },
   {
@@ -28183,7 +28575,8 @@
     "dateModified": null,
     "forumTopicId": 19748,
     "hashes": [
-      "ddfbfabd2d5b6b13f339bd97a1777b17"
+      "ddfbfabd2d5b6b13f339bd97a1777b17",
+      "49b4e0f41518f98773eed8cf9ab5fd67"
     ]
   },
   {
@@ -28313,7 +28706,7 @@
     "id": 12488,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/151442.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -28321,6 +28714,21 @@
     "forumTopicId": null,
     "hashes": [
       "5f7b98dc6b01e728b58b80f32e9f143a"
+    ]
+  },
+  {
+    "title": "Steel Gunner 2",
+    "id": 41223,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/152274.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0e2f7881cbe246238e76f1a9b28bcf0c"
     ]
   },
   {
@@ -28383,6 +28791,22 @@
     "forumTopicId": null,
     "hashes": [
       "a8380acd0e1d639acb0f562f5a7f7c53"
+    ]
+  },
+  {
+    "title": "Stratovox",
+    "id": 15282,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "462a433a29a54b39b7d675df1f4a424c",
+      "6e45604de4e5df4fec539128f77391b4"
     ]
   },
   {
@@ -28449,21 +28873,6 @@
     ]
   },
   {
-    "title": "Street Fighter Alpha 3 [Subset - Bonus]",
-    "id": 14359,
-    "consoleId": 27,
-    "consoleName": "Arcade",
-    "imageIcon": "/Images/057219.png",
-    "numAchievements": 57,
-    "numLeaderboards": 0,
-    "points": 580,
-    "dateModified": "2022-05-06 16:57:33",
-    "forumTopicId": 8881,
-    "hashes": [
-      "40bade9362d402b5776916ae25a6a13f"
-    ]
-  },
-  {
     "title": "Street Fighter Alpha: Warriors' Dreams",
     "id": 11805,
     "consoleId": 27,
@@ -28472,7 +28881,7 @@
     "numAchievements": 44,
     "numLeaderboards": 2,
     "points": 410,
-    "dateModified": "2025-11-10 14:07:34",
+    "dateModified": "2026-02-14 19:58:50",
     "forumTopicId": 6332,
     "hashes": [
       "dad56c492769e5947c01216ab94dfcb3",
@@ -28595,7 +29004,7 @@
     "id": 11832,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/050618.png",
+    "imageIcon": "/Images/131645.png",
     "numAchievements": 87,
     "numLeaderboards": 3,
     "points": 653,
@@ -28642,7 +29051,7 @@
     ]
   },
   {
-    "title": "Street Hoop | Street Slam | Dunk Dream",
+    "title": "Street Hoop",
     "id": 12436,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -28653,7 +29062,8 @@
     "dateModified": "2023-02-21 10:58:15",
     "forumTopicId": 8124,
     "hashes": [
-      "be1f31fdff3181c516bf2fd92b1fa665"
+      "be1f31fdff3181c516bf2fd92b1fa665",
+      "9bc609633f8b274f26cd86152d2ddeca"
     ]
   },
   {
@@ -28806,7 +29216,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "918c2529a2487205b3fe9f575fa8b036"
+      "918c2529a2487205b3fe9f575fa8b036",
+      "c0b17d3d4b57cea962175ce6797f8ee3"
     ]
   },
   {
@@ -28931,6 +29342,22 @@
     ]
   },
   {
+    "title": "Super Baseball 2020",
+    "id": 13399,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/088049.png",
+    "numAchievements": 50,
+    "numLeaderboards": 5,
+    "points": 400,
+    "dateModified": "2026-04-09 17:23:04",
+    "forumTopicId": 18316,
+    "hashes": [
+      "5abdadf3ed47716f0ff7bbb44fd412ae",
+      "e8b7e8056491643f4c569f9e469d6bea"
+    ]
+  },
+  {
     "title": "Super Basketball",
     "id": 15860,
     "consoleId": 27,
@@ -28985,12 +29412,12 @@
     "id": 12239,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/115492.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/162694.png",
+    "numAchievements": 91,
+    "numLeaderboards": 2,
+    "points": 936,
+    "dateModified": "2026-09-27 23:58:34",
+    "forumTopicId": 36522,
     "hashes": [
       "110196a9e2732d9088959ef2e59fba1c",
       "cb0f93018340d3e639053139fb4c8e30"
@@ -29109,14 +29536,15 @@
     "id": 11865,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/157280.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": 12671,
     "hashes": [
-      "41e9682236bba4b6ffa257aedc8fbac5"
+      "41e9682236bba4b6ffa257aedc8fbac5",
+      "ddffcee3a7b815ad8d2083d5c61d5062"
     ]
   },
   {
@@ -29262,7 +29690,7 @@
     "id": 12424,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124222.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -29293,7 +29721,7 @@
     "id": 12195,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/092729.png",
+    "imageIcon": "/Images/170092.png",
     "numAchievements": 16,
     "numLeaderboards": 2,
     "points": 190,
@@ -29454,7 +29882,8 @@
     "dateModified": "2021-01-26 15:33:33",
     "forumTopicId": 10264,
     "hashes": [
-      "ac7d99cf47f52c189c2377acba9c4b5f"
+      "ac7d99cf47f52c189c2377acba9c4b5f",
+      "9e61676e769fd30bfec6344236d718e2"
     ]
   },
   {
@@ -29469,7 +29898,8 @@
     "dateModified": "2024-10-15 23:15:11",
     "forumTopicId": 6919,
     "hashes": [
-      "6a3e4ce1faaf6448cd8b11cfdb930065"
+      "6a3e4ce1faaf6448cd8b11cfdb930065",
+      "6fdc7f0bdb480c9d58b629c41e43b248"
     ]
   },
   {
@@ -29484,7 +29914,8 @@
     "dateModified": "2025-08-03 01:20:36",
     "forumTopicId": 10280,
     "hashes": [
-      "2f2de150d937ca7de1ecae79957c5281"
+      "2f2de150d937ca7de1ecae79957c5281",
+      "731970ba7b31f9e97ab3c1f1af99cd7a"
     ]
   },
   {
@@ -29509,7 +29940,7 @@
     "id": 37485,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/152270.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -29835,7 +30266,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35709,
     "hashes": [
       "2378f1b74f36fb537b64498b4aee49ff",
       "8fa2a7593093e985ff8b54425eb2915d",
@@ -30191,7 +30622,7 @@
     "numAchievements": 16,
     "numLeaderboards": 3,
     "points": 145,
-    "dateModified": "2025-09-19 16:40:09",
+    "dateModified": "2026-04-10 17:42:43",
     "forumTopicId": 27101,
     "hashes": [
       "96c0d70925ca11ccaffc5432b4080cf7"
@@ -30460,12 +30891,12 @@
     "id": 11987,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/096266.png",
+    "imageIcon": "/Images/154972.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37178,
     "hashes": [
       "dff75d56a7ed09bde0814ab12bdb1f51"
     ]
@@ -30509,6 +30940,21 @@
     "forumTopicId": null,
     "hashes": [
       "a492a2bd3c0f83c364a391e58ddc64de"
+    ]
+  },
+  {
+    "title": "Tetris Giant",
+    "id": 38208,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/126761.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 38576,
+    "hashes": [
+      "9a690b368e047ad7ac13c9129760e874"
     ]
   },
   {
@@ -30778,7 +31224,7 @@
     "id": 15025,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/167701.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -30823,15 +31269,14 @@
     "id": 15103,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/168252.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-14 16:14:12",
+    "forumTopicId": 38236,
     "hashes": [
-      "198f18f50489334844006dba9c2650d6",
-      "dd7298ed4d06bb2d8f2a10e227716c0c"
+      "198f18f50489334844006dba9c2650d6"
     ]
   },
   {
@@ -30906,7 +31351,8 @@
     "dateModified": "2024-11-07 04:54:15",
     "forumTopicId": 24521,
     "hashes": [
-      "b73c99fc25257f76db1acc1f78dbec8b"
+      "b73c99fc25257f76db1acc1f78dbec8b",
+      "c737fba58dd2049e0b14e4649eed6595"
     ]
   },
   {
@@ -30981,7 +31427,8 @@
     "dateModified": "2025-07-21 10:22:03",
     "forumTopicId": 6540,
     "hashes": [
-      "ed81921e0d069f9a7ead349333a96efa"
+      "ed81921e0d069f9a7ead349333a96efa",
+      "a60cf7b4e66a5f534c50d7033d6f6df0"
     ]
   },
   {
@@ -30996,7 +31443,8 @@
     "dateModified": "2025-07-24 00:10:44",
     "forumTopicId": 6488,
     "hashes": [
-      "ae9a0b2abd7445537a8cc3cc20cb27a0"
+      "ae9a0b2abd7445537a8cc3cc20cb27a0",
+      "1f0ca9d35c5de54d9881dbf306eab599"
     ]
   },
   {
@@ -31012,7 +31460,9 @@
     "forumTopicId": 6541,
     "hashes": [
       "23438b2c55800e5b4e8ab86f525b379c",
-      "3cfc8c16d865610ec01beb115c307874"
+      "3cfc8c16d865610ec01beb115c307874",
+      "1f6ef0a541cc966e490ec0b76aa88492",
+      "1334c9650b8adde3fc70ba97e347bd97"
     ]
   },
   {
@@ -31033,7 +31483,10 @@
       "cc4859439b96cad014423c432484f1fe",
       "d464bc738ebbf343810a19f8f7ea04a6",
       "de5accc436a9a8fc925aa203d07d6cdd",
-      "41696af24fbacad34d1c9bd451e72f2f"
+      "41696af24fbacad34d1c9bd451e72f2f",
+      "1618dbf33e5adf0bea8c4d17ae3b0d03",
+      "f142fbc6a43fdc7f42ce05539937d8c9",
+      "3ee27e6bc172aeaef1d6234720adc9b6"
     ]
   },
   {
@@ -31048,7 +31501,23 @@
     "dateModified": "2025-12-15 23:02:20",
     "forumTopicId": 6590,
     "hashes": [
-      "c0959b94e46f1811952055be7f59cba6"
+      "c0959b94e46f1811952055be7f59cba6",
+      "7dc1ec34f3f6056d98dc43911f0ec86d"
+    ]
+  },
+  {
+    "title": "The King of Fighters '98: Ultimate Match HERO",
+    "id": 38349,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/127978.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0166b843dd4b5392e280cb152bf8cfbc"
     ]
   },
   {
@@ -31064,7 +31533,9 @@
     "forumTopicId": 6591,
     "hashes": [
       "1653c67c602403333d94dd921737ce8e",
-      "31de2d3eeb556034f322aa06453cf0d1"
+      "31de2d3eeb556034f322aa06453cf0d1",
+      "ce8cb3682510eb0c69e42a0ec79ead69",
+      "83e8e94276f149abb0bccb76c0dfaa17"
     ]
   },
   {
@@ -31080,7 +31551,9 @@
     "forumTopicId": 6548,
     "hashes": [
       "69fa9fb02b9fe054c98d9dee8729ce92",
-      "eee9ad69cc7b25a4ce0f0392eaaf2f94"
+      "eee9ad69cc7b25a4ce0f0392eaaf2f94",
+      "c43aebb775015e8506ee04e2426612b7",
+      "45de8caa6d1cd5e74e4cd4554141088e"
     ]
   },
   {
@@ -31095,7 +31568,8 @@
     "dateModified": "2025-11-21 20:27:34",
     "forumTopicId": 6549,
     "hashes": [
-      "68c49e3c1c365e44323e50ea159a6e6f"
+      "68c49e3c1c365e44323e50ea159a6e6f",
+      "4d3d8e4693bcb2d1dd37b97d2f774026"
     ]
   },
   {
@@ -31110,7 +31584,23 @@
     "dateModified": "2025-09-04 05:29:36",
     "forumTopicId": 6550,
     "hashes": [
-      "bcdeb242322af6d883799bd46d874d62"
+      "bcdeb242322af6d883799bd46d874d62",
+      "41952bdfb937ab6737e66032718df656"
+    ]
+  },
+  {
+    "title": "The King of Fighters 2002: Unlimited Match",
+    "id": 49775,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/172448.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1298317a7a8b8f4f6ecee7a3448ced3f"
     ]
   },
   {
@@ -31127,7 +31617,9 @@
     "hashes": [
       "8ef8c30ea57b67e045d3ebf36e3cd380",
       "904f07b8b684e7914977b4f127b84f53",
-      "ccec478698513cd9bc8c7dd6d33d58d6"
+      "ccec478698513cd9bc8c7dd6d33d58d6",
+      "2e75138751cf8abe717820cf16deef96",
+      "2572f5868352269f02931bd0fa1ad578"
     ]
   },
   {
@@ -31188,7 +31680,8 @@
     "forumTopicId": 6863,
     "hashes": [
       "99f1459f643a1abb0fd8b1c2e806aaa8",
-      "a70d170934874ba157ef5d9ba73fe667"
+      "a70d170934874ba157ef5d9ba73fe667",
+      "83326cb05ebffb4eaf525ac21d3300d7"
     ]
   },
   {
@@ -31203,7 +31696,8 @@
     "dateModified": "2025-05-02 01:36:13",
     "forumTopicId": 6273,
     "hashes": [
-      "5c14f94978dfad8ffb95cd5b405abfd8"
+      "5c14f94978dfad8ffb95cd5b405abfd8",
+      "f029759005b58d9b56d580552d7dbc8f"
     ]
   },
   {
@@ -31307,12 +31801,12 @@
     "id": 22516,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/166296.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 16,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-10-11 23:24:33",
+    "forumTopicId": 37888,
     "hashes": [
       "c2d9a2f40369d00d479f573eaa305ce3"
     ]
@@ -31547,7 +32041,24 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "15ee8628e38b973f0eb9a9df7677429c"
+      "15ee8628e38b973f0eb9a9df7677429c",
+      "bc8c8f9ba6b5c108963f826004e74dc3"
+    ]
+  },
+  {
+    "title": "The Three Stooges in Brides is Brides",
+    "id": 38261,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "fe98187812b0e154bdde2e4aff9fe8da",
+      "82bf10a264423f24cd3cd70a28297eff"
     ]
   },
   {
@@ -31592,7 +32103,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "6b89753c86a69cd24be4860080730f52"
+      "6b89753c86a69cd24be4860080730f52",
+      "b222d8afcfd406e752161f3c5584a2fa"
     ]
   },
   {
@@ -31622,7 +32134,8 @@
     "dateModified": "2022-12-03 02:56:33",
     "forumTopicId": 12250,
     "hashes": [
-      "95bb32e6e94bd6d8e802fde53718ac18"
+      "95bb32e6e94bd6d8e802fde53718ac18",
+      "bf09497f68e12b27c65735977b5dc6cc"
     ]
   },
   {
@@ -31630,7 +32143,7 @@
     "id": 11813,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/016271.png",
+    "imageIcon": "/Images/133337.png",
     "numAchievements": 66,
     "numLeaderboards": 19,
     "points": 590,
@@ -31654,6 +32167,21 @@
     "forumTopicId": null,
     "hashes": [
       "8d276690959148119d69f037cea9906f"
+    ]
+  },
+  {
+    "title": "Thunder & Lightning 2",
+    "id": 15752,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d542dfa3c72f686d87d72627f39731b6"
     ]
   },
   {
@@ -31892,12 +32420,12 @@
     "id": 15004,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/100320.png",
+    "imageIcon": "/Images/158453.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 4,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-08-30 23:24:42",
+    "forumTopicId": 36910,
     "hashes": [
       "f22152afec12017f351f1cb7a6285863"
     ]
@@ -31907,7 +32435,7 @@
     "id": 20457,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/101717.png",
+    "imageIcon": "/Images/150089.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -32046,7 +32574,7 @@
     "imageIcon": "/Images/104969.png",
     "numAchievements": 75,
     "numLeaderboards": 2,
-    "points": 658,
+    "points": 683,
     "dateModified": "2025-11-07 20:12:09",
     "forumTopicId": 28499,
     "hashes": [
@@ -32161,7 +32689,9 @@
     "forumTopicId": 23862,
     "hashes": [
       "2aaf6f0e71b1a23582f46f9983272d33",
-      "4903736a3055e7537769e128c7ec5790"
+      "4903736a3055e7537769e128c7ec5790",
+      "13ba0bf83f7d48cc0690eb6aeece1442",
+      "8e592d18ef199cf4deeaa608c471e225"
     ]
   },
   {
@@ -32176,7 +32706,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "cda588c3271a7243fa87e4f624e614c7"
+      "cda588c3271a7243fa87e4f624e614c7",
+      "a75e4de388f3781a4d5348e9669b7421"
     ]
   },
   {
@@ -32309,12 +32840,12 @@
     "id": 30748,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/104485.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/165983.png",
+    "numAchievements": 26,
+    "numLeaderboards": 4,
+    "points": 205,
+    "dateModified": "2026-11-01 02:23:04",
+    "forumTopicId": 38156,
     "hashes": [
       "ccc1b6ff901b20b877d58b838d150eee"
     ]
@@ -32355,7 +32886,7 @@
     "id": 24400,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/157041.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -32528,11 +33059,11 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/095964.png",
-    "numAchievements": 0,
+    "numAchievements": 32,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 240,
+    "dateModified": "2026-04-29 20:06:19",
+    "forumTopicId": 35508,
     "hashes": [
       "c3593542999f3c2787d8d7aa3d8ca6bd"
     ]
@@ -32607,7 +33138,7 @@
     "id": 12243,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/152177.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -32699,11 +33230,11 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/113184.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2023-03-03 04:11:10",
-    "forumTopicId": 7454,
+    "numAchievements": 28,
+    "numLeaderboards": 4,
+    "points": 275,
+    "dateModified": "2026-03-23 00:16:36",
+    "forumTopicId": 34921,
     "hashes": [
       "0ba3c3d737c1d354ad291410ce4b9e2f"
     ]
@@ -33004,7 +33535,8 @@
     "dateModified": "2023-05-12 17:39:40",
     "forumTopicId": 20443,
     "hashes": [
-      "6f13e19b0d250d851595808b8215a755"
+      "6f13e19b0d250d851595808b8215a755",
+      "9992aa04a40eca020e1ac500cf840eab"
     ]
   },
   {
@@ -33043,7 +33575,7 @@
     "id": 11979,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/061639.png",
+    "imageIcon": "/Images/125908.png",
     "numAchievements": 52,
     "numLeaderboards": 3,
     "points": 465,
@@ -33213,12 +33745,12 @@
     "id": 12702,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/165221.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-10-21 17:30:36",
+    "forumTopicId": 37981,
     "hashes": [
       "8f8345836aa35154106ff3506993b323"
     ]
@@ -33243,12 +33775,12 @@
     "id": 13837,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/124022.png",
+    "numAchievements": 12,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 95,
+    "dateModified": "2026-02-04 01:22:12",
+    "forumTopicId": 34287,
     "hashes": [
       "a09fc2c8366b370ebd9a65f394ee140d"
     ]
@@ -33273,7 +33805,7 @@
     "id": 15093,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/151513.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -33686,7 +34218,8 @@
     "dateModified": "2023-09-07 17:14:02",
     "forumTopicId": 12818,
     "hashes": [
-      "333b300098a4e424071b500ce1cb4e05"
+      "333b300098a4e424071b500ce1cb4e05",
+      "8f427fb54a7f99c803f4b5982f113d01"
     ]
   },
   {
@@ -33694,7 +34227,7 @@
     "id": 12556,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/061704.png",
+    "imageIcon": "/Images/170093.png",
     "numAchievements": 31,
     "numLeaderboards": 2,
     "points": 310,
@@ -33732,12 +34265,12 @@
     "id": 15301,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/166401.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 3,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-10-16 02:20:16",
+    "forumTopicId": 37194,
     "hashes": [
       "2dfc2b3f7baf003fd2fdc7aaabe0d9c8"
     ]
@@ -33802,6 +34335,21 @@
     "forumTopicId": null,
     "hashes": [
       "e959064af2832b042b219352dfea0f61"
+    ]
+  },
+  {
+    "title": "Virtua Bowling",
+    "id": 43329,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "56fe6e7f1cb7ad05fd915ead7a71343a"
     ]
   },
   {
@@ -33891,7 +34439,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "5360821b77ffc0309f95ac24ec877cb0"
+      "5360821b77ffc0309f95ac24ec877cb0",
+      "bf9ada6f20726c9d3af5fad1d55ec784"
     ]
   },
   {
@@ -33960,7 +34509,7 @@
     "id": 29615,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/108241.png",
+    "imageIcon": "/Images/129487.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -34435,7 +34984,8 @@
     "dateModified": "2026-01-06 19:13:18",
     "forumTopicId": 6305,
     "hashes": [
-      "b7e62952de4c640b526a79338d631bd6"
+      "b7e62952de4c640b526a79338d631bd6",
+      "5d6cc66a74758e915a8fd48fd19e3216"
     ]
   },
   {
@@ -34594,7 +35144,7 @@
     "id": 11821,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/022036.png",
+    "imageIcon": "/Images/144957.png",
     "numAchievements": 55,
     "numLeaderboards": 0,
     "points": 480,
@@ -34818,7 +35368,8 @@
     "dateModified": "2020-08-27 22:21:16",
     "forumTopicId": 9669,
     "hashes": [
-      "c9a5750db3e5f76e917e153dc097e738"
+      "c9a5750db3e5f76e917e153dc097e738",
+      "f302023d88edf62a6a0b78945c5d3c75"
     ]
   },
   {
@@ -34902,6 +35453,21 @@
     ]
   },
   {
+    "title": "Wizard Fire",
+    "id": 11890,
+    "consoleId": 27,
+    "consoleName": "Arcade",
+    "imageIcon": "/Images/097863.png",
+    "numAchievements": 15,
+    "numLeaderboards": 1,
+    "points": 195,
+    "dateModified": "2024-09-05 08:28:46",
+    "forumTopicId": 26733,
+    "hashes": [
+      "844337b3335affd9a63e101b9e949694"
+    ]
+  },
+  {
     "title": "Wonder Boy",
     "id": 12560,
     "consoleId": 27,
@@ -34951,12 +35517,12 @@
     "id": 12568,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/033136.png",
+    "imageIcon": "/Images/173011.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 1,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-18 15:48:24",
+    "forumTopicId": 38450,
     "hashes": [
       "ba1ed250f48349449cfc54c78f0dfaeb"
     ]
@@ -35057,16 +35623,19 @@
     "id": 13823,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/168063.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38223,
     "hashes": [
       "85b76e0a36e69b60a0a7c483d497dfff",
       "d867413f6b90869e38eccc72a0b92fda",
-      "d93438a68e424bcfc3460d73a90bf95c"
+      "d93438a68e424bcfc3460d73a90bf95c",
+      "a9c9a4bef4ba93400013bb43bc8fa7f5",
+      "5b18325d3f1159e65e352f6b508263af",
+      "81fd3958a1465692d7e21610bc98d8a5"
     ]
   },
   {
@@ -35074,14 +35643,15 @@
     "id": 13824,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/168251.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38243,
     "hashes": [
-      "a98803cefc6d2d9e48cdf2fd827b3817"
+      "a98803cefc6d2d9e48cdf2fd827b3817",
+      "972f3e68d7dc755438ac2f3226e06552"
     ]
   },
   {
@@ -35096,7 +35666,8 @@
     "dateModified": "2022-04-07 05:52:58",
     "forumTopicId": 15946,
     "hashes": [
-      "dae39a7c687a24b581717789c0cd80ae"
+      "dae39a7c687a24b581717789c0cd80ae",
+      "794b2e19e1c74b1f6f3bae27ca8cae1f"
     ]
   },
   {
@@ -35111,7 +35682,8 @@
     "dateModified": "2021-06-15 19:04:06",
     "forumTopicId": 12158,
     "hashes": [
-      "35b43f65caf0f38daaa9af61658f8c92"
+      "35b43f65caf0f38daaa9af61658f8c92",
+      "421e3cadd7dfa12fdce3139bc85e6b65"
     ]
   },
   {
@@ -35150,10 +35722,10 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/119339.png",
-    "numAchievements": 0,
+    "numAchievements": 43,
     "numLeaderboards": 17,
-    "points": 0,
-    "dateModified": "2025-11-01 13:18:47",
+    "points": 426,
+    "dateModified": "2026-03-24 19:58:02",
     "forumTopicId": 32869,
     "hashes": [
       "d8c6bdd39d4b8d3f87305bfb636297cc"
@@ -35225,10 +35797,10 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/083321.png",
-    "numAchievements": 0,
+    "numAchievements": 25,
     "numLeaderboards": 8,
-    "points": 0,
-    "dateModified": "2026-01-30 01:10:22",
+    "points": 196,
+    "dateModified": "2026-05-01 02:26:57",
     "forumTopicId": 33692,
     "hashes": [
       "a0c67241c39b98ab377804383b3c28ec"
@@ -35243,7 +35815,7 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-11-26 19:55:19",
     "forumTopicId": 27648,
     "hashes": [
       "b910c45a9cde7ef9f3fa77b6e53227a1"
@@ -35301,15 +35873,13 @@
     "consoleId": 27,
     "consoleName": "Arcade",
     "imageIcon": "/Images/018913.png",
-    "numAchievements": 31,
+    "numAchievements": 30,
     "numLeaderboards": 1,
-    "points": 345,
+    "points": 295,
     "dateModified": "2024-05-12 05:01:16",
     "forumTopicId": 7398,
     "hashes": [
-      "663e35948366c5f5d39b27df6826231a",
-      "aa1ea007f07aa246732b3c633fc2ad3c",
-      "cae647ac23b8f5d74b7f2b0aca48506c"
+      "aa1ea007f07aa246732b3c633fc2ad3c"
     ]
   },
   {
@@ -35320,7 +35890,7 @@
     "imageIcon": "/Images/106810.png",
     "numAchievements": 55,
     "numLeaderboards": 0,
-    "points": 360,
+    "points": 365,
     "dateModified": "2025-04-26 22:46:06",
     "forumTopicId": 6440,
     "hashes": [
@@ -35336,7 +35906,7 @@
     "imageIcon": "/Images/106808.png",
     "numAchievements": 42,
     "numLeaderboards": 2,
-    "points": 347,
+    "points": 376,
     "dateModified": "2023-03-13 23:30:48",
     "forumTopicId": 6493,
     "hashes": [
@@ -35460,7 +36030,7 @@
     "id": 12585,
     "consoleId": 27,
     "consoleName": "Arcade",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129273.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -35545,7 +36115,8 @@
     "dateModified": "2024-07-07 12:16:28",
     "forumTopicId": 6445,
     "hashes": [
-      "ad7690ec619673225f1e0f7f265d5fa8"
+      "ad7690ec619673225f1e0f7f265d5fa8",
+      "2c4f35778c7226769f722d52fad20707"
     ]
   },
   {
@@ -35704,11 +36275,12 @@
     "dateModified": "2021-09-24 10:13:50",
     "forumTopicId": 13828,
     "hashes": [
-      "43ffb287cf1c80add8839e53593c8ccc"
+      "43ffb287cf1c80add8839e53593c8ccc",
+      "9ee5f6573973c8eea73d3de1c58bbfcc"
     ]
   },
   {
-    "title": "Zippy Bug | Noboranka",
+    "title": "Zippy Bug",
     "id": 30148,
     "consoleId": 27,
     "consoleName": "Arcade",
@@ -35789,10 +36361,10 @@
     "consoleName": "Arcade",
     "imageIcon": "/Images/096237.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 2,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-25 21:08:21",
+    "forumTopicId": 38219,
     "hashes": [
       "239907073d5b661839197914af2b0fef",
       "9c8dee5f12226d2fce2f70311bdf7f46",
@@ -35826,7 +36398,8 @@
     "dateModified": "2025-06-13 09:23:36",
     "forumTopicId": 24895,
     "hashes": [
-      "49b6a83d2f5a22f82fbd531a4a94af7b"
+      "49b6a83d2f5a22f82fbd531a4a94af7b",
+      "23d4a2fa513bf7de3b9daaa81346b639"
     ]
   },
   {

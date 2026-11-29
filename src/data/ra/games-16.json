@@ -4,14 +4,29 @@
     "id": 30483,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/111734.png",
+    "imageIcon": "/Images/153892.png",
+    "numAchievements": 10,
+    "numLeaderboards": 0,
+    "points": 10,
+    "dateModified": "2026-08-03 01:31:18",
+    "forumTopicId": 36966,
+    "hashes": [
+      "406cbeac696cb050e40e11269979d105"
+    ]
+  },
+  {
+    "title": "~Hack~ ~Demo~ Luigi's Cursed Fortune",
+    "id": 38779,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "406cbeac696cb050e40e11269979d105"
+      "b00540d191933acf9086ed2072bcec1b"
     ]
   },
   {
@@ -30,6 +45,21 @@
     ]
   },
   {
+    "title": "~Hack~ Battle for Bikini Bottom DELUXE",
+    "id": 44455,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/161813.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2026-11-21 06:27:32",
+    "forumTopicId": 37656,
+    "hashes": [
+      "d41b6903afb78b8921abe882119d0861"
+    ]
+  },
+  {
     "title": "~Hack~ BFBBMix",
     "id": 31937,
     "consoleId": 16,
@@ -41,22 +71,23 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "95b6bc1f76570367614d464e589093c8"
+      "573443c4d1a1f57e2c8dcb02f1fe7dac"
     ]
   },
   {
-    "title": "~Hack~ 🅱️ikmin 269 DX: Director's Cut",
+    "title": "~Hack~ Bikmin 269 DX: Director's Cut DEFINITIVE EDITION",
     "id": 30728,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/101163.png",
+    "imageIcon": "/Images/128043.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": 27723,
     "hashes": [
-      "6c5e87f26f9972d097eec7aeac2d98b0"
+      "6c5e87f26f9972d097eec7aeac2d98b0",
+      "58c2e6ccbdf2d40b08903a6fad8e792e"
     ]
   },
   {
@@ -97,11 +128,26 @@
     "imageIcon": "/Images/124647.png",
     "numAchievements": 13,
     "numLeaderboards": 26,
-    "points": 50,
+    "points": 75,
     "dateModified": "2026-02-21 00:51:41",
     "forumTopicId": 34564,
     "hashes": [
       "f4af71930f129e21f04f496a99d859cc"
+    ]
+  },
+  {
+    "title": "~Hack~ FNAFMIN",
+    "id": 38378,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "8993bcaf84fb1a291c1a3b87d3bc7fec"
     ]
   },
   {
@@ -124,6 +170,21 @@
     "id": 37997,
     "consoleId": 16,
     "consoleName": "GameCube",
+    "imageIcon": "/Images/158325.png",
+    "numAchievements": 73,
+    "numLeaderboards": 600,
+    "points": 478,
+    "dateModified": "2026-08-30 00:21:32",
+    "forumTopicId": 37341,
+    "hashes": [
+      "00e8cfb13af4dc36d767566df85037b4"
+    ]
+  },
+  {
+    "title": "~Hack~ Hide and Goal Seek: Playground",
+    "id": 39699,
+    "consoleId": 16,
+    "consoleName": "GameCube",
     "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
@@ -131,7 +192,22 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "00e8cfb13af4dc36d767566df85037b4"
+      "964fbf4deb0d98c704fcaba3332eda8a"
+    ]
+  },
+  {
+    "title": "~Hack~ Kaizo Monkey Ball - GDQ Edition",
+    "id": 39704,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "304dc2e39a87b00d2a75a73e4e1aed75"
     ]
   },
   {
@@ -181,6 +257,21 @@
     ]
   },
   {
+    "title": "~Hack~ Luigi's Mansion: Prepare to Cry",
+    "id": 38781,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/135796.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c943dd8ae220e0c4357e2663549dad65"
+    ]
+  },
+  {
     "title": "~Hack~ Luigi's Mansion: Sweet Home",
     "id": 28374,
     "consoleId": 16,
@@ -208,6 +299,21 @@
     "forumTopicId": null,
     "hashes": [
       "c4b5fa5e31a3f28f53a665aa82bc2f05"
+    ]
+  },
+  {
+    "title": "~Hack~ Luigi's Requiem",
+    "id": 38780,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "12a71c509f1ba0208940c4d2a68e90e0"
     ]
   },
   {
@@ -316,6 +422,21 @@
     ]
   },
   {
+    "title": "~Hack~ Monkey Ball ArKade",
+    "id": 39702,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/170559.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 38531,
+    "hashes": [
+      "c4cc89b7f41b1881915e195b2525c9ef"
+    ]
+  },
+  {
     "title": "~Hack~ Monkeyed Ball 2: Witty Subtitle",
     "id": 38013,
     "consoleId": 16,
@@ -346,6 +467,36 @@
     ]
   },
   {
+    "title": "~Hack~ NGUU 1+2+3",
+    "id": 39703,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "fcfc681f98775dd33ab681ee6e0fa757"
+    ]
+  },
+  {
+    "title": "~Hack~ No Long Levels!",
+    "id": 39701,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "42c2898ad072a0ba783e477de0511290"
+    ]
+  },
+  {
     "title": "~Hack~ Paper Mario: The Tower of Trials",
     "id": 31187,
     "consoleId": 16,
@@ -365,7 +516,7 @@
     "id": 37089,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/147952.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -398,7 +549,7 @@
     "imageIcon": "/Images/117406.png",
     "numAchievements": 19,
     "numLeaderboards": 0,
-    "points": 298,
+    "points": 296,
     "dateModified": "2025-09-28 16:38:26",
     "forumTopicId": 32159,
     "hashes": [
@@ -567,7 +718,7 @@
     "dateModified": "2026-01-29 20:10:14",
     "forumTopicId": 32166,
     "hashes": [
-      "f861d6f29be496e09a58af3e8e59d958"
+      "f48ad84a9f3915c4c40112a3bafebcc3"
     ]
   },
   {
@@ -695,7 +846,7 @@
     "id": 37143,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130917.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -736,7 +887,7 @@
     ]
   },
   {
-    "title": "~Hack~ Scooby-Doo: Night of 100 Frights Hardcore Nuzlocke",
+    "title": "~Hack~ Scooby-Doo! Night of 100 Frights Hardcore Nuzlocke",
     "id": 37033,
     "consoleId": 16,
     "consoleName": "GameCube",
@@ -863,13 +1014,13 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/105006.png",
-    "numAchievements": 0,
+    "numAchievements": 35,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 116,
+    "dateModified": "2026-08-05 03:25:41",
+    "forumTopicId": 36600,
     "hashes": [
-      "a32d8611aff27bdf1a46479c57d9e237"
+      "bbff7e32f4b4fce0ee271ab203db692c"
     ]
   },
   {
@@ -878,13 +1029,13 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/105051.png",
-    "numAchievements": 0,
+    "numAchievements": 134,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 600,
+    "dateModified": "2026-07-03 00:16:13",
+    "forumTopicId": 36484,
     "hashes": [
-      "c608f0471fef1c3070f28a58c8226a94"
+      "bb5f5499053021e4b33fa7caa7e8290b"
     ]
   },
   {
@@ -892,11 +1043,11 @@
     "id": 28380,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/089343.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/128932.png",
+    "numAchievements": 63,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2024-02-18 07:01:10",
+    "points": 421,
+    "dateModified": "2026-05-03 16:11:50",
     "forumTopicId": 25355,
     "hashes": [
       "fafa1254dada8f3192001c06b55d5712"
@@ -918,6 +1069,21 @@
     ]
   },
   {
+    "title": "~Hack~ Strawberry Lake",
+    "id": 41234,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/153096.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9b2a3c689fc56293af110c732e5969b5"
+    ]
+  },
+  {
     "title": "~Hack~ Super Doot Sunshine",
     "id": 31898,
     "consoleId": 16,
@@ -925,7 +1091,7 @@
     "imageIcon": "/Images/123632.png",
     "numAchievements": 345,
     "numLeaderboards": 70,
-    "points": 5960,
+    "points": 5500,
     "dateModified": "2026-01-31 13:51:10",
     "forumTopicId": 34166,
     "hashes": [
@@ -953,13 +1119,13 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/124575.png",
-    "numAchievements": 122,
+    "numAchievements": 128,
     "numLeaderboards": 17,
-    "points": 1120,
-    "dateModified": "2026-01-26 14:50:53",
+    "points": 1142,
+    "dateModified": "2026-06-13 15:52:43",
     "forumTopicId": 25756,
     "hashes": [
-      "1938af2aee854415255e3220fc366dd1"
+      "1f67d2e571bb72563950e30de9330dec"
     ]
   },
   {
@@ -1039,6 +1205,36 @@
     ]
   },
   {
+    "title": "~Hack~ Super Mario Sunshine Randomizer",
+    "id": 38415,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/156984.png",
+    "numAchievements": 44,
+    "numLeaderboards": 0,
+    "points": 348,
+    "dateModified": "2026-08-24 04:13:49",
+    "forumTopicId": 37133,
+    "hashes": [
+      "b538207a641cdcd941b224abdbeb642e"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball 349",
+    "id": 38660,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/130776.png",
+    "numAchievements": 20,
+    "numLeaderboards": 32,
+    "points": 161,
+    "dateModified": "2026-06-07 02:42:36",
+    "forumTopicId": 36189,
+    "hashes": [
+      "a158b9d5cf847df8554031fdc276412a"
+    ]
+  },
+  {
     "title": "~Hack~ Super Monkey Ball 3x3",
     "id": 38000,
     "consoleId": 16,
@@ -1058,19 +1254,34 @@
     "id": 38001,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/138020.png",
+    "numAchievements": 79,
+    "numLeaderboards": 200,
+    "points": 720,
+    "dateModified": "2026-08-29 03:15:48",
+    "forumTopicId": 36512,
     "hashes": [
       "c293ee37a703fa58aad009b7cd37dfc6"
     ]
   },
   {
-    "title": "~Hack~ Super Monkey Ball: Stardust",
-    "id": 37999,
+    "title": "~Hack~ Super Monkey Ball Gaiden",
+    "id": 38561,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/129501.png",
+    "numAchievements": 56,
+    "numLeaderboards": 421,
+    "points": 505,
+    "dateModified": "2026-06-02 05:20:32",
+    "forumTopicId": 35974,
+    "hashes": [
+      "1d10070b4d082c04f3daa7f4c35b6177"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball Invasion",
+    "id": 39700,
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/000001.png",
@@ -1080,7 +1291,185 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "c8395d89d782be7707f9bf03ba69f2ab"
+      "fbb6cfee8468a237e6f52820823557b8"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball Jr. Remake",
+    "id": 42494,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/160417.png",
+    "numAchievements": 45,
+    "numLeaderboards": 300,
+    "points": 385,
+    "dateModified": "2026-10-06 07:09:41",
+    "forumTopicId": 37342,
+    "hashes": [
+      "391597776dc7c9e55697591e290e2461"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball Playground",
+    "id": 43240,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "46d4f1d6b0b88ac3c44d096dbc53b032"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball Sakura",
+    "id": 43185,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": []
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball Touch & Roll Remake",
+    "id": 39706,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e853d9898892e61c44a9034c78851d1f"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball: Community Sampler",
+    "id": 43177,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3c56786053418bd1bfafb144fd767832"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball: Fright Night",
+    "id": 46143,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/167284.png",
+    "numAchievements": 25,
+    "numLeaderboards": 112,
+    "points": 157,
+    "dateModified": "2026-10-28 23:16:31",
+    "forumTopicId": 38120,
+    "hashes": [
+      "875d183f4838b2090198f0a04248fd94"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball: Launch!",
+    "id": 38661,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/142642.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d15fd346cdb2d3149cb1da32cfaf5123"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball: Level Jams Season 6",
+    "id": 43178,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "416a700465f11ccc0f0c7cb6989d76ec"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball: Rehash from the Past",
+    "id": 39705,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d9a9a8c0977d1483fbf97c73fa5f9862"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball: Stardust",
+    "id": 37999,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/171042.png",
+    "numAchievements": 80,
+    "numLeaderboards": 541,
+    "points": 1218,
+    "dateModified": "2026-11-21 19:57:47",
+    "forumTopicId": 37681,
+    "hashes": [
+      "de8630c452d26b78b4fc24edda4e8c67"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball: Stardust [Subset - Silent Supernova!]",
+    "id": 44714,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/171040.png",
+    "numAchievements": 10,
+    "numLeaderboards": 0,
+    "points": 1000,
+    "dateModified": "2026-11-19 07:13:01",
+    "forumTopicId": 37688,
+    "hashes": [
+      "6133019c3e50dba61ee2f295324ba272"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Monkey Ball: Stardust [Subset - Supernova!]",
+    "id": 44716,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/171078.png",
+    "numAchievements": 10,
+    "numLeaderboards": 0,
+    "points": 500,
+    "dateModified": "2026-11-19 06:58:00",
+    "forumTopicId": 37687,
+    "hashes": [
+      "b9e731f58999801b32ade707a9b8a732"
     ]
   },
   {
@@ -1089,18 +1478,48 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/115776.png",
-    "numAchievements": 0,
-    "numLeaderboards": 58,
-    "points": 0,
-    "dateModified": "2025-10-04 21:02:01",
-    "forumTopicId": 26492,
+    "numAchievements": 74,
+    "numLeaderboards": 65,
+    "points": 663,
+    "dateModified": "2026-06-05 16:44:38",
+    "forumTopicId": 36173,
     "hashes": [
       "786d44bbf718f843340246fb215a32b2"
     ]
   },
   {
+    "title": "~Hack~ Super Smash Bros. Melee: The Akaneia Build [Subset - Very Hard Runs]",
+    "id": 38727,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/132773.png",
+    "numAchievements": 21,
+    "numLeaderboards": 0,
+    "points": 1225,
+    "dateModified": "2026-06-16 19:45:07",
+    "forumTopicId": 36335,
+    "hashes": [
+      "fc5d0d3ca71efcd161c2203a1bebc0f2"
+    ]
+  },
+  {
     "title": "~Hack~ Super Sponge Ball",
     "id": 32111,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/136493.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2141e566b8c4d6eddeb2c0bbf3bc9a7a"
+    ]
+  },
+  {
+    "title": "~Hack~ The Decade Dash",
+    "id": 48397,
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/000001.png",
@@ -1110,7 +1529,7 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "2141e566b8c4d6eddeb2c0bbf3bc9a7a"
+      "0493a53015fc7bee26c4b1003562a6c2"
     ]
   },
   {
@@ -1144,16 +1563,31 @@
     ]
   },
   {
+    "title": "~Hack~ The Twilight Fair",
+    "id": 39690,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/160927.png",
+    "numAchievements": 61,
+    "numLeaderboards": 4,
+    "points": 326,
+    "dateModified": "2026-09-14 08:18:00",
+    "forumTopicId": 37397,
+    "hashes": [
+      "594ee9f77f7d8fa471662d9a0900abb7"
+    ]
+  },
+  {
     "title": "~Hack~ Valley of the Lost",
     "id": 32113,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/168673.png",
+    "numAchievements": 14,
+    "numLeaderboards": 1,
+    "points": 83,
+    "dateModified": "2026-11-01 16:21:26",
+    "forumTopicId": 38050,
     "hashes": [
       "bcfb52260da3270fa81e7b69099a8f5b"
     ]
@@ -1223,7 +1657,7 @@
     "id": 37881,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/169302.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1265,6 +1699,45 @@
     ]
   },
   {
+    "title": "~Z~ Deprecated Page 30475",
+    "id": 30475,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": []
+  },
+  {
+    "title": "~Z~ Deprecated Page 30705",
+    "id": 30705,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 27588,
+    "hashes": []
+  },
+  {
+    "title": "~Z~ Deprecated Page 31968",
+    "id": 31968,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 28858,
+    "hashes": []
+  },
+  {
     "title": "~Z~ Master Quest Notes",
     "id": 22901,
     "consoleId": 16,
@@ -1275,6 +1748,19 @@
     "points": 0,
     "dateModified": "2024-10-16 07:03:02",
     "forumTopicId": 28445,
+    "hashes": []
+  },
+  {
+    "title": "~Z~ No Hash 39508",
+    "id": 39508,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
     "hashes": []
   },
   {
@@ -1302,7 +1788,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "11e819767dd570389fde339a301ab23e"
+      "11e819767dd570389fde339a301ab23e",
+      "b11d269328e855119d94fc8facd59a64"
     ]
   },
   {
@@ -1357,7 +1844,7 @@
     "consoleName": "GameCube",
     "imageIcon": "/Images/089564.png",
     "numAchievements": 66,
-    "numLeaderboards": 61,
+    "numLeaderboards": 97,
     "points": 825,
     "dateModified": "2024-11-18 16:52:08",
     "forumTopicId": 25425,
@@ -1495,7 +1982,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38428,
     "hashes": [
       "42a41578919f8816eff5abb93e7245d0"
     ]
@@ -1523,7 +2010,7 @@
     "imageIcon": "/Images/089222.png",
     "numAchievements": 117,
     "numLeaderboards": 3,
-    "points": 975,
+    "points": 1025,
     "dateModified": "2025-12-05 02:56:12",
     "forumTopicId": 25382,
     "hashes": [
@@ -1561,7 +2048,7 @@
     ]
   },
   {
-    "title": "Aquaman: Battle of Atlantis",
+    "title": "Aquaman: Battle for Atlantis",
     "id": 25423,
     "consoleId": 16,
     "consoleName": "GameCube",
@@ -1807,7 +2294,7 @@
     "id": 25425,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/136653.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1822,7 +2309,7 @@
     "id": 30355,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/101568.png",
+    "imageIcon": "/Images/161829.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1917,7 +2404,7 @@
     "numAchievements": 34,
     "numLeaderboards": 0,
     "points": 293,
-    "dateModified": "2024-07-16 13:41:02",
+    "dateModified": "2026-04-05 21:23:47",
     "forumTopicId": 26943,
     "hashes": [
       "9071658ecc76f6fbaabc1c4b8a5f296c"
@@ -2054,7 +2541,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35213,
     "hashes": [
       "2c28e342b4b3305abbcdc1b96b6e5d56"
     ]
@@ -2131,7 +2618,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "68deb8c17fa6ee23f24cdad05c2d3fea"
+      "68deb8c17fa6ee23f24cdad05c2d3fea",
+      "dc36f08432502831975aed18266eb1db"
     ]
   },
   {
@@ -2245,7 +2733,7 @@
     "id": 9375,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/102016.png",
+    "imageIcon": "/Images/128492.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2659,7 +3147,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "a4a132a39d680ee8f489b5c1f0d72233"
+      "a4a132a39d680ee8f489b5c1f0d72233",
+      "7770f266fc5d476d3110df8bcc269153"
     ]
   },
   {
@@ -2697,7 +3186,7 @@
     "id": 30179,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/109942.png",
+    "imageIcon": "/Images/128401.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2732,7 +3221,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38087,
     "hashes": [
       "af5473c02de706d47a13fddd523b47e4"
     ]
@@ -2847,7 +3336,7 @@
     "id": 25435,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/094790.png",
+    "imageIcon": "/Images/131060.png",
     "numAchievements": 77,
     "numLeaderboards": 338,
     "points": 397,
@@ -3178,7 +3667,7 @@
     "id": 6238,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/075893.png",
+    "imageIcon": "/Images/129101.png",
     "numAchievements": 56,
     "numLeaderboards": 36,
     "points": 565,
@@ -3238,7 +3727,7 @@
     "id": 28606,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130082.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3246,21 +3735,6 @@
     "forumTopicId": null,
     "hashes": [
       "e11637b3805d206fcc419c66411415b2"
-    ]
-  },
-  {
-    "title": "Donkey Konga 2 (Japan) | Donkey Konga 2 - Hit Song Parade",
-    "id": 25496,
-    "consoleId": 16,
-    "consoleName": "GameCube",
-    "imageIcon": "/Images/100480.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": 27519,
-    "hashes": [
-      "a0b2ec44b49d9bc3537517c59cd9f724"
     ]
   },
   {
@@ -3279,11 +3753,26 @@
     ]
   },
   {
+    "title": "Donkey Konga 2: Hit Song Parade",
+    "id": 25496,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/130786.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 27519,
+    "hashes": [
+      "a0b2ec44b49d9bc3537517c59cd9f724"
+    ]
+  },
+  {
     "title": "Donkey Konga 3: Tabehoudai! Haru Mogitate 50-kyoku",
     "id": 25497,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/100860.png",
+    "imageIcon": "/Images/130787.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3294,31 +3783,16 @@
     ]
   },
   {
-    "title": "Donkey Konga 3: Tabehoudai! Haru Mogitate 50-kyoku [Subset - Multi]",
-    "id": 31968,
-    "consoleId": 16,
-    "consoleName": "GameCube",
-    "imageIcon": "/Images/105075.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": 28858,
-    "hashes": [
-      "645297359a912ef9309e2bb29225d83d"
-    ]
-  },
-  {
     "title": "Dora the Explorer: Journey to the Purple Planet",
     "id": 30173,
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/101825.png",
-    "numAchievements": 0,
+    "numAchievements": 33,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 100,
+    "dateModified": "2026-05-12 01:26:14",
+    "forumTopicId": 35222,
     "hashes": [
       "ba6bda2c0d65164e0d832c0ef577edd1"
     ]
@@ -3328,12 +3802,12 @@
     "id": 30267,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/130192.png",
+    "numAchievements": 25,
+    "numLeaderboards": 11,
+    "points": 235,
+    "dateModified": "2026-06-08 22:23:32",
+    "forumTopicId": 36153,
     "hashes": [
       "a6841cfd67dec9de349e0bfdb211f888"
     ]
@@ -3346,7 +3820,7 @@
     "imageIcon": "/Images/099101.png",
     "numAchievements": 35,
     "numLeaderboards": 6,
-    "points": 165,
+    "points": 238,
     "dateModified": "2024-08-02 21:50:58",
     "forumTopicId": 27042,
     "hashes": [
@@ -3355,11 +3829,11 @@
     ]
   },
   {
-    "title": "Doubutsu no Mori e+ | Animal Forest e+",
+    "title": "Doubutsu no Mori e+",
     "id": 30710,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128076.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3495,13 +3969,13 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/100871.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 41,
+    "numLeaderboards": 6,
+    "points": 365,
+    "dateModified": "2026-10-27 07:55:06",
+    "forumTopicId": 37947,
     "hashes": [
-      "59615f029a41a63b7225c1e6e77a541e"
+      "18268c9d701d90a715543f5dca70747d"
     ]
   },
   {
@@ -3599,7 +4073,7 @@
     "id": 30343,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171082.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3810,7 +4284,7 @@
     "id": 30198,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/137930.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3825,7 +4299,7 @@
     "id": 30200,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/143365.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3840,7 +4314,7 @@
     "id": 30201,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/144250.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3855,7 +4329,7 @@
     "id": 30202,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/142937.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3900,7 +4374,7 @@
     "id": 30358,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/140594.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3931,10 +4405,10 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/089284.png",
-    "numAchievements": 138,
+    "numAchievements": 135,
     "numLeaderboards": 1,
-    "points": 1030,
-    "dateModified": "2024-09-16 20:30:15",
+    "points": 945,
+    "dateModified": "2026-08-19 11:08:14",
     "forumTopicId": 25297,
     "hashes": [
       "d0f0868bf8bf546126cf74b5a4e92a94"
@@ -3977,7 +4451,7 @@
     "consoleName": "GameCube",
     "imageIcon": "/Images/100739.png",
     "numAchievements": 0,
-    "numLeaderboards": 36,
+    "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": 28497,
@@ -4020,7 +4494,7 @@
     "id": 30453,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/100335.png",
+    "imageIcon": "/Images/126741.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4220,7 +4694,7 @@
     "numAchievements": 0,
     "numLeaderboards": 13,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-11-04 04:14:54",
     "forumTopicId": 27771,
     "hashes": [
       "dc6fea37aee05a444203a513f3f2e42f",
@@ -4491,10 +4965,10 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/117628.png",
-    "numAchievements": 0,
+    "numAchievements": 61,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 561,
+    "dateModified": "2026-10-18 05:18:28",
     "forumTopicId": 32237,
     "hashes": [
       "43dbf63cd3bc99fbef985a9fec646726"
@@ -4782,9 +5256,10 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37369,
     "hashes": [
-      "8607c69784bfe4de38ff317e3d1d1bd3"
+      "8607c69784bfe4de38ff317e3d1d1bd3",
+      "1f43762e2099edde85dece065f7f0213"
     ]
   },
   {
@@ -4792,14 +5267,29 @@
     "id": 2731,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/088928.png",
-    "numAchievements": 53,
+    "imageIcon": "/Images/169957.png",
+    "numAchievements": 47,
     "numLeaderboards": 68,
-    "points": 845,
+    "points": 570,
     "dateModified": "2024-11-15 14:05:43",
     "forumTopicId": 25299,
     "hashes": [
       "4c846a5d25c5e90be07b4b88a6cf123d"
+    ]
+  },
+  {
+    "title": "Ikaruga [Subset - Shmup Master]",
+    "id": 48651,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/169958.png",
+    "numAchievements": 6,
+    "numLeaderboards": 0,
+    "points": 325,
+    "dateModified": "2024-09-25 12:15:42",
+    "forumTopicId": 38391,
+    "hashes": [
+      "0972a71628bf805761e404801991e36c"
     ]
   },
   {
@@ -5017,7 +5507,7 @@
     "id": 30362,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128673.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5032,7 +5522,7 @@
     "id": 30276,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128636.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5079,9 +5569,9 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/117530.png",
-    "numAchievements": 203,
+    "numAchievements": 202,
     "numLeaderboards": 618,
-    "points": 1086,
+    "points": 1081,
     "dateModified": "2025-08-30 02:11:25",
     "forumTopicId": 10850,
     "hashes": [
@@ -5139,7 +5629,7 @@
     "id": 31181,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/104135.png",
+    "imageIcon": "/Images/133222.png",
     "numAchievements": 37,
     "numLeaderboards": 16,
     "points": 275,
@@ -5148,21 +5638,6 @@
     "hashes": [
       "e4fdd2d6463fe5bd262f0a9237ef3190",
       "58a1cee29f7dc4b9b9a75ee6613fb6d5"
-    ]
-  },
-  {
-    "title": "Konjiki no Gash Bell!! Yuujou Tag Battle: Full Power",
-    "id": 30475,
-    "consoleId": 16,
-    "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "fed333e3406e9ef9e6922b8870eb39b0"
     ]
   },
   {
@@ -5217,7 +5692,7 @@
     "id": 25427,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/152607.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5288,21 +5763,6 @@
     ]
   },
   {
-    "title": "LEGO Star Wars II: The Original Trilogy [Subset - Bonus]",
-    "id": 30705,
-    "consoleId": 16,
-    "consoleName": "GameCube",
-    "imageIcon": "/Images/100760.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2025-07-15 20:50:37",
-    "forumTopicId": 27588,
-    "hashes": [
-      "34a68dbb4705133d20e7f77a1b8e1c71"
-    ]
-  },
-  {
     "title": "LEGO Star Wars: The Video Game",
     "id": 3353,
     "consoleId": 16,
@@ -5310,7 +5770,7 @@
     "imageIcon": "/Images/087587.png",
     "numAchievements": 44,
     "numLeaderboards": 0,
-    "points": 262,
+    "points": 252,
     "dateModified": "2025-01-11 15:33:43",
     "forumTopicId": 25302,
     "hashes": [
@@ -5399,7 +5859,7 @@
     "consoleName": "GameCube",
     "imageIcon": "/Images/113364.png",
     "numAchievements": 49,
-    "numLeaderboards": 4,
+    "numLeaderboards": 6,
     "points": 444,
     "dateModified": "2025-04-22 10:38:22",
     "forumTopicId": 25312,
@@ -5436,7 +5896,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37475,
     "hashes": [
       "da4799d2b30cf7463a0386b8bd057e82"
     ]
@@ -5476,7 +5936,7 @@
     "id": 30331,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/159328.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5528,7 +5988,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "f04603cf51f63b073f88cff47e726ef7"
+      "f04603cf51f63b073f88cff47e726ef7",
+      "2e6ca98c8c397c9e11ef1a03e6914d2c"
     ]
   },
   {
@@ -5613,7 +6074,7 @@
     "consoleName": "GameCube",
     "imageIcon": "/Images/091536.png",
     "numAchievements": 65,
-    "numLeaderboards": 37,
+    "numLeaderboards": 38,
     "points": 1073,
     "dateModified": "2026-01-25 00:41:48",
     "forumTopicId": 25289,
@@ -5627,10 +6088,10 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/121716.png",
-    "numAchievements": 0,
+    "numAchievements": 32,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 1600,
+    "dateModified": "2026-04-20 07:50:59",
     "forumTopicId": 33587,
     "hashes": [
       "79c56661182bfb1115627a74daebb7c2"
@@ -5642,9 +6103,9 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/081241.png",
-    "numAchievements": 58,
+    "numAchievements": 57,
     "numLeaderboards": 15,
-    "points": 651,
+    "points": 641,
     "dateModified": "2025-04-06 14:46:24",
     "forumTopicId": 25305,
     "hashes": [
@@ -5704,7 +6165,7 @@
     "imageIcon": "/Images/111795.png",
     "numAchievements": 139,
     "numLeaderboards": 12,
-    "points": 789,
+    "points": 769,
     "dateModified": "2026-02-09 19:40:18",
     "forumTopicId": 25291,
     "hashes": [
@@ -5916,9 +6377,9 @@
     "consoleName": "GameCube",
     "imageIcon": "/Images/073624.png",
     "numAchievements": 0,
-    "numLeaderboards": 4,
+    "numLeaderboards": 9,
     "points": 0,
-    "dateModified": "2026-01-06 02:46:18",
+    "dateModified": "2026-10-22 02:54:22",
     "forumTopicId": 26755,
     "hashes": [
       "ca4415fd4896529b75b5a6b7ebc33a42"
@@ -5947,7 +6408,7 @@
     "imageIcon": "/Images/089033.png",
     "numAchievements": 407,
     "numLeaderboards": 0,
-    "points": 4209,
+    "points": 4234,
     "dateModified": "2026-01-24 01:33:00",
     "forumTopicId": 25276,
     "hashes": [
@@ -6008,7 +6469,7 @@
     "numAchievements": 123,
     "numLeaderboards": 0,
     "points": 1200,
-    "dateModified": "2025-12-22 22:05:42",
+    "dateModified": "2026-03-24 02:39:45",
     "forumTopicId": 25287,
     "hashes": [
       "9dfcc50213847a97b66134059e88f12b",
@@ -6029,7 +6490,8 @@
     "dateModified": "2024-10-06 16:47:07",
     "forumTopicId": 27068,
     "hashes": [
-      "deb0e3199d6c3dc9354599b8023385bd"
+      "deb0e3199d6c3dc9354599b8023385bd",
+      "13cfde432ba34f715b842533cad83b0c"
     ]
   },
   {
@@ -6193,7 +6655,7 @@
     "id": 30389,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130742.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6313,11 +6775,11 @@
     "id": 30195,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/114273.png",
+    "imageIcon": "/Images/145256.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 9,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-11-11 06:42:13",
     "forumTopicId": 27318,
     "hashes": [
       "5307de287b94db337e223e843f28b252"
@@ -6377,7 +6839,7 @@
     "numAchievements": 79,
     "numLeaderboards": 30,
     "points": 569,
-    "dateModified": "2026-01-11 07:33:28",
+    "dateModified": "2026-04-14 06:42:48",
     "forumTopicId": 31569,
     "hashes": [
       "1db71ce557c78865a750b1287eb56735"
@@ -6508,7 +6970,7 @@
     "id": 25456,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/088925.png",
+    "imageIcon": "/Images/126740.png",
     "numAchievements": 26,
     "numLeaderboards": 21,
     "points": 224,
@@ -6523,7 +6985,7 @@
     "id": 25457,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/089044.png",
+    "imageIcon": "/Images/163024.png",
     "numAchievements": 77,
     "numLeaderboards": 48,
     "points": 470,
@@ -6538,7 +7000,7 @@
     "id": 30329,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/101802.png",
+    "imageIcon": "/Images/147959.png",
     "numAchievements": 93,
     "numLeaderboards": 116,
     "points": 490,
@@ -6719,12 +7181,12 @@
     "id": 30315,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/167645.png",
+    "numAchievements": 69,
+    "numLeaderboards": 9,
+    "points": 538,
+    "dateModified": "2026-10-27 03:22:13",
+    "forumTopicId": 37292,
     "hashes": [
       "4bc25bfc8b6e80858170e9fee09a391f"
     ]
@@ -6734,12 +7196,12 @@
     "id": 7074,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/126646.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35253,
     "hashes": [
       "6ea77a8e5ce7b61bb8d1b81563ee0e10"
     ]
@@ -7189,7 +7651,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35214,
     "hashes": [
       "12261f53876c54b557bd33c2ea5a71e9"
     ]
@@ -7274,7 +7736,7 @@
     "id": 30214,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171492.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -7364,7 +7826,7 @@
     "id": 25417,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/121378.png",
+    "imageIcon": "/Images/127399.png",
     "numAchievements": 43,
     "numLeaderboards": 22,
     "points": 333,
@@ -7439,14 +7901,29 @@
     "id": 30251,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/110490.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/170372.png",
+    "numAchievements": 71,
+    "numLeaderboards": 35,
+    "points": 662,
+    "dateModified": "2026-11-15 18:01:14",
+    "forumTopicId": 38363,
     "hashes": [
       "f647a91c528c919810a2190db414f42c"
+    ]
+  },
+  {
+    "title": "Pac-Man World Rally [Subset - Multiplayer]",
+    "id": 48652,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/169951.png",
+    "numAchievements": 40,
+    "numLeaderboards": 0,
+    "points": 398,
+    "dateModified": "2026-11-17 06:35:40",
+    "forumTopicId": 38392,
+    "hashes": [
+      "1bc1790ba97b9929e7458dc2e46cad82"
     ]
   },
   {
@@ -7464,6 +7941,19 @@
       "495bfe28a1ec59d11d2cc849287549cd",
       "294b181f9f75bd2a90c5d7109a16662e"
     ]
+  },
+  {
+    "title": "Paper Mario: The Thousand-Year Door [Subset - Pre-Hooktail Pit of 100 Trials]",
+    "id": 45073,
+    "consoleId": 16,
+    "consoleName": "GameCube",
+    "imageIcon": "/Images/165159.png",
+    "numAchievements": 10,
+    "numLeaderboards": 2,
+    "points": 193,
+    "dateModified": "2026-10-13 00:23:27",
+    "forumTopicId": 37863,
+    "hashes": []
   },
   {
     "title": "Peter Jackson's King Kong: The Official Game of the Movie",
@@ -7530,7 +8020,7 @@
     "id": 25463,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/088813.png",
+    "imageIcon": "/Images/166920.png",
     "numAchievements": 32,
     "numLeaderboards": 0,
     "points": 217,
@@ -7548,7 +8038,7 @@
     "imageIcon": "/Images/097988.png",
     "numAchievements": 44,
     "numLeaderboards": 5,
-    "points": 419,
+    "points": 444,
     "dateModified": "2025-08-30 02:14:30",
     "forumTopicId": 25363,
     "hashes": [
@@ -7594,7 +8084,7 @@
     "imageIcon": "/Images/110402.png",
     "numAchievements": 113,
     "numLeaderboards": 32,
-    "points": 760,
+    "points": 765,
     "dateModified": "2026-03-01 02:42:12",
     "forumTopicId": 25278,
     "hashes": [
@@ -7771,7 +8261,7 @@
     "id": 30554,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171384.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -7968,7 +8458,7 @@
     "consoleName": "GameCube",
     "imageIcon": "/Images/067120.png",
     "numAchievements": 76,
-    "numLeaderboards": 3,
+    "numLeaderboards": 2,
     "points": 683,
     "dateModified": "2026-03-13 04:40:35",
     "forumTopicId": 29977,
@@ -8394,7 +8884,7 @@
     "id": 30363,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128677.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8621,7 +9111,7 @@
     "id": 15543,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/089482.png",
+    "imageIcon": "/Images/139002.png",
     "numAchievements": 180,
     "numLeaderboards": 0,
     "points": 1000,
@@ -8637,12 +9127,12 @@
     "id": 30565,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/159168.png",
+    "numAchievements": 31,
+    "numLeaderboards": 21,
+    "points": 111,
+    "dateModified": "2026-09-03 03:38:23",
+    "forumTopicId": 37394,
     "hashes": [
       "c30e6bfe55b9296271b9be1e2fe8547a"
     ]
@@ -8689,7 +9179,8 @@
     "dateModified": "2025-12-30 08:14:26",
     "forumTopicId": 25333,
     "hashes": [
-      "90f666f636fff92b2e609462edbb29b5"
+      "90f666f636fff92b2e609462edbb29b5",
+      "55e20f571c0771939badfde5a5760786"
     ]
   },
   {
@@ -8926,8 +9417,8 @@
     "consoleName": "GameCube",
     "imageIcon": "/Images/096388.png",
     "numAchievements": 61,
-    "numLeaderboards": 0,
-    "points": 371,
+    "numLeaderboards": 8,
+    "points": 370,
     "dateModified": "2025-10-07 06:33:22",
     "forumTopicId": 26452,
     "hashes": [
@@ -8940,10 +9431,10 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/105038.png",
-    "numAchievements": 0,
+    "numAchievements": 175,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2026-03-17 10:51:32",
+    "points": 1305,
+    "dateModified": "2026-10-27 02:22:58",
     "forumTopicId": 27958,
     "hashes": []
   },
@@ -9058,10 +9549,10 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/105947.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2025-01-21 23:55:11",
+    "numAchievements": 160,
+    "numLeaderboards": 35,
+    "points": 912,
+    "dateModified": "2026-06-13 00:11:46",
     "forumTopicId": 27385,
     "hashes": [
       "80ca1596e351c2b142f5a18183b27ac2",
@@ -9094,7 +9585,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 36141,
     "hashes": [
       "c8cc99ccdb4b27ec7850824cba07a7ec",
       "32b5b060dd9767c8f72fbea6ad552c11"
@@ -9124,7 +9615,7 @@
     "numAchievements": 58,
     "numLeaderboards": 33,
     "points": 729,
-    "dateModified": "2025-11-01 16:10:21",
+    "dateModified": "2026-03-26 02:47:30",
     "forumTopicId": 25599,
     "hashes": [
       "4e50ec9b91906f1b25d611b2b64e31d8"
@@ -9195,7 +9686,7 @@
     "id": 24163,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/088361.png",
+    "imageIcon": "/Images/153891.png",
     "numAchievements": 52,
     "numLeaderboards": 0,
     "points": 420,
@@ -9285,7 +9776,7 @@
     "id": 25476,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/089007.png",
+    "imageIcon": "/Images/129626.png",
     "numAchievements": 40,
     "numLeaderboards": 0,
     "points": 555,
@@ -9302,7 +9793,7 @@
     "consoleName": "GameCube",
     "imageIcon": "/Images/081263.png",
     "numAchievements": 148,
-    "numLeaderboards": 72,
+    "numLeaderboards": 73,
     "points": 1230,
     "dateModified": "2026-01-27 14:09:23",
     "forumTopicId": 25282,
@@ -9327,7 +9818,7 @@
     "imageIcon": "/Images/089953.png",
     "numAchievements": 75,
     "numLeaderboards": 0,
-    "points": 1325,
+    "points": 1235,
     "dateModified": "2026-01-24 23:05:39",
     "forumTopicId": 25482,
     "hashes": [
@@ -9488,7 +9979,7 @@
     "id": 37915,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/123202.png",
+    "imageIcon": "/Images/172888.png",
     "numAchievements": 89,
     "numLeaderboards": 8,
     "points": 1015,
@@ -9506,7 +9997,7 @@
     "imageIcon": "/Images/121182.png",
     "numAchievements": 79,
     "numLeaderboards": 2,
-    "points": 4935,
+    "points": 4880,
     "dateModified": "2025-12-28 00:48:19",
     "forumTopicId": 33410,
     "hashes": [
@@ -9837,7 +10328,7 @@
     "id": 30207,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/113480.png",
+    "imageIcon": "/Images/128344.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10052,9 +10543,9 @@
     "consoleName": "GameCube",
     "imageIcon": "/Images/103269.png",
     "numAchievements": 391,
-    "numLeaderboards": 27,
+    "numLeaderboards": 28,
     "points": 2537,
-    "dateModified": "2026-01-15 21:58:13",
+    "dateModified": "2026-04-10 02:41:30",
     "forumTopicId": 28386,
     "hashes": [
       "bc79775029222f94c91a92da970431f4"
@@ -10084,7 +10575,7 @@
     "numAchievements": 128,
     "numLeaderboards": 0,
     "points": 978,
-    "dateModified": "2026-01-13 22:35:35",
+    "dateModified": "2026-04-01 00:36:10",
     "forumTopicId": 6315,
     "hashes": [
       "29d3c366bf3143b251986e99a0964cdb"
@@ -10215,18 +10706,19 @@
     ]
   },
   {
-    "title": "The Powerpuff Girls: Relish Rampage: Pickled Edition",
+    "title": "The Powerpuff Girls: Relish Rampage - Pickled Edition",
     "id": 30247,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/123914.png",
+    "imageIcon": "/Images/147347.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": 34231,
     "hashes": [
-      "26696771fd4452fc65127595aa82957e"
+      "26696771fd4452fc65127595aa82957e",
+      "7dbcaa518f50e2d437710acaa3b25e8b"
     ]
   },
   {
@@ -10234,7 +10726,7 @@
     "id": 30561,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/157686.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10252,7 +10744,7 @@
     "imageIcon": "/Images/086944.png",
     "numAchievements": 80,
     "numLeaderboards": 10,
-    "points": 704,
+    "points": 724,
     "dateModified": "2025-02-20 02:01:39",
     "forumTopicId": 25340,
     "hashes": [
@@ -10294,7 +10786,7 @@
     "id": 30365,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/164537.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10309,7 +10801,7 @@
     "id": 30366,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/164764.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10324,12 +10816,12 @@
     "id": 30364,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128056.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35555,
     "hashes": [
       "ac34aca66f02587e5c7ef0bb48e7603e"
     ]
@@ -10389,7 +10881,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38284,
     "hashes": [
       "18364be0c18d5cc4ed9e8b23c74688db"
     ]
@@ -10465,7 +10957,7 @@
     "numAchievements": 222,
     "numLeaderboards": 30,
     "points": 1723,
-    "dateModified": "2026-03-12 04:30:57",
+    "dateModified": "2026-04-07 07:01:44",
     "forumTopicId": 30983,
     "hashes": [
       "02292c9cf33f509091faea1dc1043947"
@@ -10491,7 +10983,7 @@
     "id": 30443,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/115415.png",
+    "imageIcon": "/Images/127859.png",
     "numAchievements": 92,
     "numLeaderboards": 32,
     "points": 715,
@@ -10689,7 +11181,7 @@
     "id": 6890,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/126127.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10704,12 +11196,12 @@
     "id": 3775,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/100545.png",
+    "imageIcon": "/Images/169397.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 12,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-11 23:34:54",
+    "forumTopicId": 35251,
     "hashes": [
       "a36caf338ded22c978cef4228e5d4697"
     ]
@@ -10784,7 +11276,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37939,
     "hashes": [
       "1ef63fd6cab72f9a47835828d576d693"
     ]
@@ -10884,14 +11376,15 @@
     "id": 7042,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/108597.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/158914.png",
+    "numAchievements": 67,
+    "numLeaderboards": 9,
+    "points": 406,
+    "dateModified": "2026-09-03 18:44:30",
+    "forumTopicId": 37174,
     "hashes": [
-      "a3a0e5c27f2fb916c6bc6865f49522cb"
+      "a3a0e5c27f2fb916c6bc6865f49522cb",
+      "5cfd78bf4dca7e4efb7f48cde09784e1"
     ]
   },
   {
@@ -10929,7 +11422,7 @@
     "id": 30197,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/146590.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10975,7 +11468,7 @@
     "id": 25486,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/092553.png",
+    "imageIcon": "/Images/127499.png",
     "numAchievements": 40,
     "numLeaderboards": 75,
     "points": 493,
@@ -11020,7 +11513,7 @@
     "id": 30312,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/149232.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11261,7 +11754,7 @@
     "id": 25501,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/165878.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11416,7 +11909,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35242,
     "hashes": [
       "79df6d53ef926081ba058d9842a3e5c4"
     ]
@@ -11431,7 +11924,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35243,
     "hashes": [
       "ecf7c8262e61cd864792c8b7ebf20f07"
     ]
@@ -11535,10 +12028,11 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-10-07 05:10:50",
     "forumTopicId": 25479,
     "hashes": [
-      "11df6c3a96c07766e7126c7b76002a72"
+      "11df6c3a96c07766e7126c7b76002a72",
+      "d5056336de9887d556bb6a916a18a0e9"
     ]
   },
   {
@@ -11561,7 +12055,7 @@
     "id": 30280,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/103008.png",
+    "imageIcon": "/Images/133261.png",
     "numAchievements": 48,
     "numLeaderboards": 14,
     "points": 453,
@@ -11576,7 +12070,7 @@
     "id": 30281,
     "consoleId": 16,
     "consoleName": "GameCube",
-    "imageIcon": "/Images/103216.png",
+    "imageIcon": "/Images/132548.png",
     "numAchievements": 53,
     "numLeaderboards": 25,
     "points": 416,
@@ -11623,10 +12117,10 @@
     "consoleId": 16,
     "consoleName": "GameCube",
     "imageIcon": "/Images/118833.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 135,
+    "numLeaderboards": 36,
+    "points": 679,
+    "dateModified": "2026-06-07 02:57:16",
     "forumTopicId": 32611,
     "hashes": [
       "57f99a3501f472248926d7715153fead"

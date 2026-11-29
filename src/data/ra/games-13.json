@@ -603,6 +603,21 @@
     ]
   },
   {
+    "title": "~Prototype~ Geoduel",
+    "id": 38704,
+    "consoleId": 13,
+    "consoleName": "Atari Lynx",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "aa9ce261ce613992699436f5ca800b2c"
+    ]
+  },
+  {
     "title": "~Prototype~ Marlboro Go!",
     "id": 11492,
     "consoleId": 13,
@@ -615,6 +630,71 @@
     "forumTopicId": 8856,
     "hashes": [
       "194a3eeb876d2b74cc480f4d337d79b3"
+    ]
+  },
+  {
+    "title": "~Prototype~ Net Runner",
+    "id": 38706,
+    "consoleId": 13,
+    "consoleName": "Atari Lynx",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "cdc7fc543554da7d2316bb43fa60976c"
+    ]
+  },
+  {
+    "title": "~Prototype~ Road Riot 4WD",
+    "id": 38707,
+    "consoleId": 13,
+    "consoleName": "Atari Lynx",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9222e42a160924dee0c87a67fdbc48d0",
+      "8e0680d9d484749297bd7f4cfd5b7354",
+      "702e4d515d9f33698407b118c4cd373f",
+      "e552d21050114ec3f441474e8fded89c"
+    ]
+  },
+  {
+    "title": "~Prototype~ The Guardians: Storm Over Doria",
+    "id": 38705,
+    "consoleId": 13,
+    "consoleName": "Atari Lynx",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "69b58d4482c69b4658d443f00975dae4",
+      "6419bd35b15bc190bf55de3025300422"
+    ]
+  },
+  {
+    "title": "~Prototype~ Vindicators",
+    "id": 38708,
+    "consoleId": 13,
+    "consoleName": "Atari Lynx",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7acf2074659b1b5717411e81e6c1a281",
+      "d71161cc99d25d330de2bdecb364a7ce"
     ]
   },
   {
@@ -645,6 +725,21 @@
     "forumTopicId": null,
     "hashes": [
       "fe5f8038a448b0d8aa82333e49e87f9c"
+    ]
+  },
+  {
+    "title": "~Unlicensed~ Zaku",
+    "id": 38709,
+    "consoleId": 13,
+    "consoleName": "Atari Lynx",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6b9d6872961b22de6b1b0cced65d8e3f"
     ]
   },
   {
@@ -1310,12 +1405,12 @@
     "id": 10600,
     "consoleId": 13,
     "consoleName": "Atari Lynx",
-    "imageIcon": "/Images/092111.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/127339.png",
+    "numAchievements": 22,
+    "numLeaderboards": 2,
+    "points": 413,
+    "dateModified": "2026-04-16 03:59:11",
+    "forumTopicId": 34906,
     "hashes": [
       "0a14754b351b4f11a1359e252b8eb992"
     ]
@@ -1351,7 +1446,7 @@
     ]
   },
   {
-    "title": "Pit Fighter",
+    "title": "Pit-Fighter",
     "id": 11489,
     "consoleId": 13,
     "consoleName": "Atari Lynx",
@@ -1431,9 +1526,9 @@
     "consoleId": 13,
     "consoleName": "Atari Lynx",
     "imageIcon": "/Images/091347.png",
-    "numAchievements": 16,
+    "numAchievements": 12,
     "numLeaderboards": 2,
-    "points": 230,
+    "points": 80,
     "dateModified": "2025-01-24 22:52:44",
     "forumTopicId": 29482,
     "hashes": [
@@ -1674,7 +1769,7 @@
     "numAchievements": 24,
     "numLeaderboards": 1,
     "points": 250,
-    "dateModified": "2023-06-27 02:26:26",
+    "dateModified": "2026-02-04 21:33:12",
     "forumTopicId": 17097,
     "hashes": [
       "ec46311f47276e20cc43228c96d119a1"

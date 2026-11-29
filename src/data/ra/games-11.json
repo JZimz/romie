@@ -49,6 +49,21 @@
     ]
   },
   {
+    "title": "~Hack~ Alex Kidd in Mushroom World",
+    "id": 38489,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/128965.png",
+    "numAchievements": 9,
+    "numLeaderboards": 1,
+    "points": 80,
+    "dateModified": "2026-05-18 04:04:40",
+    "forumTopicId": 35793,
+    "hashes": [
+      "2ff839aacdfc865161eb47ad226c71d8"
+    ]
+  },
+  {
     "title": "~Hack~ Alex Kidd in Radaxian Rumble",
     "id": 34209,
     "consoleId": 11,
@@ -113,12 +128,12 @@
     "id": 32330,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/167766.png",
+    "numAchievements": 11,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 198,
+    "dateModified": "2026-11-06 15:33:26",
+    "forumTopicId": 38158,
     "hashes": [
       "41d129f589f4c459914d629c81e67c96"
     ]
@@ -158,12 +173,12 @@
     "id": 37773,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/124857.png",
+    "numAchievements": 19,
+    "numLeaderboards": 21,
+    "points": 200,
+    "dateModified": "2026-02-22 18:26:23",
+    "forumTopicId": 34361,
     "hashes": [
       "1a0d27b65bc0aaec8853db5c4ecdfa50"
     ]
@@ -218,7 +233,7 @@
     "id": 37148,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128483.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -234,11 +249,11 @@
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/066289.png",
-    "numAchievements": 0,
+    "numAchievements": 38,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 270,
+    "dateModified": "2026-06-10 09:41:29",
+    "forumTopicId": 35664,
     "hashes": [
       "1cb7af2abb3e667db89a4b65784ed336"
     ]
@@ -317,6 +332,21 @@
     "forumTopicId": null,
     "hashes": [
       "0d9aa5e82f13c1c1deda9127de925fef"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Ants",
+    "id": 41192,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "cda7c3f0b55ac81c9391967641bb1dcf"
     ]
   },
   {
@@ -522,13 +552,13 @@
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/101551.png",
-    "numAchievements": 0,
-    "numLeaderboards": 1,
-    "points": 0,
-    "dateModified": "2024-09-05 03:55:54",
+    "numAchievements": 32,
+    "numLeaderboards": 24,
+    "points": 416,
+    "dateModified": "2026-05-12 02:01:59",
     "forumTopicId": 27199,
     "hashes": [
-      "e78c072f94786fb02baaded69a57605a"
+      "de2993e4dbb8298c82cf442545031ce1"
     ]
   },
   {
@@ -592,6 +622,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ King Kong",
+    "id": 41180,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "162b99df1ccd1a99db6b8f9e3c168344"
+    ]
+  },
+  {
     "title": "~Homebrew~ Lawnmower",
     "id": 27707,
     "consoleId": 11,
@@ -652,8 +697,8 @@
     ]
   },
   {
-    "title": "~Homebrew~ Minesweeper",
-    "id": 10713,
+    "title": "~Homebrew~ Mazy",
+    "id": 41181,
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/000001.png",
@@ -661,6 +706,21 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "dbb1704cc882fbf702e17c1b2aa9715f"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Minesweeper",
+    "id": 10713,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/129216.png",
+    "numAchievements": 9,
+    "numLeaderboards": 3,
+    "points": 51,
+    "dateModified": "2026-05-13 04:33:04",
     "forumTopicId": 27183,
     "hashes": [
       "78103820408ecf3affd27baadc003dda"
@@ -697,6 +757,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Pac-Man Master Museum",
+    "id": 38148,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9d23bb6d39ad00a9d5a82710392cdc74"
+    ]
+  },
+  {
     "title": "~Homebrew~ Picross",
     "id": 14469,
     "consoleId": 11,
@@ -716,12 +791,12 @@
     "id": 36734,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/128491.png",
+    "numAchievements": 9,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 45,
+    "dateModified": "2026-05-09 22:22:08",
+    "forumTopicId": 35720,
     "hashes": [
       "7206f1e903f6b0749cccd779d63464c0"
     ]
@@ -735,7 +810,7 @@
     "numAchievements": 6,
     "numLeaderboards": 0,
     "points": 25,
-    "dateModified": "2023-08-08 21:10:25",
+    "dateModified": "2026-03-11 20:25:30",
     "forumTopicId": 22822,
     "hashes": [
       "a39acdd53659f85fbe4b252939ba5dae"
@@ -761,7 +836,7 @@
     "id": 34388,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130128.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -806,7 +881,7 @@
     "id": 34139,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130997.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -814,6 +889,21 @@
     "forumTopicId": null,
     "hashes": [
       "efb29ab5b61521f3c4b0600e7506c55a"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Space Tonbow",
+    "id": 38365,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "8c02ec065d98909e6ef6c5f862106164"
     ]
   },
   {
@@ -852,9 +942,9 @@
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/071852.png",
-    "numAchievements": 20,
-    "numLeaderboards": 0,
-    "points": 205,
+    "numAchievements": 16,
+    "numLeaderboards": 4,
+    "points": 128,
     "dateModified": "2023-07-22 04:23:07",
     "forumTopicId": 9556,
     "hashes": [
@@ -866,14 +956,17 @@
     "id": 36990,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128475.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35672,
     "hashes": [
-      "45ca1c65fc03a85bfddd3e64da5ec081"
+      "6cb865af32b85b3f7f7998ca54153d06",
+      "3c83b99f283fba1e2a340f351c8fbf99",
+      "bf4536364cbcbb506be4472f4218ec2a",
+      "9a393706b596a2480580bf00332ca2e7"
     ]
   },
   {
@@ -955,21 +1048,6 @@
     ]
   },
   {
-    "title": "~Prototype~ Game de Check! Koutsuu Anzen",
-    "id": 36633,
-    "consoleId": 11,
-    "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "840ba96cf77b465d3d0d389dac7861d7"
-    ]
-  },
-  {
     "title": "~Prototype~ Hook",
     "id": 17388,
     "consoleId": 11,
@@ -985,6 +1063,21 @@
     ]
   },
   {
+    "title": "~Prototype~ Lemmings 2: The Tribes",
+    "id": 38951,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3da5f5122f3d94360de61bcb8478e169"
+    ]
+  },
+  {
     "title": "~Prototype~ NBA Jam",
     "id": 16066,
     "consoleId": 11,
@@ -997,6 +1090,21 @@
     "forumTopicId": null,
     "hashes": [
       "3d847bf62567026be23512961a578063"
+    ]
+  },
+  {
+    "title": "~Prototype~ Pat Riley Basketball",
+    "id": 38956,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0ae250702d273bcdc65b24e9e12ee0c4"
     ]
   },
   {
@@ -1030,11 +1138,26 @@
     ]
   },
   {
+    "title": "~Prototype~ The Excellent Dizzy Collection",
+    "id": 38949,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c68b86706784801eff53a4ca4500ff21"
+    ]
+  },
+  {
     "title": "~Unlicensed~ Gangcheol RoboCop",
     "id": 34951,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/157870.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1109,12 +1232,12 @@
     "id": 32662,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/130176.png",
+    "numAchievements": 19,
+    "numLeaderboards": 1,
+    "points": 180,
+    "dateModified": "2026-06-30 01:05:31",
+    "forumTopicId": 36156,
     "hashes": [
       "01764008734841830623b43c6e3a528b"
     ]
@@ -1154,7 +1277,7 @@
     "id": 11667,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/077239.png",
+    "imageIcon": "/Images/125064.png",
     "numAchievements": 21,
     "numLeaderboards": 1,
     "points": 180,
@@ -1195,6 +1318,36 @@
     ]
   },
   {
+    "title": "~Unlicensed~ Toto World 3",
+    "id": 38435,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/130813.png",
+    "numAchievements": 14,
+    "numLeaderboards": 6,
+    "points": 69,
+    "dateModified": "2026-06-07 22:29:19",
+    "forumTopicId": 35719,
+    "hashes": [
+      "2c8d7ad9c6484f161dd9574670b598a4"
+    ]
+  },
+  {
+    "title": "~Unlicensed~ Wonsiin",
+    "id": 14175,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/091357.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c53091e60b5bd473142ca231dd96f6eb"
+    ]
+  },
+  {
     "title": "~Unlicensed~ Xyzolog",
     "id": 14174,
     "consoleId": 11,
@@ -1228,13 +1381,26 @@
     ]
   },
   {
+    "title": "~Z~ Deprecated Page 10706",
+    "id": 10706,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": []
+  },
+  {
     "title": "~Z~ Hokuto no Ken",
     "id": 18772,
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/101613.png",
     "numAchievements": 0,
-    "numLeaderboards": 1,
+    "numLeaderboards": 0,
     "points": 0,
     "dateModified": "2022-03-30 21:02:59",
     "forumTopicId": 15728,
@@ -1268,6 +1434,21 @@
     "forumTopicId": 7970,
     "hashes": [
       "ce26b4372655f35f1b7c9d0c3b700f93"
+    ]
+  },
+  {
+    "title": "Acerte o Alvo",
+    "id": 38942,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a2d3f1352a1b9e1eafc5bcc2d6a73892"
     ]
   },
   {
@@ -1345,7 +1526,8 @@
     "forumTopicId": 4499,
     "hashes": [
       "c4f138c72f100f6ff721ac05673c6fac",
-      "e3f60072028eb6f02c2b0558804aed83"
+      "e3f60072028eb6f02c2b0558804aed83",
+      "073fdc68af6383cb107d222154c981cd"
     ]
   },
   {
@@ -1512,6 +1694,21 @@
     ]
   },
   {
+    "title": "Andre Agassi Tennis",
+    "id": 38927,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b60c4f89e95585a0a01b4ff99a962d8b"
+    ]
+  },
+  {
     "title": "Arcade Smash Hits",
     "id": 10668,
     "consoleId": 11,
@@ -1583,8 +1780,7 @@
     "dateModified": "2025-11-30 14:40:28",
     "forumTopicId": 5772,
     "hashes": [
-      "0feb52e9b0a8cd378fb38902eb4b4100",
-      "e89d852af39993740ad0259a4a5f726f"
+      "0feb52e9b0a8cd378fb38902eb4b4100"
     ]
   },
   {
@@ -1683,7 +1879,7 @@
     "id": 26024,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/132186.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1698,7 +1894,7 @@
     "id": 10755,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/025115.png",
+    "imageIcon": "/Images/130070.png",
     "numAchievements": 33,
     "numLeaderboards": 0,
     "points": 420,
@@ -1788,11 +1984,11 @@
     "id": 10757,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/051853.png",
+    "imageIcon": "/Images/124523.png",
     "numAchievements": 26,
     "numLeaderboards": 1,
     "points": 490,
-    "dateModified": "2025-11-15 07:50:12",
+    "dateModified": "2026-02-17 05:44:53",
     "forumTopicId": 5546,
     "hashes": [
       "16e6b4a1d71960d64bd20aaf7024e8ac"
@@ -1812,6 +2008,51 @@
     "hashes": [
       "a20798b12481284f77cee67ce5e25f2b",
       "b106995de2f5f9dba99131f0286756ec"
+    ]
+  },
+  {
+    "title": "Bolas e Cores",
+    "id": 38943,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0c83f8dd1ffaf2bb24ebd21853c00022"
+    ]
+  },
+  {
+    "title": "Bolhas",
+    "id": 38944,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "36f15cd4f802ade826d7e2a4612f1e4b"
+    ]
+  },
+  {
+    "title": "Bombeiros",
+    "id": 38945,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "72e4b4fd43165e162fbd5e201201c28c"
     ]
   },
   {
@@ -1876,30 +2117,15 @@
     ]
   },
   {
-    "title": "Bubble Bobble",
-    "id": 10758,
-    "consoleId": 11,
-    "consoleName": "Master System",
-    "imageIcon": "/Images/101610.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": 5187,
-    "hashes": [
-      "d79c186a74550876691e97ca830c66c7"
-    ]
-  },
-  {
     "title": "Buggy Run",
     "id": 10759,
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/104316.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2024-11-19 17:58:24",
+    "numAchievements": 25,
+    "numLeaderboards": 15,
+    "points": 155,
+    "dateModified": "2026-07-25 23:21:19",
     "forumTopicId": 28666,
     "hashes": [
       "db41b17f3268d9076e0928911a2791e0"
@@ -1931,7 +2157,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 36246,
     "hashes": [
       "5ac58b3a7fda23161ab1185b3ee797ac"
     ]
@@ -1941,14 +2167,14 @@
     "id": 11615,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/069538.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/130034.png",
+    "numAchievements": 22,
+    "numLeaderboards": 7,
+    "points": 249,
+    "dateModified": "2026-05-31 08:13:15",
+    "forumTopicId": 36097,
     "hashes": [
-      "1dfaadbfe7d8019e73bd980fd4b819ea"
+      "ccb76c009e52e32e2dcc528481f0e039"
     ]
   },
   {
@@ -1967,7 +2193,7 @@
     ]
   },
   {
-    "title": "Castelo Ra-Tim-Bum",
+    "title": "Castelo Rá-Tim-Bum",
     "id": 13481,
     "consoleId": 11,
     "consoleName": "Master System",
@@ -1994,6 +2220,21 @@
     "forumTopicId": 4885,
     "hashes": [
       "e9b4b92bc29ca8fbe9978da6720bd1eb"
+    ]
+  },
+  {
+    "title": "Cava-Cava",
+    "id": 38946,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5d7689ead6aa954e37fb9c4d10307582"
     ]
   },
   {
@@ -2031,11 +2272,11 @@
     "id": 11638,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/079344.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/128844.png",
+    "numAchievements": 20,
+    "numLeaderboards": 1,
+    "points": 173,
+    "dateModified": "2026-05-06 12:42:14",
     "forumTopicId": 19443,
     "hashes": [
       "2c709ba8cdc3a1b7adc5bc838eabf6f3"
@@ -2046,7 +2287,7 @@
     "id": 17385,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129997.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2077,11 +2318,11 @@
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/088879.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 26,
+    "numLeaderboards": 2,
+    "points": 213,
+    "dateModified": "2026-07-30 20:06:16",
+    "forumTopicId": 36870,
     "hashes": [
       "2594f33f210ee4cf6356ac7b2ab8c4e7"
     ]
@@ -2121,12 +2362,12 @@
     "id": 10694,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/150627.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 3,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-09-22 11:07:19",
+    "forumTopicId": 36403,
     "hashes": [
       "d443d521036d527d35926809f230106c"
     ]
@@ -2136,7 +2377,7 @@
     "id": 10049,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130121.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2177,11 +2418,26 @@
     ]
   },
   {
+    "title": "Creature Capture",
+    "id": 38947,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f33cd44f40c45b54fa0585ae58c6a02c"
+    ]
+  },
+  {
     "title": "Cyborg Hunter",
     "id": 10696,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/104478.png",
+    "imageIcon": "/Images/127153.png",
     "numAchievements": 43,
     "numLeaderboards": 0,
     "points": 555,
@@ -2197,7 +2453,7 @@
     "id": 17380,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128140.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2242,7 +2498,7 @@
     "id": 10443,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/027761.png",
+    "imageIcon": "/Images/162211.png",
     "numAchievements": 34,
     "numLeaderboards": 0,
     "points": 150,
@@ -2257,11 +2513,11 @@
     "id": 10428,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/064865.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/128931.png",
+    "numAchievements": 28,
+    "numLeaderboards": 14,
+    "points": 232,
+    "dateModified": "2026-07-31 07:03:13",
     "forumTopicId": 29991,
     "hashes": [
       "8fe55ade7b34aa4e42c5f63f4368497f"
@@ -2298,14 +2554,29 @@
     ]
   },
   {
+    "title": "Dominó",
+    "id": 38948,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "75f1a449e1e0278cab8673d1aac28002"
+    ]
+  },
+  {
     "title": "Double Dragon",
     "id": 10426,
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/041164.png",
     "numAchievements": 18,
-    "numLeaderboards": 0,
-    "points": 230,
+    "numLeaderboards": 1,
+    "points": 215,
     "dateModified": "2025-11-22 21:07:21",
     "forumTopicId": 11810,
     "hashes": [
@@ -2373,6 +2644,21 @@
     ]
   },
   {
+    "title": "Dragon: The Bruce Lee Story",
+    "id": 38928,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f86e099ca8e407a65a7751d84c2ee519"
+    ]
+  },
+  {
     "title": "Dynamite Duke",
     "id": 10768,
     "consoleId": 11,
@@ -2393,11 +2679,11 @@
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/117766.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 20,
+    "numLeaderboards": 1,
+    "points": 165,
+    "dateModified": "2026-06-26 17:03:22",
+    "forumTopicId": 36133,
     "hashes": [
       "5cb7ebaee5952ebfcdc42e7093072063"
     ]
@@ -2468,7 +2754,7 @@
     "id": 36362,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/154076.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2524,8 +2810,8 @@
     ]
   },
   {
-    "title": "Fantastic Dizzy",
-    "id": 11578,
+    "title": "Fábrica de Chocolate",
+    "id": 38950,
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/000001.png",
@@ -2534,6 +2820,21 @@
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
+    "hashes": [
+      "29d34a6dc715c21ca0e16a08668a30dd"
+    ]
+  },
+  {
+    "title": "Fantastic Dizzy",
+    "id": 11578,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/149410.png",
+    "numAchievements": 29,
+    "numLeaderboards": 3,
+    "points": 218,
+    "dateModified": "2026-07-29 22:07:52",
+    "forumTopicId": 36258,
     "hashes": [
       "b8eb0cb6a9d16cfd08d9c03297fcd445"
     ]
@@ -2586,11 +2887,11 @@
     ]
   },
   {
-    "title": "Ferias Frustradas do Pica-Pau",
+    "title": "Férias Frustradas do Pica-Pau",
     "id": 10699,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/131377.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2605,14 +2906,30 @@
     "id": 26281,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/128644.png",
+    "numAchievements": 6,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 24,
+    "dateModified": "2026-06-05 22:10:28",
+    "forumTopicId": 35723,
     "hashes": [
       "907bc842dece97cef44afff0c9ada770"
+    ]
+  },
+  {
+    "title": "Final Bubble Bobble",
+    "id": 10758,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/101610.png",
+    "numAchievements": 125,
+    "numLeaderboards": 4,
+    "points": 1040,
+    "dateModified": "2026-07-08 22:02:57",
+    "forumTopicId": 5187,
+    "hashes": [
+      "3573a65921b0506f7124f1f9ffb30974",
+      "b1fdee70f3fce9638e1f5292481783f9"
     ]
   },
   {
@@ -2695,7 +3012,7 @@
     "id": 29075,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130133.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2721,8 +3038,8 @@
     ]
   },
   {
-    "title": "Gangster Town",
-    "id": 10704,
+    "title": "Game de Check! Koutsuu Anzen",
+    "id": 36633,
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/000001.png",
@@ -2731,6 +3048,21 @@
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
+    "hashes": [
+      "840ba96cf77b465d3d0d389dac7861d7"
+    ]
+  },
+  {
+    "title": "Gangster Town",
+    "id": 10704,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/129089.png",
+    "numAchievements": 25,
+    "numLeaderboards": 1,
+    "points": 178,
+    "dateModified": "2026-05-16 23:20:26",
+    "forumTopicId": 35817,
     "hashes": [
       "3396259ca032ed4f1499d1f737e75e0d"
     ]
@@ -2770,7 +3102,7 @@
     "id": 21511,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/073506.png",
+    "imageIcon": "/Images/140932.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2786,43 +3118,13 @@
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/102097.png",
-    "numAchievements": 0,
+    "numAchievements": 37,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 239,
+    "dateModified": "2026-07-20 05:27:54",
     "forumTopicId": 16089,
     "hashes": [
       "85707b3a74483910699ccc4ba20c64ff"
-    ]
-  },
-  {
-    "title": "Global Defense",
-    "id": 10706,
-    "consoleId": 11,
-    "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "7ab485ee37ea7ce538f7dba08b64d95e"
-    ]
-  },
-  {
-    "title": "Global Gladiators",
-    "id": 31380,
-    "consoleId": 11,
-    "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "73569d2abefb7cdcbe9a13456df525c2"
     ]
   },
   {
@@ -2845,7 +3147,7 @@
     "id": 10004,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/049192.png",
+    "imageIcon": "/Images/128632.png",
     "numAchievements": 55,
     "numLeaderboards": 0,
     "points": 600,
@@ -2875,7 +3177,7 @@
     "id": 10001,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/060650.png",
+    "imageIcon": "/Images/128838.png",
     "numAchievements": 38,
     "numLeaderboards": 2,
     "points": 425,
@@ -2883,6 +3185,21 @@
     "forumTopicId": 4926,
     "hashes": [
       "2101295c258cb6b845bdb72be617691d"
+    ]
+  },
+  {
+    "title": "GP Rider",
+    "id": 38929,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1af1cdf8d40c305f936e72b51cb4740d"
     ]
   },
   {
@@ -2898,6 +3215,51 @@
     "forumTopicId": 30143,
     "hashes": [
       "1d126c6ac8e4d7b612e9db3d56d9e78e"
+    ]
+  },
+  {
+    "title": "Great Baseball (Japan)",
+    "id": 38930,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "94ca79d4eb2709ad98b850d33728a045"
+    ]
+  },
+  {
+    "title": "Great Basketball",
+    "id": 38931,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "450d68460d4ae07a7cc98d36491fd4f8"
+    ]
+  },
+  {
+    "title": "Great Football",
+    "id": 38932,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2cf4d65cb09c276a96ad73e724fb825c"
     ]
   },
   {
@@ -2951,10 +3313,10 @@
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/069536.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 8,
+    "numLeaderboards": 3,
+    "points": 75,
+    "dateModified": "2026-07-23 11:11:14",
     "forumTopicId": 16090,
     "hashes": [
       "5c9815b45b5cb3d9b3436c56c6fcadaf"
@@ -2981,7 +3343,7 @@
     "id": 10219,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/063190.png",
+    "imageIcon": "/Images/152221.png",
     "numAchievements": 30,
     "numLeaderboards": 0,
     "points": 375,
@@ -3011,7 +3373,7 @@
     "id": 15536,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128133.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3056,12 +3418,12 @@
     "id": 10707,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/161161.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37622,
     "hashes": [
       "af51ab03a173dec28c9241532227cd64"
     ]
@@ -3079,6 +3441,23 @@
     "forumTopicId": null,
     "hashes": [
       "e83f8c99882e2123bd344090421e84c3"
+    ]
+  },
+  {
+    "title": "James 'Buster' Douglas Knockout Boxing",
+    "id": 38933,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b3a4815ca9fdc900cf7fe6ad961f8125",
+      "08431e57a5ecf6cbfb1fdb757d496541",
+      "31cf051d130a64e211d3ccb37c5653f7"
     ]
   },
   {
@@ -3116,12 +3495,12 @@
     "id": 10708,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/129259.png",
+    "numAchievements": 14,
+    "numLeaderboards": 3,
+    "points": 157,
+    "dateModified": "2026-06-15 14:35:40",
+    "forumTopicId": 36272,
     "hashes": [
       "0ece8f9c0fde2eba92bbe9a500116ff0"
     ]
@@ -3193,7 +3572,7 @@
     "id": 26256,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/133094.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3208,7 +3587,7 @@
     "id": 10203,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/101251.png",
+    "imageIcon": "/Images/127929.png",
     "numAchievements": 22,
     "numLeaderboards": 0,
     "points": 230,
@@ -3416,6 +3795,21 @@
     ]
   },
   {
+    "title": "Memoria Master",
+    "id": 38952,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f1aa5c34c6fe045ffab53d2b7dee1262"
+    ]
+  },
+  {
     "title": "Mercs",
     "id": 20597,
     "consoleId": 11,
@@ -3443,6 +3837,21 @@
     "forumTopicId": 8989,
     "hashes": [
       "aa3bc8467e80a6aaab02051818ecb035"
+    ]
+  },
+  {
+    "title": "Mick & Mack as the Global Gladiators",
+    "id": 31380,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "73569d2abefb7cdcbe9a13456df525c2"
     ]
   },
   {
@@ -3476,6 +3885,36 @@
     ]
   },
   {
+    "title": "Mina Terrestre",
+    "id": 38953,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "79700bc4ac5de91bb9b204b3e91848f0"
+    ]
+  },
+  {
+    "title": "Minerador",
+    "id": 38954,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f66438fb1e553655644748f3e746e74a"
+    ]
+  },
+  {
     "title": "Miracle Warriors: Seal of the Dark Lord",
     "id": 12843,
     "consoleId": 11,
@@ -3495,12 +3934,12 @@
     "id": 10818,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/150026.png",
+    "numAchievements": 24,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 195,
+    "dateModified": "2026-07-28 03:14:41",
+    "forumTopicId": 36821,
     "hashes": [
       "b17ca24555cc79c5f7d89f156b99e452"
     ]
@@ -3510,7 +3949,7 @@
     "id": 10212,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/022333.png",
+    "imageIcon": "/Images/148246.png",
     "numAchievements": 32,
     "numLeaderboards": 0,
     "points": 124,
@@ -3555,11 +3994,11 @@
     "id": 20289,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/062313.png",
-    "numAchievements": 47,
+    "imageIcon": "/Images/153320.png",
+    "numAchievements": 48,
     "numLeaderboards": 5,
     "points": 273,
-    "dateModified": "2025-06-14 01:34:50",
+    "dateModified": "2026-08-03 09:47:39",
     "forumTopicId": 17998,
     "hashes": [
       "3ba73c09f35ea91bf36cd0b01bc1c044"
@@ -3570,14 +4009,15 @@
     "id": 10738,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/117559.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/153437.png",
+    "numAchievements": 25,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 202,
+    "dateModified": "2026-05-10 13:08:41",
+    "forumTopicId": 35774,
     "hashes": [
-      "c60f62f13a60bc585822bfd2d68ba75c"
+      "c60f62f13a60bc585822bfd2d68ba75c",
+      "bcf5272aacc2cbf6e5768cb481e2d01b"
     ]
   },
   {
@@ -3646,14 +4086,13 @@
     "id": 30460,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/145619.png",
+    "numAchievements": 28,
+    "numLeaderboards": 5,
+    "points": 248,
+    "dateModified": "2026-07-12 15:06:43",
+    "forumTopicId": 36595,
     "hashes": [
-      "205b3543f300b96972bca5ce1d1f1f90",
       "2a0717f014b2fd99decd92308175658f"
     ]
   },
@@ -3733,6 +4172,21 @@
     ]
   },
   {
+    "title": "Palhaços",
+    "id": 38955,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f500e64bde70c2ed93fc391e44e77e0d"
+    ]
+  },
+  {
     "title": "Paperboy",
     "id": 10038,
     "consoleId": 11,
@@ -3767,14 +4221,29 @@
     "id": 10323,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/040828.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2026-01-16 17:53:34",
+    "imageIcon": "/Images/125032.png",
+    "numAchievements": 32,
+    "numLeaderboards": 2,
+    "points": 436,
+    "dateModified": "2026-04-27 12:10:23",
     "forumTopicId": 33659,
     "hashes": [
       "8ddec589f72cdcf2cd4caafb075ec8e4"
+    ]
+  },
+  {
+    "title": "PGA Tour Golf",
+    "id": 38934,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "40c59c08df065e34fff1b379491e6013"
     ]
   },
   {
@@ -3812,6 +4281,22 @@
       "c547a896147b5cb3450527f602359144",
       "53e2ddbb65d2ed44afcb5c05ea3f2bfc",
       "209ee37dcabc263aa462c781d3123fce"
+    ]
+  },
+  {
+    "title": "Pit-Fighter",
+    "id": 38612,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/155056.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "585aed13ba548d0258a457cd6768511b",
+      "5535108813e568e4dd84a425ff2e928b"
     ]
   },
   {
@@ -3869,7 +4354,7 @@
     "numAchievements": 41,
     "numLeaderboards": 2,
     "points": 395,
-    "dateModified": "2025-11-24 17:55:46",
+    "dateModified": "2026-02-15 16:01:34",
     "forumTopicId": 4500,
     "hashes": [
       "bd7898393b716aff69132934bf7dccb8"
@@ -3925,7 +4410,7 @@
     "id": 12417,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/016242.png",
+    "imageIcon": "/Images/168237.png",
     "numAchievements": 17,
     "numLeaderboards": 0,
     "points": 150,
@@ -3955,12 +4440,12 @@
     "id": 26904,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/135663.png",
+    "numAchievements": 17,
+    "numLeaderboards": 4,
+    "points": 82,
+    "dateModified": "2026-06-21 03:50:37",
+    "forumTopicId": 36010,
     "hashes": [
       "c13dab68a85fef5ba28ae0f5ba4fd05f"
     ]
@@ -3985,7 +4470,7 @@
     "id": 37654,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130014.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4048,12 +4533,12 @@
     "id": 14366,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/132193.png",
+    "numAchievements": 17,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 110,
+    "dateModified": "2026-07-23 03:54:35",
+    "forumTopicId": 36776,
     "hashes": [
       "4fce4e3247639d0ef54eb54d0ef21153"
     ]
@@ -4099,7 +4584,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 36171,
     "hashes": [
       "f865afb7b5c32e130016e2d35756839c"
     ]
@@ -4180,11 +4665,26 @@
     ]
   },
   {
+    "title": "RoboCop 3",
+    "id": 38935,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/144685.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c656dc9f901387cc51276e4709c340f8"
+    ]
+  },
+  {
     "title": "RoboCop Versus The Terminator",
     "id": 34549,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/133120.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4229,7 +4729,7 @@
     "id": 10742,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130162.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4300,6 +4800,51 @@
     ]
   },
   {
+    "title": "Sega World Tournament Golf",
+    "id": 38957,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f9c526afcacc727e45e722a9d8075109"
+    ]
+  },
+  {
+    "title": "Senha",
+    "id": 38958,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1fbc0746562ea7d9e6a7590fdcda917f"
+    ]
+  },
+  {
+    "title": "Sensible Soccer",
+    "id": 38936,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5ca0a2b33db8eedcddb1d5aeaa8ea5a4"
+    ]
+  },
+  {
     "title": "Shadow Dancer: The Secret of Shinobi",
     "id": 20341,
     "consoleId": 11,
@@ -4319,12 +4864,12 @@
     "id": 11602,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/139690.png",
+    "numAchievements": 21,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 215,
+    "dateModified": "2026-07-06 19:18:04",
+    "forumTopicId": 36483,
     "hashes": [
       "abc8a9e43c588c7d0535cc8305bdbf94"
     ]
@@ -4375,16 +4920,16 @@
     ]
   },
   {
-    "title": "Sitio do Picapau Amarelo",
+    "title": "Sítio do Picapau Amarelo",
     "id": 11589,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/065903.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/129106.png",
+    "numAchievements": 18,
+    "numLeaderboards": 4,
+    "points": 190,
+    "dateModified": "2026-05-10 02:29:01",
+    "forumTopicId": 35808,
     "hashes": [
       "85ea52a2cbcae078dc3a04f8db1304a9"
     ]
@@ -4422,7 +4967,7 @@
     ]
   },
   {
-    "title": "Snail Maze | Sega Master System BIOS",
+    "title": "Snail Maze",
     "id": 11612,
     "consoleId": 11,
     "consoleName": "Master System",
@@ -4484,6 +5029,21 @@
     ]
   },
   {
+    "title": "Sonic Spinball",
+    "id": 10735,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/109372.png",
+    "numAchievements": 36,
+    "numLeaderboards": 2,
+    "points": 200,
+    "dateModified": "2025-11-22 04:06:06",
+    "forumTopicId": 29736,
+    "hashes": [
+      "21b4bcf6b259d4550912ad6f4aeaf550"
+    ]
+  },
+  {
     "title": "Sonic the Hedgehog",
     "id": 9962,
     "consoleId": 11,
@@ -4492,7 +5052,7 @@
     "numAchievements": 23,
     "numLeaderboards": 2,
     "points": 395,
-    "dateModified": "2025-03-06 22:55:11",
+    "dateModified": "2026-04-11 01:34:40",
     "forumTopicId": 4416,
     "hashes": [
       "28110d3027da306210a9d1fb41010bbf",
@@ -4516,21 +5076,6 @@
       "0ac157b6b7e839953fc8eba7538fb74a",
       "32c109864dbe2c2644b6090def5e82b9",
       "bf3b7a41e7da9de23416473a33c6ac2b"
-    ]
-  },
-  {
-    "title": "Sonic the Hedgehog Spinball",
-    "id": 10735,
-    "consoleId": 11,
-    "consoleName": "Master System",
-    "imageIcon": "/Images/109372.png",
-    "numAchievements": 36,
-    "numLeaderboards": 2,
-    "points": 200,
-    "dateModified": "2025-11-22 04:06:06",
-    "forumTopicId": 29736,
-    "hashes": [
-      "21b4bcf6b259d4550912ad6f4aeaf550"
     ]
   },
   {
@@ -4595,16 +5140,47 @@
     ]
   },
   {
-    "title": "SpellCaster",
-    "id": 13233,
+    "title": "Speedball",
+    "id": 38937,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/061076.png",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
+    "hashes": [
+      "ccbb21ff7484d5569bc823168edc8628",
+      "ae579fba63e0da9cb969980ac172a600"
+    ]
+  },
+  {
+    "title": "Speedball 2",
+    "id": 38938,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b37e0c8177c4792594356b11757f9ac5"
+    ]
+  },
+  {
+    "title": "SpellCaster",
+    "id": 13233,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/130909.png",
+    "numAchievements": 36,
+    "numLeaderboards": 8,
+    "points": 255,
+    "dateModified": "2026-05-20 14:18:08",
+    "forumTopicId": 35733,
     "hashes": [
       "0e1449dd7df4fd0995ccf802bb74cba0"
     ]
@@ -4629,14 +5205,29 @@
     "id": 10406,
     "consoleId": 11,
     "consoleName": "Master System",
+    "imageIcon": "/Images/129112.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2026-08-05 08:27:12",
+    "forumTopicId": 27821,
+    "hashes": [
+      "094628b6dd0342253594b0adb0777c7b"
+    ]
+  },
+  {
+    "title": "Sports Pad Football",
+    "id": 38939,
+    "consoleId": 11,
+    "consoleName": "Master System",
     "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": 27821,
+    "forumTopicId": null,
     "hashes": [
-      "094628b6dd0342253594b0adb0777c7b"
+      "3317f644f36159e2dc63aea9b75c927d"
     ]
   },
   {
@@ -4660,12 +5251,12 @@
     "id": 11497,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/061077.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/154098.png",
+    "numAchievements": 21,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 174,
+    "dateModified": "2026-07-16 20:13:58",
+    "forumTopicId": 35702,
     "hashes": [
       "2012a00d2ef01285e7bf077f78e975f5"
     ]
@@ -4766,13 +5357,58 @@
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/034554.png",
-    "numAchievements": 20,
+    "numAchievements": 15,
     "numLeaderboards": 0,
-    "points": 60,
-    "dateModified": "2025-07-28 03:23:11",
+    "points": 45,
+    "dateModified": "2026-10-08 04:31:39",
     "forumTopicId": 10791,
     "hashes": [
       "1ef2a7240551c4666b47a72e4fc6c473"
+    ]
+  },
+  {
+    "title": "Sukeban Deka II: Shoujo Tekkamen Densetsu",
+    "id": 38959,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e80ce989b68b1faa5e40016ce7b096fe"
+    ]
+  },
+  {
+    "title": "Summer Games",
+    "id": 38940,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "10f2a7506ae6402f42b8083b24c0d105"
+    ]
+  },
+  {
+    "title": "Super Kick Off",
+    "id": 38941,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6c203c7aa7003a880b80a90d96fc4a33"
     ]
   },
   {
@@ -4780,7 +5416,7 @@
     "id": 10732,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128875.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4856,7 +5492,7 @@
     "id": 12772,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/133024.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4871,7 +5507,7 @@
     "id": 11643,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/147054.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4966,7 +5602,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 34863,
     "hashes": [
       "66baea0a42353ffd3f131586e0c9c4d4",
       "a7f7d8b8d3394d41430b8240151f91f6",
@@ -5008,7 +5644,7 @@
     "id": 11186,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/139552.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5038,11 +5674,11 @@
     "id": 10764,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/079298.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/129494.png",
+    "numAchievements": 30,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 319,
+    "dateModified": "2026-05-20 20:57:30",
     "forumTopicId": 7394,
     "hashes": [
       "9878c298077be78b765ac2264815100b"
@@ -5053,12 +5689,12 @@
     "id": 11658,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/167080.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 12,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-10-17 21:29:50",
+    "forumTopicId": 37180,
     "hashes": [
       "a96908fab5f599b11fe8107c3f93b6b1"
     ]
@@ -5076,6 +5712,21 @@
     "forumTopicId": 7152,
     "hashes": [
       "23a5a42c0a4a4bceffbd1869192f329d"
+    ]
+  },
+  {
+    "title": "The Incredible Crash Dummies",
+    "id": 38404,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "429738d19911881f443582a303ecd7f5"
     ]
   },
   {
@@ -5098,7 +5749,7 @@
     "id": 13230,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/154091.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5159,7 +5810,7 @@
     "id": 10773,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/023671.png",
+    "imageIcon": "/Images/129405.png",
     "numAchievements": 15,
     "numLeaderboards": 1,
     "points": 93,
@@ -5174,7 +5825,7 @@
     "id": 11579,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130138.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5185,16 +5836,46 @@
     ]
   },
   {
-    "title": "The Smurfs",
-    "id": 27244,
+    "title": "The Simpsons: Bart vs. the Space Mutants",
+    "id": 38260,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/133117.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
+    "hashes": [
+      "26df4404950cb8da47235833c0c101c6"
+    ]
+  },
+  {
+    "title": "The Simpsons: Bart vs. The World",
+    "id": 38737,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/135267.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "cba2ec2940619956359801618e7aab17"
+    ]
+  },
+  {
+    "title": "The Smurfs",
+    "id": 27244,
+    "consoleId": 11,
+    "consoleName": "Master System",
+    "imageIcon": "/Images/124971.png",
+    "numAchievements": 28,
+    "numLeaderboards": 2,
+    "points": 196,
+    "dateModified": "2026-04-13 18:36:29",
+    "forumTopicId": 34682,
     "hashes": [
       "fe2aa0402eb30cec17b3bf4504f8219b"
     ]
@@ -5251,9 +5932,9 @@
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/072157.png",
-    "numAchievements": 54,
+    "numAchievements": 52,
     "numLeaderboards": 0,
-    "points": 650,
+    "points": 630,
     "dateModified": "2024-05-14 00:06:39",
     "forumTopicId": 8625,
     "hashes": [
@@ -5295,11 +5976,11 @@
     "id": 11584,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/124624.png",
+    "numAchievements": 8,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 10,
+    "dateModified": "2026-05-11 17:28:08",
     "forumTopicId": 7994,
     "hashes": [
       "87d44f3416d4f31959b583d0d460c7fb"
@@ -5314,7 +5995,7 @@
     "numAchievements": 70,
     "numLeaderboards": 1,
     "points": 468,
-    "dateModified": "2026-01-03 15:04:00",
+    "dateModified": "2026-02-28 10:30:57",
     "forumTopicId": 18622,
     "hashes": [
       "c54c1a2559cec189f53e794177d002af"
@@ -5340,7 +6021,7 @@
     "id": 10015,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/017924.png",
+    "imageIcon": "/Images/124474.png",
     "numAchievements": 40,
     "numLeaderboards": 0,
     "points": 455,
@@ -5370,7 +6051,7 @@
     "id": 10723,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/106630.png",
+    "imageIcon": "/Images/169033.png",
     "numAchievements": 18,
     "numLeaderboards": 0,
     "points": 155,
@@ -5403,11 +6084,11 @@
     "consoleId": 11,
     "consoleName": "Master System",
     "imageIcon": "/Images/108827.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 28,
+    "numLeaderboards": 3,
+    "points": 350,
+    "dateModified": "2026-07-23 21:38:34",
+    "forumTopicId": 36302,
     "hashes": [
       "0070737ddb0a2e5e822f1d8f46437b07"
     ]
@@ -5458,7 +6139,7 @@
     ]
   },
   {
-    "title": "Winter Olympics: Lillehammer '94",
+    "title": "Winter Olympics",
     "id": 14365,
     "consoleId": 11,
     "consoleName": "Master System",
@@ -5477,7 +6158,7 @@
     "id": 10727,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130114.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5533,7 +6214,6 @@
     "dateModified": "2019-10-22 19:20:02",
     "forumTopicId": 5107,
     "hashes": [
-      "7eb06aca73a5119ac95a75c01ad7b720",
       "8f8aaac492de96f2cfddb9d1a57dd979",
       "d649ce52d05d88efdaca81d2ccc57d2d"
     ]
@@ -5551,21 +6231,6 @@
     "forumTopicId": 30019,
     "hashes": [
       "5837764c172c8c43c8c7b21f2144cf27"
-    ]
-  },
-  {
-    "title": "Wonsiin",
-    "id": 14175,
-    "consoleId": 11,
-    "consoleName": "Master System",
-    "imageIcon": "/Images/091357.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "c53091e60b5bd473142ca231dd96f6eb"
     ]
   },
   {
@@ -5603,7 +6268,7 @@
     "id": 10718,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129910.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5618,7 +6283,7 @@
     "id": 10730,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130056.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5693,12 +6358,12 @@
     "id": 11957,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/128484.png",
+    "numAchievements": 8,
+    "numLeaderboards": 1,
+    "points": 85,
+    "dateModified": "2026-08-02 17:12:32",
+    "forumTopicId": 35660,
     "hashes": [
       "758a1e837e51669700c0a2379e90d993"
     ]
@@ -5765,16 +6430,16 @@
     ]
   },
   {
-    "title": "Zillion II - The Tri Formation",
+    "title": "Zillion II: The Tri Formation",
     "id": 10716,
     "consoleId": 11,
     "consoleName": "Master System",
-    "imageIcon": "/Images/017686.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/141149.png",
+    "numAchievements": 29,
+    "numLeaderboards": 11,
+    "points": 275,
+    "dateModified": "2026-06-21 20:43:46",
+    "forumTopicId": 36123,
     "hashes": [
       "605b0c360075876b4a0be479679d1075"
     ]

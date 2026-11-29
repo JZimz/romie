@@ -831,12 +831,12 @@
     "id": 31605,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/152224.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37044,
     "hashes": [
       "d1892bb458662a5b7c3eed737eda8201"
     ]
@@ -862,11 +862,11 @@
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
     "imageIcon": "/Images/107678.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 6,
+    "numLeaderboards": 1,
+    "points": 10,
+    "dateModified": "2026-06-01 04:41:39",
+    "forumTopicId": 36116,
     "hashes": [
       "5bb38e02d4a9ca76b7f1f48cde9ebce2"
     ]
@@ -877,11 +877,11 @@
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
     "imageIcon": "/Images/107675.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 6,
+    "numLeaderboards": 3,
+    "points": 7,
+    "dateModified": "2026-10-12 20:08:21",
+    "forumTopicId": 36112,
     "hashes": [
       "8d59002da89726d6550e76a39b201ea3"
     ]
@@ -1071,7 +1071,7 @@
     "id": 34363,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/152454.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1150,7 +1150,7 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-09-26 04:32:39",
     "forumTopicId": 33823,
     "hashes": [
       "cfba429a862171ae38ca0b73d422d08b"
@@ -1290,6 +1290,19 @@
     "hashes": [
       "8e4386e8bf73ddb53fd2b4201615668d"
     ]
+  },
+  {
+    "title": "Battle of Giants: Mutant Insects - Revenge",
+    "id": 41308,
+    "consoleId": 78,
+    "consoleName": "Nintendo DSi",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": []
   },
   {
     "title": "Battle of the Elements",
@@ -1446,12 +1459,12 @@
     "id": 22372,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/100934.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/170246.png",
+    "numAchievements": 40,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 357,
+    "dateModified": "2026-11-11 20:52:29",
+    "forumTopicId": 36688,
     "hashes": [
       "29ad2e3ea16bd002ea62569dc452387a"
     ]
@@ -2319,16 +2332,16 @@
     ]
   },
   {
-    "title": "Date Or Ditch",
+    "title": "Date or Ditch",
     "id": 27674,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/147989.png",
+    "numAchievements": 9,
+    "numLeaderboards": 1,
+    "points": 50,
+    "dateModified": "2026-07-19 19:35:32",
+    "forumTopicId": 36669,
     "hashes": [
       "afb08aa0bab13e132574db54af0f37d9"
     ]
@@ -2579,9 +2592,9 @@
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
     "imageIcon": "/Images/067316.png",
-    "numAchievements": 78,
+    "numAchievements": 23,
     "numLeaderboards": 67,
-    "points": 462,
+    "points": 289,
     "dateModified": "2023-04-18 05:57:31",
     "forumTopicId": 20097,
     "hashes": [
@@ -2630,11 +2643,12 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "ad8cf806a6c540405cd4b023952868b5"
+      "ad8cf806a6c540405cd4b023952868b5",
+      "7d9be49138eebd35001e45f4555918b6"
     ]
   },
   {
-    "title": "Dragon's Lair II",
+    "title": "Dragon's Lair II: Time Warp",
     "id": 31653,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
@@ -3374,7 +3388,7 @@
     "id": 22397,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/067353.png",
+    "imageIcon": "/Images/151034.png",
     "numAchievements": 8,
     "numLeaderboards": 2,
     "points": 50,
@@ -3389,7 +3403,7 @@
     "id": 22400,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/067367.png",
+    "imageIcon": "/Images/151035.png",
     "numAchievements": 10,
     "numLeaderboards": 2,
     "points": 110,
@@ -3404,7 +3418,7 @@
     "id": 22410,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/112406.png",
+    "imageIcon": "/Images/150896.png",
     "numAchievements": 6,
     "numLeaderboards": 2,
     "points": 26,
@@ -3419,7 +3433,7 @@
     "id": 22433,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/067527.png",
+    "imageIcon": "/Images/151036.png",
     "numAchievements": 6,
     "numLeaderboards": 2,
     "points": 20,
@@ -3434,7 +3448,7 @@
     "id": 25415,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/081123.png",
+    "imageIcon": "/Images/151039.png",
     "numAchievements": 6,
     "numLeaderboards": 2,
     "points": 36,
@@ -3449,12 +3463,12 @@
     "id": 26328,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/150903.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38131,
     "hashes": [
       "7b5e2c3553697d459486b1ce7ccfa16c"
     ]
@@ -3464,7 +3478,7 @@
     "id": 26329,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/111636.png",
+    "imageIcon": "/Images/151037.png",
     "numAchievements": 12,
     "numLeaderboards": 2,
     "points": 66,
@@ -3480,12 +3494,12 @@
     "id": 22436,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/150904.png",
+    "numAchievements": 14,
+    "numLeaderboards": 2,
+    "points": 135,
+    "dateModified": "2026-09-11 15:47:53",
+    "forumTopicId": 37514,
     "hashes": [
       "1b3c7e59ed909a26503c3f1e7f5fb358"
     ]
@@ -3495,7 +3509,7 @@
     "id": 22437,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/067571.png",
+    "imageIcon": "/Images/151038.png",
     "numAchievements": 10,
     "numLeaderboards": 2,
     "points": 60,
@@ -3510,7 +3524,7 @@
     "id": 27667,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/126720.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3518,6 +3532,22 @@
     "forumTopicId": null,
     "hashes": [
       "42a74fae05b0c3931d701a1c9d95c8a5"
+    ]
+  },
+  {
+    "title": "Glory Days: Tactical Defense",
+    "id": 38544,
+    "consoleId": 78,
+    "consoleName": "Nintendo DSi",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5ffa18e0aea89cc0a34784c5e1c635ea",
+      "eea9c357b13aa213d29aaa45024a4038"
     ]
   },
   {
@@ -3602,13 +3632,14 @@
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
     "imageIcon": "/Images/088238.png",
-    "numAchievements": 0,
+    "numAchievements": 41,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 276,
+    "dateModified": "2026-09-28 20:08:05",
     "forumTopicId": 28112,
     "hashes": [
-      "4b179c8781be73735f4504c12bc4b10a"
+      "4b179c8781be73735f4504c12bc4b10a",
+      "db8c24f0bdc9ee49c1e0b50b2bf20f7e"
     ]
   },
   {
@@ -3672,6 +3703,22 @@
     "forumTopicId": null,
     "hashes": [
       "7d62b6b874567d4a7b39abedd52ecaeb"
+    ]
+  },
+  {
+    "title": "Hell's Kitchen Vs",
+    "id": 38430,
+    "consoleId": 78,
+    "consoleName": "Nintendo DSi",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f3a623f7e84362614b0f62e5eceb4ab3",
+      "3221b245a8411235aba75a9b8cabe536"
     ]
   },
   {
@@ -3873,6 +3920,19 @@
     "hashes": [
       "1acaf4c7431cd940cdd2a79573e5a181"
     ]
+  },
+  {
+    "title": "Legendary Wars: T-Rex Rumble",
+    "id": 41309,
+    "consoleId": 78,
+    "consoleName": "Nintendo DSi",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": []
   },
   {
     "title": "Legends of Exidia",
@@ -4299,6 +4359,21 @@
     ]
   },
   {
+    "title": "PictureBook Games: The Royal Bluff",
+    "id": 42850,
+    "consoleId": 78,
+    "consoleName": "Nintendo DSi",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "65eb6625240eb599b2e7126c0ca9c2fd"
+    ]
+  },
+  {
     "title": "Pinball Pulse: The Ancients Beckon",
     "id": 25110,
     "consoleId": 78,
@@ -4314,7 +4389,7 @@
     ]
   },
   {
-    "title": "Plants Vs. Zombies",
+    "title": "Plants vs. Zombies",
     "id": 23795,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
@@ -4674,11 +4749,26 @@
     ]
   },
   {
+    "title": "Space Ace",
+    "id": 49281,
+    "consoleId": 78,
+    "consoleName": "Nintendo DSi",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f4b929a2274dcface8ec0805a3eb41df"
+    ]
+  },
+  {
     "title": "Spotto!",
     "id": 26213,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/136492.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4841,6 +4931,21 @@
     ]
   },
   {
+    "title": "Touch Solitaire",
+    "id": 41314,
+    "consoleId": 78,
+    "consoleName": "Nintendo DSi",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3b91e172ea5b58ac76e94016a17ec75c"
+    ]
+  },
+  {
     "title": "Trajectile | Reflect Missile",
     "id": 26214,
     "consoleId": 78,
@@ -4935,12 +5040,12 @@
     "id": 26490,
     "consoleId": 78,
     "consoleName": "Nintendo DSi",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/173027.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38394,
     "hashes": [
       "61d78c2231a515a3099cf36bee2edf8c"
     ]

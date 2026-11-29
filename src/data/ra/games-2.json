@@ -195,6 +195,21 @@
     ]
   },
   {
+    "title": "~Hack~ 15 Billboards I Saw in Oakland, California",
+    "id": 38574,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "514a0eba79a6335bbf923ebbfdd46e11"
+    ]
+  },
+  {
     "title": "~Hack~ All Bosses",
     "id": 17838,
     "consoleId": 2,
@@ -203,7 +218,7 @@
     "numAchievements": 12,
     "numLeaderboards": 0,
     "points": 54,
-    "dateModified": "2025-02-11 17:10:56",
+    "dateModified": "2026-03-10 03:42:49",
     "forumTopicId": 13442,
     "hashes": [
       "1465d473402533e81cfda566255b2327"
@@ -263,10 +278,40 @@
     "numAchievements": 69,
     "numLeaderboards": 1,
     "points": 350,
-    "dateModified": "2023-05-19 13:17:53",
+    "dateModified": "2026-03-10 19:08:02",
     "forumTopicId": 17549,
     "hashes": [
       "b186b69d767a5d9b9cb82325d1ec9d4e"
+    ]
+  },
+  {
+    "title": "~Hack~ Any Other Color",
+    "id": 38905,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/136725.png",
+    "numAchievements": 21,
+    "numLeaderboards": 1,
+    "points": 200,
+    "dateModified": "2026-06-24 15:50:58",
+    "forumTopicId": 36390,
+    "hashes": [
+      "1ab34e5f27c3fda7b190f10ed23dc684"
+    ]
+  },
+  {
+    "title": "~Hack~ April's Fields",
+    "id": 38228,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3ab0107fe3f18350979719ef7f2459b7"
     ]
   },
   {
@@ -292,11 +337,11 @@
     "id": 37954,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/123973.png",
+    "numAchievements": 6,
+    "numLeaderboards": 1,
+    "points": 77,
+    "dateModified": "2026-01-31 21:39:34",
     "forumTopicId": 34228,
     "hashes": [
       "1c79946027716f0e20e132e4fe3d589f"
@@ -367,7 +412,7 @@
     "id": 11545,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/050313.png",
+    "imageIcon": "/Images/124005.png",
     "numAchievements": 45,
     "numLeaderboards": 1,
     "points": 425,
@@ -603,6 +648,21 @@
     ]
   },
   {
+    "title": "~Hack~ Banjo-Kazooie: Rare Relay",
+    "id": 38669,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3ffb2901e2d69f93d35d18465f7072db"
+    ]
+  },
+  {
     "title": "~Hack~ Banjo-Kazooie: Santa's Village",
     "id": 24428,
     "consoleId": 2,
@@ -667,14 +727,14 @@
     "id": 37161,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/168032.png",
+    "numAchievements": 29,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 115,
+    "dateModified": "2026-11-11 15:30:27",
+    "forumTopicId": 38102,
     "hashes": [
-      "00e9b4169d708848bd54509fff2e89a1"
+      "4f1698ced7ad211a7a848bfbbe3b0e16"
     ]
   },
   {
@@ -697,11 +757,11 @@
     "id": 29859,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/098053.png",
+    "imageIcon": "/Images/169386.png",
     "numAchievements": 16,
     "numLeaderboards": 0,
     "points": 54,
-    "dateModified": "2025-04-30 21:10:50",
+    "dateModified": "2026-03-05 18:45:05",
     "forumTopicId": 26803,
     "hashes": [
       "61fee3dab424c57b4370019657ed3860",
@@ -736,6 +796,21 @@
     "forumTopicId": 30262,
     "hashes": [
       "81e1bc868e1196865b65d5fde8bcf949"
+    ]
+  },
+  {
+    "title": "~Hack~ Black Friday 64",
+    "id": 49160,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/172867.png",
+    "numAchievements": 20,
+    "numLeaderboards": 0,
+    "points": 70,
+    "dateModified": "2026-11-22 18:14:50",
+    "forumTopicId": 38429,
+    "hashes": [
+      "2f1dbbe285d14c42026f673e03c8e096"
     ]
   },
   {
@@ -875,6 +950,21 @@
     ]
   },
   {
+    "title": "~Hack~ Desert Mario 64",
+    "id": 38030,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7ca8c9b4faa6f4a46af2c7af14c81eda"
+    ]
+  },
+  {
     "title": "~Hack~ Despair Mario's Gambit 64",
     "id": 36922,
     "consoleId": 2,
@@ -894,11 +984,11 @@
     "id": 37955,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/123971.png",
+    "numAchievements": 50,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 191,
+    "dateModified": "2026-01-31 21:20:24",
     "forumTopicId": 34229,
     "hashes": [
       "4d018f3c633f14c3df36f28d6a8784d3"
@@ -939,11 +1029,11 @@
     "id": 22569,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/116406.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/128640.png",
+    "numAchievements": 42,
     "numLeaderboards": 1,
-    "points": 0,
-    "dateModified": "2025-12-28 16:16:20",
+    "points": 220,
+    "dateModified": "2026-05-04 06:23:17",
     "forumTopicId": 31112,
     "hashes": [
       "709a491d7550de07a6ba5368b7ee2def"
@@ -977,6 +1067,21 @@
     "forumTopicId": null,
     "hashes": [
       "6814f12935f3607f6cb25fc0e92b4a64"
+    ]
+  },
+  {
+    "title": "~Hack~ DOOM 64: Complete Edition",
+    "id": 38038,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/136145.png",
+    "numAchievements": 124,
+    "numLeaderboards": 195,
+    "points": 850,
+    "dateModified": "2026-05-12 00:44:13",
+    "forumTopicId": 34579,
+    "hashes": [
+      "fe63f970bb7f1d6798878d5835e1026c"
     ]
   },
   {
@@ -1150,7 +1255,7 @@
     "id": 37133,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124788.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1316,9 +1421,9 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/115365.png",
-    "numAchievements": 48,
+    "numAchievements": 47,
     "numLeaderboards": 1,
-    "points": 108,
+    "points": 105,
     "dateModified": "2025-10-23 09:41:03",
     "forumTopicId": 31335,
     "hashes": [
@@ -1386,7 +1491,7 @@
     ]
   },
   {
-    "title": "~Hack~ Jet Force Gemini Co-Op",
+    "title": "~Hack~ Jet Force Gemini Co-op",
     "id": 10562,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
@@ -1480,7 +1585,7 @@
     "id": 17507,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/097935.png",
+    "imageIcon": "/Images/124333.png",
     "numAchievements": 12,
     "numLeaderboards": 0,
     "points": 53,
@@ -1533,6 +1638,21 @@
     "forumTopicId": 25148,
     "hashes": [
       "b43054c6affa2d1118d8e7084dd97fdc"
+    ]
+  },
+  {
+    "title": "~Hack~ Legend of Zelda: Ocarina of Souls",
+    "id": 46981,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "60a9bcbaddf7064ce39cfe0df52a016f"
     ]
   },
   {
@@ -1718,6 +1838,21 @@
     ]
   },
   {
+    "title": "~Hack~ Mario Adventure 2",
+    "id": 36253,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/123212.png",
+    "numAchievements": 137,
+    "numLeaderboards": 29,
+    "points": 1000,
+    "dateModified": "2026-03-04 08:41:06",
+    "forumTopicId": 33164,
+    "hashes": [
+      "65c7435cf98c28df7eecc37b648a1b0c"
+    ]
+  },
+  {
     "title": "~Hack~ Mario Aimlessly Drives a Car Around the City 64",
     "id": 22554,
     "consoleId": 2,
@@ -1737,7 +1872,7 @@
     "id": 17812,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/048694.png",
+    "imageIcon": "/Images/160905.png",
     "numAchievements": 28,
     "numLeaderboards": 2,
     "points": 146,
@@ -1752,7 +1887,7 @@
     "id": 24184,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/072284.png",
+    "imageIcon": "/Images/161830.png",
     "numAchievements": 25,
     "numLeaderboards": 0,
     "points": 155,
@@ -1826,6 +1961,21 @@
     ]
   },
   {
+    "title": "~Hack~ Mario in the Colorful Lands",
+    "id": 37961,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f1bd96fc6ab001563e39a9ae1a0fe574"
+    ]
+  },
+  {
     "title": "~Hack~ Mario in the Dreamscape",
     "id": 36964,
     "consoleId": 2,
@@ -1861,10 +2011,10 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/042876.png",
-    "numAchievements": 0,
+    "numAchievements": 76,
     "numLeaderboards": 21,
-    "points": 0,
-    "dateModified": "2026-01-29 22:56:49",
+    "points": 655,
+    "dateModified": "2026-03-15 15:59:33",
     "forumTopicId": 12365,
     "hashes": [
       "40a15aac19e9cef7a533d6a565a4c92f"
@@ -2020,7 +2170,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35634,
     "hashes": []
   },
   {
@@ -2085,11 +2235,26 @@
     ]
   },
   {
+    "title": "~Hack~ Mario's Modules 2",
+    "id": 38414,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 35696,
+    "hashes": [
+      "76969fe0ed9dbdfd6e4451be6937cf80"
+    ]
+  },
+  {
     "title": "~Hack~ Mario's New Earth",
     "id": 11436,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/051696.png",
+    "imageIcon": "/Images/160881.png",
     "numAchievements": 53,
     "numLeaderboards": 4,
     "points": 400,
@@ -2145,6 +2310,21 @@
     ]
   },
   {
+    "title": "~Hack~ Master Quest -3: Mario Swims to China",
+    "id": 41393,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/156724.png",
+    "numAchievements": 11,
+    "numLeaderboards": 1,
+    "points": 165,
+    "dateModified": "2026-08-23 14:12:48",
+    "forumTopicId": 37230,
+    "hashes": [
+      "094c1673671e44ec9532601f2d101865"
+    ]
+  },
+  {
     "title": "~Hack~ Master Quest 2 Two: Best Buy Edition",
     "id": 24007,
     "consoleId": 2,
@@ -2179,12 +2359,12 @@
     "id": 25996,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/154690.png",
+    "numAchievements": 17,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 42,
+    "dateModified": "2026-10-11 05:41:53",
+    "forumTopicId": 37170,
     "hashes": [
       "5e89f9bc4f44af8a2fb3599515b08196"
     ]
@@ -2194,12 +2374,12 @@
     "id": 34453,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/129482.png",
+    "numAchievements": 10,
+    "numLeaderboards": 1,
+    "points": 73,
+    "dateModified": "2026-05-19 03:37:52",
+    "forumTopicId": 35794,
     "hashes": [
       "dee1b8da62561daed3049e59cd7d019a"
     ]
@@ -2230,9 +2410,7 @@
     "points": 0,
     "dateModified": null,
     "forumTopicId": 33733,
-    "hashes": [
-      "33d0b28ecde800f2a6528a2cd5fe2438"
-    ]
+    "hashes": []
   },
   {
     "title": "~Hack~ Octagon",
@@ -2243,7 +2421,7 @@
     "numAchievements": 10,
     "numLeaderboards": 1,
     "points": 88,
-    "dateModified": "2025-07-14 17:10:08",
+    "dateModified": "2026-02-16 17:49:40",
     "forumTopicId": 31580,
     "hashes": [
       "4522482322a50626ba1c11000a97cf28"
@@ -2418,6 +2596,37 @@
     ]
   },
   {
+    "title": "~Hack~ Paper Mario: Sacred Trio & Paper Mario: Mystical Mission",
+    "id": 38202,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 35142,
+    "hashes": [
+      "b7607867d517946902ccbafcd5263a8b",
+      "5942bc66e7a843bbd00540aad38d123c"
+    ]
+  },
+  {
+    "title": "~Hack~ Paper Mario: Star Nova",
+    "id": 38482,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/168931.png",
+    "numAchievements": 59,
+    "numLeaderboards": 0,
+    "points": 420,
+    "dateModified": "2026-11-01 15:59:45",
+    "forumTopicId": 35753,
+    "hashes": [
+      "714720e1f459b08113d9d86541818989"
+    ]
+  },
+  {
     "title": "~Hack~ Paper Mario: TTYD64",
     "id": 25610,
     "consoleId": 2,
@@ -2464,6 +2673,21 @@
     ]
   },
   {
+    "title": "~Hack~ Phi's Star Challenge",
+    "id": 38012,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/124603.png",
+    "numAchievements": 50,
+    "numLeaderboards": 1,
+    "points": 600,
+    "dateModified": "2026-02-19 02:06:06",
+    "forumTopicId": 34446,
+    "hashes": [
+      "1beaadc7b532ae9f6616126de0f19a8a"
+    ]
+  },
+  {
     "title": "~Hack~ Plutonium Mario 64",
     "id": 16761,
     "consoleId": 2,
@@ -2498,7 +2722,7 @@
     "id": 15385,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/043799.png",
+    "imageIcon": "/Images/170829.png",
     "numAchievements": 15,
     "numLeaderboards": 21,
     "points": 50,
@@ -2559,6 +2783,21 @@
     "id": 17585,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/125359.png",
+    "numAchievements": 24,
+    "numLeaderboards": 6,
+    "points": 150,
+    "dateModified": "2026-03-15 23:57:54",
+    "forumTopicId": 34810,
+    "hashes": [
+      "21baefba9738b3b7acd59b094f65643a"
+    ]
+  },
+  {
+    "title": "~Hack~ Quasi-Spatial Creation Nexus",
+    "id": 38229,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
     "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
@@ -2566,7 +2805,7 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "21baefba9738b3b7acd59b094f65643a"
+      "c75ebeb8e636d2c8f3501b4b7f62fef4"
     ]
   },
   {
@@ -2581,7 +2820,9 @@
     "dateModified": "2025-09-08 19:51:19",
     "forumTopicId": 15487,
     "hashes": [
-      "7d6426f22bedbba9f3b956d489d072ba"
+      "7d6426f22bedbba9f3b956d489d072ba",
+      "afb9119978a8040dc968c29a3baaa040",
+      "a0eb48ffaf4567ce1907e07a13a753be"
     ]
   },
   {
@@ -2695,12 +2936,12 @@
     "id": 33258,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/154041.png",
+    "numAchievements": 55,
+    "numLeaderboards": 4,
+    "points": 600,
+    "dateModified": "2026-08-11 19:35:16",
+    "forumTopicId": 36969,
     "hashes": [
       "264311945387cefac5dc35958a9ff379"
     ]
@@ -2729,7 +2970,7 @@
     "numAchievements": 64,
     "numLeaderboards": 3,
     "points": 338,
-    "dateModified": "2025-05-10 02:44:01",
+    "dateModified": "2026-02-18 02:41:36",
     "forumTopicId": 24726,
     "hashes": [
       "5104073c930d866287e733c1e7b1c7f5"
@@ -3171,10 +3412,10 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/119300.png",
-    "numAchievements": 0,
+    "numAchievements": 35,
     "numLeaderboards": 1,
-    "points": 0,
-    "dateModified": "2025-12-11 20:45:22",
+    "points": 202,
+    "dateModified": "2026-02-09 19:24:18",
     "forumTopicId": 32759,
     "hashes": [
       "cd741156226082dfcc16429b7074c081"
@@ -3204,7 +3445,7 @@
     "numAchievements": 99,
     "numLeaderboards": 8,
     "points": 900,
-    "dateModified": "2025-05-29 18:05:51",
+    "dateModified": "2026-03-18 04:30:10",
     "forumTopicId": 26434,
     "hashes": [
       "87ef6db345cb9c97c8089b7fdf6300ac",
@@ -3340,7 +3581,7 @@
     "numAchievements": 22,
     "numLeaderboards": 4,
     "points": 159,
-    "dateModified": "2025-04-19 01:29:16",
+    "dateModified": "2026-02-12 01:54:23",
     "forumTopicId": 28423,
     "hashes": [
       "4fcc91c6c815dd367328865114b6e184"
@@ -3371,7 +3612,7 @@
     "numAchievements": 47,
     "numLeaderboards": 0,
     "points": 370,
-    "dateModified": "2025-06-30 05:23:42",
+    "dateModified": "2026-02-26 19:03:03",
     "forumTopicId": 31297,
     "hashes": [
       "fa3598d383ab5042e61d359c20687d66"
@@ -3503,14 +3744,15 @@
     "id": 17503,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/084089.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/145569.png",
+    "numAchievements": 63,
+    "numLeaderboards": 1,
+    "points": 486,
+    "dateModified": "2026-07-13 18:40:50",
+    "forumTopicId": 36566,
     "hashes": [
-      "be3951d5b46e6670aa95c212d7dbda4b"
+      "25f2ad2da5d07b05c7bbdbea2b902056",
+      "e93e6c75a5e3f58dc59e94825a65f72e"
     ]
   },
   {
@@ -3552,7 +3794,7 @@
     "numAchievements": 50,
     "numLeaderboards": 3,
     "points": 420,
-    "dateModified": "2025-08-06 13:55:38",
+    "dateModified": "2026-02-07 01:08:36",
     "forumTopicId": 31463,
     "hashes": [
       "f2006e902bea8392f73de4c21a09b49a"
@@ -3627,7 +3869,7 @@
     "numAchievements": 18,
     "numLeaderboards": 1,
     "points": 80,
-    "dateModified": "2025-10-07 01:44:51",
+    "dateModified": "2026-02-16 14:18:24",
     "forumTopicId": 32649,
     "hashes": [
       "3f6f8a405bd953f617781f82f6cc9cd5"
@@ -3684,12 +3926,12 @@
     "id": 20019,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/084097.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/126057.png",
+    "numAchievements": 22,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 340,
+    "dateModified": "2026-03-24 14:37:39",
+    "forumTopicId": 35005,
     "hashes": [
       "794c405e19b0c92743f5ec60963725ab"
     ]
@@ -3719,7 +3961,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38575,
     "hashes": [
       "5741cf5daf4710dcb24fc970798ad73c"
     ]
@@ -3819,7 +4061,7 @@
     "id": 14357,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/087270.png",
+    "imageIcon": "/Images/165981.png",
     "numAchievements": 30,
     "numLeaderboards": 3,
     "points": 285,
@@ -3887,6 +4129,21 @@
     "forumTopicId": 9526,
     "hashes": [
       "9feee5da895fb2e115bb15d1c4a9f906"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Mario 64 Y-Scaled",
+    "id": 38575,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "08448a0a60e669a24ccfb9f3e3c14b1a"
     ]
   },
   {
@@ -4078,7 +4335,7 @@
     "numAchievements": 34,
     "numLeaderboards": 5,
     "points": 271,
-    "dateModified": "2025-10-11 19:11:18",
+    "dateModified": "2026-03-17 20:17:28",
     "forumTopicId": 26122,
     "hashes": [
       "0c32d33618bef36d349c331bfa88eb3a"
@@ -4097,6 +4354,21 @@
     "forumTopicId": 17995,
     "hashes": [
       "e79e83da7ead9f1988e6130e1d8fa115"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Mario 64: Rogue Chaos Edition",
+    "id": 46640,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4d627f33957e53ca7c1afdbd488282ad"
     ]
   },
   {
@@ -4119,7 +4391,7 @@
     "id": 12732,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/025042.png",
+    "imageIcon": "/Images/160902.png",
     "numAchievements": 13,
     "numLeaderboards": 0,
     "points": 136,
@@ -4195,10 +4467,10 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/104136.png",
-    "numAchievements": 71,
+    "numAchievements": 73,
     "numLeaderboards": 7,
-    "points": 489,
-    "dateModified": "2026-01-11 23:21:48",
+    "points": 509,
+    "dateModified": "2026-03-11 22:08:43",
     "forumTopicId": 12822,
     "hashes": [
       "e9ebf9b7627ab237110141c4d983bd11"
@@ -4269,7 +4541,7 @@
     "id": 11647,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/052022.png",
+    "imageIcon": "/Images/160903.png",
     "numAchievements": 54,
     "numLeaderboards": 2,
     "points": 467,
@@ -4284,7 +4556,7 @@
     "id": 11642,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/023704.png",
+    "imageIcon": "/Images/130316.png",
     "numAchievements": 17,
     "numLeaderboards": 1,
     "points": 154,
@@ -4310,6 +4582,21 @@
     ]
   },
   {
+    "title": "~Hack~ Super Mario 64: The Unknown Courses",
+    "id": 38622,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/130774.png",
+    "numAchievements": 40,
+    "numLeaderboards": 2,
+    "points": 505,
+    "dateModified": "2026-06-07 02:22:07",
+    "forumTopicId": 36110,
+    "hashes": [
+      "6c18bf903890d4a0f7ec76b53dadd3dd"
+    ]
+  },
+  {
     "title": "~Hack~ Super Mario 64: Through the Ages",
     "id": 19551,
     "consoleId": 2,
@@ -4330,10 +4617,10 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/041897.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 14,
+    "numLeaderboards": 1,
+    "points": 84,
+    "dateModified": "2026-04-24 18:11:11",
     "forumTopicId": 12309,
     "hashes": [
       "13c1775e88e67e48dfb7404401a7cddf"
@@ -4348,7 +4635,7 @@
     "numAchievements": 76,
     "numLeaderboards": 1,
     "points": 555,
-    "dateModified": "2026-01-28 22:49:07",
+    "dateModified": "2026-02-17 02:53:51",
     "forumTopicId": 34008,
     "hashes": [
       "b5ae14c8973591df1edeb3aca59d9bc8"
@@ -4359,7 +4646,7 @@
     "id": 13112,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/082137.png",
+    "imageIcon": "/Images/160880.png",
     "numAchievements": 101,
     "numLeaderboards": 3,
     "points": 600,
@@ -4486,7 +4773,7 @@
     "id": 17736,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/044820.png",
+    "imageIcon": "/Images/160907.png",
     "numAchievements": 38,
     "numLeaderboards": 2,
     "points": 272,
@@ -4517,7 +4804,7 @@
     "id": 14316,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/024881.png",
+    "imageIcon": "/Images/160906.png",
     "numAchievements": 36,
     "numLeaderboards": 1,
     "points": 424,
@@ -4536,7 +4823,7 @@
     "numAchievements": 64,
     "numLeaderboards": 13,
     "points": 460,
-    "dateModified": "2025-11-19 15:38:10",
+    "dateModified": "2026-03-22 15:48:40",
     "forumTopicId": 26680,
     "hashes": [
       "421463b72b2e817ef6d8201c7fa3632e"
@@ -4555,6 +4842,21 @@
     "forumTopicId": 25951,
     "hashes": [
       "1632cfe00a20ab50339ccb7d7df50537"
+    ]
+  },
+  {
+    "title": "~Hack~ Super Mario Astra",
+    "id": 41208,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c11553373015e65d41452cb97c1eec2c"
     ]
   },
   {
@@ -4638,13 +4940,13 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/039434.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 40,
+    "numLeaderboards": 2,
+    "points": 235,
+    "dateModified": "2026-02-26 20:06:39",
     "forumTopicId": 11703,
     "hashes": [
-      "392e6d6061855d32722935cf58c3d563"
+      "2613ed60f0851be77a7fdc26658e2b00"
     ]
   },
   {
@@ -4652,12 +4954,12 @@
     "id": 25375,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/129413.png",
+    "numAchievements": 44,
+    "numLeaderboards": 2,
+    "points": 360,
+    "dateModified": "2026-05-17 21:00:04",
+    "forumTopicId": 35869,
     "hashes": [
       "2d0af8e0bc9314dbc43243faccb33346"
     ]
@@ -4667,7 +4969,7 @@
     "id": 10781,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/060583.png",
+    "imageIcon": "/Images/171672.png",
     "numAchievements": 41,
     "numLeaderboards": 1,
     "points": 325,
@@ -4698,7 +5000,7 @@
     "id": 14351,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/025167.png",
+    "imageIcon": "/Images/160908.png",
     "numAchievements": 38,
     "numLeaderboards": 0,
     "points": 426,
@@ -4754,7 +5056,8 @@
       "5B5396190E4AFBB4D2D358A699522CB0",
       "80E5019C9DD12648F909B3A5715ED580",
       "da2689fb890854138c9390dd8f487cc0",
-      "dc25c74081244916a31472092d78a64d"
+      "dc25c74081244916a31472092d78a64d",
+      "b8d9edc42a0c58547469514b3b8e8234"
     ]
   },
   {
@@ -4824,10 +5127,10 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/120597.png",
-    "numAchievements": 0,
+    "numAchievements": 246,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 2726,
+    "dateModified": "2026-02-15 21:16:00",
     "forumTopicId": 28631,
     "hashes": [
       "f15d14c5ef263efc685ae09bc4a54d81",
@@ -5007,6 +5310,21 @@
     ]
   },
   {
+    "title": "~Hack~ Super Pario 64",
+    "id": 38379,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/128303.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "36090774bb18337f3316fb50e5615c2b"
+    ]
+  },
+  {
     "title": "~Hack~ Super Pinkgold Peach 64",
     "id": 22532,
     "consoleId": 2,
@@ -5075,10 +5393,11 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-09-06 16:17:26",
+    "forumTopicId": 37032,
     "hashes": [
-      "a195bccb68ba6cf6b1e0bafccf87b15f"
+      "2ebc9949aba4f6cabd38b54e749b1117",
+      "63d412a8281eb379c563fa4e2fb3594e"
     ]
   },
   {
@@ -5116,7 +5435,7 @@
     "id": 10471,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/046318.png",
+    "imageIcon": "/Images/128079.png",
     "numAchievements": 12,
     "numLeaderboards": 0,
     "points": 70,
@@ -5152,9 +5471,10 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 34250,
     "hashes": [
-      "2daad321c4a08ba0922a77fb4b259731"
+      "2daad321c4a08ba0922a77fb4b259731",
+      "f07c42cd482f28e4c6bde22fd5b211ad"
     ]
   },
   {
@@ -5185,6 +5505,21 @@
     "forumTopicId": 30306,
     "hashes": [
       "d7816ed415b4780f22654ec1d5d1e4a4"
+    ]
+  },
+  {
+    "title": "~Hack~ The Legend of Zelda: Curse Of Moonlight",
+    "id": 38334,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/127863.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6fd49b61df066261bd0a800a88606016"
     ]
   },
   {
@@ -5256,7 +5591,7 @@
     "numAchievements": 91,
     "numLeaderboards": 0,
     "points": 770,
-    "dateModified": "2024-12-18 00:28:59",
+    "dateModified": "2026-04-01 12:03:35",
     "forumTopicId": 15448,
     "hashes": [
       "104015bb08b9f6f26ce71ebd8e1c905e"
@@ -5309,7 +5644,8 @@
       "e5c3c8477abb0901915f52a3f41eaf3d",
       "e01e7afe6e6edc60bdc755ad4dfb717e",
       "680480a85e2985ed609d6dde913a2506",
-      "4e76858409fe32bca0e9fccc4f7bd4e1"
+      "4e76858409fe32bca0e9fccc4f7bd4e1",
+      "fc3135cff82ef17854c7c42133b71f00"
     ]
   },
   {
@@ -5321,7 +5657,7 @@
     "numAchievements": 78,
     "numLeaderboards": 5,
     "points": 537,
-    "dateModified": "2023-11-14 11:22:30",
+    "dateModified": "2026-02-01 12:56:28",
     "forumTopicId": 23815,
     "hashes": [
       "5027a00441943c0d6c54d5606243ba50",
@@ -5393,6 +5729,40 @@
     ]
   },
   {
+    "title": "~Hack~ The Legend of Zelda: Majora's Mask - Seahorse is Missing",
+    "id": 38636,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d48c066c652bbaffd8c242d1a307d26f",
+      "2ce24f68647fa2d0e5d99d558b4e0cd5",
+      "877fa5ab7b0b2de13ebda342c0effd99",
+      "0dfcec93bfd76820fd73d6f349ab6ca5",
+      "27a60ae8e5329fcdf057663c85e8e9c7"
+    ]
+  },
+  {
+    "title": "~Hack~ The Legend of Zelda: Majora's Mask Randomizer",
+    "id": 49856,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/173028.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 38562,
+    "hashes": [
+      "dfce22aceb1c9434ec30652910ba1054"
+    ]
+  },
+  {
     "title": "~Hack~ The Legend of Zelda: Master of Time",
     "id": 16509,
     "consoleId": 2,
@@ -5412,14 +5782,13 @@
     "id": 36940,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/163973.png",
+    "numAchievements": 60,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 500,
+    "dateModified": "2026-10-03 23:08:23",
+    "forumTopicId": 37678,
     "hashes": [
-      "c969ef7062920ffe6a976495b8d11553",
       "0620302a59c0a7cc67588a0444a19835"
     ]
   },
@@ -5439,18 +5808,18 @@
     ]
   },
   {
-    "title": "~Hack~ The Legend of Zelda: Ocarina of Time - Reality Estate",
-    "id": 37099,
+    "title": "~Hack~ The Legend of Zelda: Ocarina of Time - Chaos Edition",
+    "id": 38333,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/121150.png",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "fc3135cff82ef17854c7c42133b71f00"
+      "a36570b7acca0ac975c44c9376272572"
     ]
   },
   {
@@ -5590,6 +5959,21 @@
     ]
   },
   {
+    "title": "~Hack~ The Legend of Zelda: The Masca Festival",
+    "id": 38335,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/127717.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "8a1b505e6d49d0cbc49fcf6115f5c0ce"
+    ]
+  },
+  {
     "title": "~Hack~ The Legend of Zelda: The Missing Link",
     "id": 16504,
     "consoleId": 2,
@@ -5644,13 +6028,13 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/097877.png",
-    "numAchievements": 81,
-    "numLeaderboards": 9,
-    "points": 637,
-    "dateModified": "2025-01-11 16:24:34",
+    "numAchievements": 98,
+    "numLeaderboards": 10,
+    "points": 785,
+    "dateModified": "2026-08-31 17:29:34",
     "forumTopicId": 26661,
     "hashes": [
-      "097149c31ad58d2075e77e10e4d31f4a"
+      "fcc30542649d1c53d2175b6ede369e16"
     ]
   },
   {
@@ -5703,11 +6087,11 @@
     "id": 27400,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/112637.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/166541.png",
+    "numAchievements": 20,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 115,
+    "dateModified": "2026-10-24 18:30:15",
     "forumTopicId": 24490,
     "hashes": [
       "0364703ea861a5cf8beddb4a54ac3dac"
@@ -5749,13 +6133,12 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/113023.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 78,
+    "numLeaderboards": 12,
+    "points": 653,
+    "dateModified": "2026-04-22 02:45:26",
     "forumTopicId": 31068,
     "hashes": [
-      "01d211cec041905a4acd75822cee5cf1",
       "e541597c8e3eeeec81ae02e31eae77a8"
     ]
   },
@@ -5826,10 +6209,10 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/110892.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 12,
+    "numLeaderboards": 1,
+    "points": 80,
+    "dateModified": "2026-04-11 22:33:06",
     "forumTopicId": 30370,
     "hashes": [
       "7142aef068be455a721cd7fd2fd5d41c"
@@ -5843,7 +6226,7 @@
     "imageIcon": "/Images/052023.png",
     "numAchievements": 31,
     "numLeaderboards": 4,
-    "points": 190,
+    "points": 205,
     "dateModified": "2025-08-14 05:30:05",
     "forumTopicId": 11436,
     "hashes": [
@@ -5855,7 +6238,7 @@
     "id": 29780,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/159532.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5886,10 +6269,10 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/123908.png",
-    "numAchievements": 0,
+    "numAchievements": 215,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 4367,
+    "dateModified": "2026-02-13 17:36:10",
     "forumTopicId": 34227,
     "hashes": [
       "9f3bccc2d9b3f5ededcae5eef77df14d"
@@ -5915,7 +6298,7 @@
     "id": 30446,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/100110.png",
+    "imageIcon": "/Images/130212.png",
     "numAchievements": 15,
     "numLeaderboards": 1,
     "points": 300,
@@ -6020,12 +6403,12 @@
     "id": 36974,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128414.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-05-13 17:19:42",
+    "forumTopicId": 35471,
     "hashes": [
       "3beeb63994050d3fa6b4531058ad4eca"
     ]
@@ -6035,7 +6418,7 @@
     "id": 14157,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/024242.png",
+    "imageIcon": "/Images/160901.png",
     "numAchievements": 10,
     "numLeaderboards": 4,
     "points": 50,
@@ -6073,6 +6456,36 @@
     "forumTopicId": 14305,
     "hashes": [
       "032366b116ce1567ad79af1a1378ecfe"
+    ]
+  },
+  {
+    "title": "~Hack~ Wega's Challenge 64",
+    "id": 46668,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/168437.png",
+    "numAchievements": 6,
+    "numLeaderboards": 1,
+    "points": 69,
+    "dateModified": "2026-11-03 19:34:35",
+    "forumTopicId": 38270,
+    "hashes": [
+      "9a79700de9615ead21ed47771514ceed"
+    ]
+  },
+  {
+    "title": "~Hack~ Yoshi's Adventure 128: Attack of the Factory",
+    "id": 38100,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/125435.png",
+    "numAchievements": 42,
+    "numLeaderboards": 2,
+    "points": 300,
+    "dateModified": "2026-03-11 18:40:32",
+    "forumTopicId": 34815,
+    "hashes": [
+      "0b489162418f6453d9656aef2e4e163c"
     ]
   },
   {
@@ -6121,21 +6534,6 @@
     ]
   },
   {
-    "title": "~Hack~Mario Adventure 2",
-    "id": 36253,
-    "consoleId": 2,
-    "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/123212.png",
-    "numAchievements": 0,
-    "numLeaderboards": 29,
-    "points": 0,
-    "dateModified": "2026-01-28 11:26:50",
-    "forumTopicId": 33164,
-    "hashes": [
-      "65c7435cf98c28df7eecc37b648a1b0c"
-    ]
-  },
-  {
     "title": "~Homebrew~ 64Doom",
     "id": 24365,
     "consoleId": 2,
@@ -6181,6 +6579,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Dexanoid",
+    "id": 38103,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6d75719bfa6244c4591070d3f7356072"
+    ]
+  },
+  {
     "title": "~Homebrew~ Driving Strikers 64",
     "id": 33625,
     "consoleId": 2,
@@ -6210,6 +6623,21 @@
     "forumTopicId": null,
     "hashes": [
       "4f72168ef462293168c936589f10bc22"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Junk Runner 64",
+    "id": 38235,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6192a0354694377cb8852a4368638345"
     ]
   },
   {
@@ -6294,7 +6722,7 @@
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/073570.png",
     "numAchievements": 4,
-    "numLeaderboards": 2,
+    "numLeaderboards": 0,
     "points": 400,
     "dateModified": "2019-10-12 17:40:39",
     "forumTopicId": 9461,
@@ -6367,7 +6795,7 @@
     "id": 19102,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/127809.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6393,7 +6821,7 @@
     ]
   },
   {
-    "title": "~Prototype~ Doubutsu Banchou | Cubivore: Survival of the Fittest",
+    "title": "~Prototype~ Doubutsu Banchou",
     "id": 18135,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
@@ -6453,6 +6881,21 @@
     ]
   },
   {
+    "title": "~Prototype~ Ikazuchi no Gotoku: Choukousoku Igo",
+    "id": 47235,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/169114.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "708f6022eba77ed7cbb4f4e8c2f2b793"
+    ]
+  },
+  {
     "title": "~Prototype~ O.D.T.",
     "id": 30138,
     "consoleId": 2,
@@ -6472,7 +6915,7 @@
     "id": 30982,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/121397.png",
+    "imageIcon": "/Images/139547.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6502,7 +6945,7 @@
     "id": 29002,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124246.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6547,7 +6990,7 @@
     "id": 20395,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129882.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6586,6 +7029,19 @@
     "hashes": [
       "b88c172ed14f4acb43c4a352d71cc640"
     ]
+  },
+  {
+    "title": "~Z~ ~Hack~ The Legend of Zelda: Ocarina of Time - Reality Estate",
+    "id": 37099,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/121150.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": []
   },
   {
     "title": "~Z~ A Cheated ROM [N64]",
@@ -6899,6 +7355,19 @@
     ]
   },
   {
+    "title": "~Z~ Deprecated Page 39689",
+    "id": 39689,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": []
+  },
+  {
     "title": "~Z~ Kirby 64: The Crystal Shards [Subset - Multi]",
     "id": 11445,
     "consoleId": 2,
@@ -6992,12 +7461,12 @@
     "id": 24512,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/097056.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/131685.png",
+    "numAchievements": 53,
+    "numLeaderboards": 6,
+    "points": 361,
+    "dateModified": "2026-07-03 14:17:13",
+    "forumTopicId": 36271,
     "hashes": [
       "2cf9edb51ada9de2ae7ad9fd5acc5580"
     ]
@@ -7041,7 +7510,7 @@
     "numAchievements": 84,
     "numLeaderboards": 16,
     "points": 409,
-    "dateModified": "2025-11-06 00:39:08",
+    "dateModified": "2026-02-10 03:29:13",
     "forumTopicId": 16692,
     "hashes": [
       "7fd6bffb80f920e01ef869829d485ea3"
@@ -7052,7 +7521,7 @@
     "id": 10138,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/097058.png",
+    "imageIcon": "/Images/125656.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -7069,9 +7538,9 @@
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/025632.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 36,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-10-14 16:57:51",
     "forumTopicId": 8439,
     "hashes": [
       "72C7FFCEA6C1430616867616F5E9D51A"
@@ -7249,12 +7718,12 @@
     "id": 10150,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/097064.png",
+    "imageIcon": "/Images/163478.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37800,
     "hashes": [
       "874C7B7B365D2C20AAA1A0C90C93F9B8"
     ]
@@ -7266,16 +7735,16 @@
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/097065.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 12,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-10-11 04:08:51",
+    "forumTopicId": 37753,
     "hashes": [
       "EC39579F066A9714FF030D07DEC3C9D3"
     ]
   },
   {
-    "title": "Bakuretsu Muteki Bangaioh | Bangai-O",
+    "title": "Bakuretsu Muteki Bangaioh",
     "id": 10079,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
@@ -7506,7 +7975,7 @@
     "id": 10162,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/049329.png",
+    "imageIcon": "/Images/125239.png",
     "numAchievements": 24,
     "numLeaderboards": 0,
     "points": 950,
@@ -7661,7 +8130,7 @@
     "imageIcon": "/Images/097072.png",
     "numAchievements": 143,
     "numLeaderboards": 30,
-    "points": 1450,
+    "points": 1435,
     "dateModified": "2025-05-20 08:32:00",
     "forumTopicId": 28250,
     "hashes": [
@@ -7718,7 +8187,7 @@
     "id": 10667,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/091411.png",
+    "imageIcon": "/Images/131141.png",
     "numAchievements": 52,
     "numLeaderboards": 0,
     "points": 555,
@@ -7734,7 +8203,7 @@
     "id": 10159,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/091412.png",
+    "imageIcon": "/Images/131142.png",
     "numAchievements": 43,
     "numLeaderboards": 1,
     "points": 433,
@@ -7798,8 +8267,8 @@
     "imageIcon": "/Images/061457.png",
     "numAchievements": 31,
     "numLeaderboards": 13,
-    "points": 425,
-    "dateModified": "2020-07-05 08:40:20",
+    "points": 415,
+    "dateModified": "2026-04-12 00:04:56",
     "forumTopicId": 4747,
     "hashes": [
       "00327E0B5DF6DCE6DECC31353F33A3D3",
@@ -7807,7 +8276,7 @@
     ]
   },
   {
-    "title": "Charlie Blasts Territory",
+    "title": "Charlie Blast's Territory",
     "id": 11600,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
@@ -7948,10 +8417,10 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/109362.png",
-    "numAchievements": 0,
+    "numAchievements": 69,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2025-01-24 03:13:46",
+    "points": 493,
+    "dateModified": "2026-05-26 14:27:56",
     "forumTopicId": 4754,
     "hashes": [
       "05194D49C14E52055DF72A54D40791E1",
@@ -7997,7 +8466,7 @@
     "numAchievements": 102,
     "numLeaderboards": 61,
     "points": 504,
-    "dateModified": "2025-10-31 02:34:13",
+    "dateModified": "2026-04-13 14:05:12",
     "forumTopicId": 15469,
     "hashes": [
       "DB7A03B77D44DB81B8A3FCDFC4B72D8C"
@@ -8084,7 +8553,7 @@
     "id": 11530,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/044306.png",
+    "imageIcon": "/Images/169898.png",
     "numAchievements": 44,
     "numLeaderboards": 0,
     "points": 217,
@@ -8133,7 +8602,7 @@
     "numAchievements": 63,
     "numLeaderboards": 55,
     "points": 716,
-    "dateModified": "2026-01-25 00:14:07",
+    "dateModified": "2026-02-03 19:25:02",
     "forumTopicId": 26658,
     "hashes": [
       "772fa166e5db51effc77fb8d832ac4d2",
@@ -8161,7 +8630,7 @@
     "id": 10158,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/010834.png",
+    "imageIcon": "/Images/126742.png",
     "numAchievements": 44,
     "numLeaderboards": 36,
     "points": 540,
@@ -8208,26 +8677,24 @@
     "id": 37922,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/123441.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/129228.png",
+    "numAchievements": 58,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2026-01-22 07:40:58",
+    "points": 452,
+    "dateModified": "2026-03-14 05:13:53",
     "forumTopicId": 34094,
-    "hashes": [
-      "a3c9430bff6c608b11930ffb62d55c41"
-    ]
+    "hashes": []
   },
   {
-    "title": "Diddy Kong Racing [Subset - Multi]",
+    "title": "Diddy Kong Racing [Subset - Multiplayer]",
     "id": 22104,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/066868.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2025-02-12 15:32:26",
+    "imageIcon": "/Images/156328.png",
+    "numAchievements": 70,
+    "numLeaderboards": 20,
+    "points": 535,
+    "dateModified": "2026-07-24 18:49:12",
     "forumTopicId": 19815,
     "hashes": [
       "77684f6725229401042ca907b691f875"
@@ -8272,8 +8739,8 @@
     "imageIcon": "/Images/110715.png",
     "numAchievements": 128,
     "numLeaderboards": 7,
-    "points": 846,
-    "dateModified": "2026-01-16 20:01:37",
+    "points": 845,
+    "dateModified": "2026-03-11 18:43:20",
     "forumTopicId": 30894,
     "hashes": [
       "9ec41abf2519fc386cadd0731f6e868c"
@@ -8288,7 +8755,7 @@
     "numAchievements": 38,
     "numLeaderboards": 0,
     "points": 348,
-    "dateModified": "2026-01-28 22:48:03",
+    "dateModified": "2026-02-08 04:10:47",
     "forumTopicId": 30463,
     "hashes": [
       "7a04cedce4946034a2889e0d5d432baa"
@@ -8366,7 +8833,8 @@
     "dateModified": "2023-10-07 19:26:25",
     "forumTopicId": 22378,
     "hashes": [
-      "c2166455e94e89e9e3ab612b4377c443"
+      "c2166455e94e89e9e3ab612b4377c443",
+      "d0201f843ed0cf529963c5e86b9dd9c3"
     ]
   },
   {
@@ -8374,10 +8842,10 @@
     "id": 10835,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/027488.png",
-    "numAchievements": 72,
+    "imageIcon": "/Images/144955.png",
+    "numAchievements": 71,
     "numLeaderboards": 4,
-    "points": 948,
+    "points": 946,
     "dateModified": "2025-10-23 10:21:45",
     "forumTopicId": 6060,
     "hashes": [
@@ -8675,7 +9143,7 @@
     "id": 10463,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/097084.png",
+    "imageIcon": "/Images/156649.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8813,9 +9281,9 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/012056.png",
-    "numAchievements": 44,
+    "numAchievements": 0,
     "numLeaderboards": 0,
-    "points": 534,
+    "points": 0,
     "dateModified": "2025-09-09 11:36:48",
     "forumTopicId": 4730,
     "hashes": [
@@ -8835,8 +9303,6 @@
     "forumTopicId": 28941,
     "hashes": [
       "5270d98f9e67dc7ef354ece109c2a18f",
-      "4677619c31c5dfda8448308c558f480d",
-      "0ac7a16f8afcc03031835c89d095d7b9",
       "e2fe94804e7127eb6b78e25e8a775060"
     ]
   },
@@ -8899,6 +9365,19 @@
     "hashes": [
       "ab08abd00671025753fc354d939fd15d"
     ]
+  },
+  {
+    "title": "Glover [Subset - Crystal Ball Only]",
+    "id": 37980,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 34274,
+    "hashes": []
   },
   {
     "title": "Goemon: Mononoke Sugoroku",
@@ -9089,7 +9568,7 @@
     "id": 10469,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/020102.png",
+    "imageIcon": "/Images/127860.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -9165,10 +9644,10 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/121508.png",
-    "numAchievements": 0,
-    "numLeaderboards": 20,
-    "points": 0,
-    "dateModified": "2026-01-26 07:50:00",
+    "numAchievements": 60,
+    "numLeaderboards": 21,
+    "points": 405,
+    "dateModified": "2026-02-26 10:42:45",
     "forumTopicId": 31177,
     "hashes": [
       "464211abb602ee1005974d2d835a3bcf"
@@ -9198,7 +9677,7 @@
     "numAchievements": 77,
     "numLeaderboards": 35,
     "points": 521,
-    "dateModified": "2025-09-10 03:07:40",
+    "dateModified": "2026-04-11 19:08:10",
     "forumTopicId": 7639,
     "hashes": [
       "70DE1EAB508596B6BBEFD168B5D07194"
@@ -9372,21 +9851,6 @@
     ]
   },
   {
-    "title": "Japan Pro Golf Tour 64 | Nippon Puro Gorufu Tsua 64 (64DD)",
-    "id": 15386,
-    "consoleId": 2,
-    "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/097105.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": 20232,
-    "hashes": [
-      "9f797a9c704b5ebd04d6a2b036309af2"
-    ]
-  },
-  {
     "title": "Jeopardy!",
     "id": 10232,
     "consoleId": 2,
@@ -9395,7 +9859,7 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-05-05 04:32:03",
     "forumTopicId": 6102,
     "hashes": [
       "A45F7200537C0D928A88CBBA2DFEB680"
@@ -9607,7 +10071,7 @@
     "numAchievements": 38,
     "numLeaderboards": 8,
     "points": 475,
-    "dateModified": "2025-08-05 01:55:08",
+    "dateModified": "2026-02-12 02:44:03",
     "forumTopicId": 5349,
     "hashes": [
       "49060b34ad97bf8eb741e650130ffaf8",
@@ -9725,7 +10189,7 @@
     "id": 10934,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/066620.png",
+    "imageIcon": "/Images/160322.png",
     "numAchievements": 75,
     "numLeaderboards": 0,
     "points": 457,
@@ -9890,11 +10354,11 @@
     "id": 15381,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/081228.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/146565.png",
+    "numAchievements": 6,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 20,
+    "dateModified": "2026-07-14 04:37:30",
     "forumTopicId": 11894,
     "hashes": [
       "8485643e5830cd67ed4c0a5fd49e2491",
@@ -9957,7 +10421,7 @@
     "numAchievements": 72,
     "numLeaderboards": 18,
     "points": 692,
-    "dateModified": "2025-12-03 19:45:02",
+    "dateModified": "2026-01-31 19:39:13",
     "forumTopicId": 4521,
     "hashes": [
       "3A67D9986F54EB282924FCA4CD5F6DFF",
@@ -9988,7 +10452,7 @@
     "numAchievements": 33,
     "numLeaderboards": 4,
     "points": 425,
-    "dateModified": "2026-01-18 04:45:13",
+    "dateModified": "2026-04-14 17:44:51",
     "forumTopicId": 29326,
     "hashes": [
       "4d7a2bb8a2a33a7d5f634d979f6e601f"
@@ -10015,9 +10479,9 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/040160.png",
-    "numAchievements": 56,
+    "numAchievements": 55,
     "numLeaderboards": 7,
-    "points": 545,
+    "points": 540,
     "dateModified": "2025-08-21 01:41:01",
     "forumTopicId": 4726,
     "hashes": [
@@ -10048,7 +10512,7 @@
     "numAchievements": 72,
     "numLeaderboards": 11,
     "points": 755,
-    "dateModified": "2025-11-15 00:56:36",
+    "dateModified": "2026-02-11 15:16:03",
     "forumTopicId": 4526,
     "hashes": [
       "76A8BBC81BC2060EC99C9645867237CC"
@@ -10075,9 +10539,9 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/010690.png",
-    "numAchievements": 62,
+    "numAchievements": 61,
     "numLeaderboards": 4,
-    "points": 515,
+    "points": 490,
     "dateModified": "2023-03-06 06:29:48",
     "forumTopicId": 5919,
     "hashes": [
@@ -10164,12 +10628,12 @@
     "id": 10485,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/078349.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/127948.png",
+    "numAchievements": 30,
+    "numLeaderboards": 12,
+    "points": 205,
+    "dateModified": "2026-03-18 00:37:12",
+    "forumTopicId": 34759,
     "hashes": [
       "4f256146bac4a3dde5ad0d5f9c909251"
     ]
@@ -10179,7 +10643,7 @@
     "id": 10083,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/010649.png",
+    "imageIcon": "/Images/160126.png",
     "numAchievements": 55,
     "numLeaderboards": 53,
     "points": 525,
@@ -10590,7 +11054,7 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-11-26 18:27:12",
     "forumTopicId": 8495,
     "hashes": [
       "5E1940CA1236A76E8F2D15DE0414AE55"
@@ -10639,6 +11103,21 @@
     "forumTopicId": null,
     "hashes": [
       "E4EDD73CB036C6B143CEE9AEEED60341"
+    ]
+  },
+  {
+    "title": "NFL Blitz: Special Edition",
+    "id": 38042,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7e856fa8f743900feba5a4e28c234af7"
     ]
   },
   {
@@ -10774,6 +11253,21 @@
     "forumTopicId": 28080,
     "hashes": [
       "4116cf435db315a2481af8d1e9352feb"
+    ]
+  },
+  {
+    "title": "Nihon Pro Golf Tour 64 (64DD)",
+    "id": 15386,
+    "consoleId": 2,
+    "consoleName": "Nintendo 64",
+    "imageIcon": "/Images/097105.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 20232,
+    "hashes": [
+      "9f797a9c704b5ebd04d6a2b036309af2"
     ]
   },
   {
@@ -10920,11 +11414,13 @@
     "numAchievements": 87,
     "numLeaderboards": 4,
     "points": 840,
-    "dateModified": "2025-11-27 02:48:12",
+    "dateModified": "2026-03-09 00:09:57",
     "forumTopicId": 4701,
     "hashes": [
       "A722F8161FF489943191330BF8416496",
-      "AC6C61E0652075869190E168A838E803"
+      "AC6C61E0652075869190E168A838E803",
+      "df54f17fb84fb5b5bcf6aa9af65b0942",
+      "3b5c99f5e7dba06bf8237e58f6d4196b"
     ]
   },
   {
@@ -10936,7 +11432,7 @@
     "numAchievements": 100,
     "numLeaderboards": 1,
     "points": 905,
-    "dateModified": "2026-01-27 00:19:40",
+    "dateModified": "2026-04-04 19:30:11",
     "forumTopicId": 30225,
     "hashes": [
       "f901839bef29ccf84f5fd735680fe5d3",
@@ -11047,7 +11543,8 @@
     "dateModified": "2025-09-14 10:07:25",
     "forumTopicId": 5327,
     "hashes": [
-      "c46e087d966a35095df96799b0b4ffae"
+      "c46e087d966a35095df96799b0b4ffae",
+      "ea34a784b0f6380aedda81ef4cd3ece5"
     ]
   },
   {
@@ -11074,7 +11571,7 @@
     "numAchievements": 51,
     "numLeaderboards": 71,
     "points": 519,
-    "dateModified": "2025-10-24 03:14:19",
+    "dateModified": "2026-02-13 02:28:10",
     "forumTopicId": 4721,
     "hashes": [
       "FC3C9329B7CDD67CF7650ABF63B9A580"
@@ -11160,12 +11657,12 @@
     "id": 25403,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/080995.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/150554.png",
+    "numAchievements": 27,
+    "numLeaderboards": 1,
+    "points": 218,
+    "dateModified": "2026-10-20 16:57:00",
+    "forumTopicId": 36801,
     "hashes": [
       "91d74621ddef6d37fb845b3bc7059a38"
     ]
@@ -11246,7 +11743,7 @@
     ]
   },
   {
-    "title": "Quake 64",
+    "title": "Quake",
     "id": 10347,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
@@ -11374,8 +11871,8 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-12 06:21:48",
+    "forumTopicId": 36394,
     "hashes": [
       "f661889fdf65ddcd212e9fb53b2c8f50"
     ]
@@ -11415,7 +11912,7 @@
     "id": 10271,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/024514.png",
+    "imageIcon": "/Images/124206.png",
     "numAchievements": 144,
     "numLeaderboards": 0,
     "points": 891,
@@ -11584,7 +12081,7 @@
     "numAchievements": 31,
     "numLeaderboards": 3,
     "points": 219,
-    "dateModified": "2025-10-16 23:47:52",
+    "dateModified": "2026-03-07 15:15:24",
     "forumTopicId": 28269,
     "hashes": [
       "8C432235A57D34BC4A9B8B290E21E01E"
@@ -11614,7 +12111,7 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-05-21 19:07:59",
     "forumTopicId": 33720,
     "hashes": [
       "d0aa9d20a4b85fe514d2a3150d0133ea"
@@ -11659,7 +12156,7 @@
     "numAchievements": 50,
     "numLeaderboards": 0,
     "points": 380,
-    "dateModified": "2025-04-11 03:30:27",
+    "dateModified": "2026-03-03 05:20:57",
     "forumTopicId": 8344,
     "hashes": [
       "F015FC28E1D62A36B4EBF4C79CA8F285"
@@ -11731,7 +12228,7 @@
     "id": 10255,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/055462.png",
+    "imageIcon": "/Images/165395.png",
     "numAchievements": 74,
     "numLeaderboards": 0,
     "points": 540,
@@ -11827,7 +12324,7 @@
     "id": 10119,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/093936.png",
+    "imageIcon": "/Images/152471.png",
     "numAchievements": 74,
     "numLeaderboards": 8,
     "points": 833,
@@ -11835,7 +12332,7 @@
     "forumTopicId": 18149,
     "hashes": [
       "a0657bc99e169153fd46aeccfde748f3",
-      "ca19a4b2bae3b4950ff967ee9e0857ae"
+      "6e51b140a9b0c30d6f55ca7942a969fc"
     ]
   },
   {
@@ -11895,7 +12392,7 @@
     "numAchievements": 61,
     "numLeaderboards": 0,
     "points": 400,
-    "dateModified": "2025-08-15 05:03:10",
+    "dateModified": "2026-01-31 21:24:09",
     "forumTopicId": 6663,
     "hashes": [
       "1C494719032FF99382B167C43FB11762"
@@ -12140,7 +12637,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35978,
     "hashes": [
       "fa3a043997a3acdf17337385b126bc04"
     ]
@@ -12150,7 +12647,7 @@
     "id": 10003,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/112471.png",
+    "imageIcon": "/Images/126542.png",
     "numAchievements": 114,
     "numLeaderboards": 8,
     "points": 688,
@@ -12234,11 +12731,11 @@
     "id": 25863,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/082938.png",
+    "imageIcon": "/Images/169385.png",
     "numAchievements": 62,
     "numLeaderboards": 27,
     "points": 1046,
-    "dateModified": "2025-08-05 13:13:23",
+    "dateModified": "2026-03-23 22:29:05",
     "forumTopicId": 23550,
     "hashes": [
       "039c3361ae8556e3151cb49b2ed18114"
@@ -12297,7 +12794,7 @@
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/115220.png",
     "numAchievements": 56,
-    "numLeaderboards": 27,
+    "numLeaderboards": 26,
     "points": 468,
     "dateModified": "2026-01-14 15:22:29",
     "forumTopicId": 24407,
@@ -12313,7 +12810,7 @@
     "imageIcon": "/Images/121983.png",
     "numAchievements": 12,
     "numLeaderboards": 0,
-    "points": 450,
+    "points": 475,
     "dateModified": "2025-12-28 23:54:07",
     "forumTopicId": 33704,
     "hashes": [
@@ -12433,8 +12930,8 @@
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/045842.png",
     "numAchievements": 96,
-    "numLeaderboards": 13,
-    "points": 750,
+    "numLeaderboards": 5,
+    "points": 749,
     "dateModified": "2025-11-17 14:34:45",
     "forumTopicId": 5803,
     "hashes": [
@@ -12642,11 +13139,11 @@
     "id": 10124,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/115224.png",
+    "imageIcon": "/Images/156326.png",
     "numAchievements": 35,
     "numLeaderboards": 9,
     "points": 455,
-    "dateModified": "2026-01-20 02:59:13",
+    "dateModified": "2026-02-25 14:42:32",
     "forumTopicId": 4557,
     "hashes": [
       "aff424a1883dc7bb92c7b2ebe9342f85"
@@ -12828,7 +13325,7 @@
     "numAchievements": 52,
     "numLeaderboards": 0,
     "points": 600,
-    "dateModified": "2021-08-14 21:26:40",
+    "dateModified": "2026-02-23 16:48:30",
     "forumTopicId": 4843,
     "hashes": [
       "AE5107EFDD3C210E1EDD4ACD9B3CAC31"
@@ -13034,14 +13531,14 @@
     "id": 17774,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/097184.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/129989.png",
+    "numAchievements": 30,
+    "numLeaderboards": 6,
+    "points": 290,
+    "dateModified": "2026-08-05 02:28:16",
     "forumTopicId": 21494,
     "hashes": [
-      "6df0d6259261d0096c90bbc6aa037d8e"
+      "04e650b7742a69dae98f125d1b492d78"
     ]
   },
   {
@@ -13049,7 +13546,7 @@
     "id": 10526,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/097097.png",
+    "imageIcon": "/Images/129988.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13155,10 +13652,10 @@
     "consoleId": 2,
     "consoleName": "Nintendo 64",
     "imageIcon": "/Images/072265.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 20,
+    "numLeaderboards": 7,
+    "points": 82,
+    "dateModified": "2026-07-19 18:38:08",
     "forumTopicId": 6249,
     "hashes": [
       "2ABE36754E866B9B6C4BDCFFC1D11ABF"
@@ -13184,7 +13681,7 @@
     "id": 10532,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/052007.png",
+    "imageIcon": "/Images/130790.png",
     "numAchievements": 50,
     "numLeaderboards": 36,
     "points": 666,
@@ -13199,7 +13696,7 @@
     "id": 10131,
     "consoleId": 2,
     "consoleName": "Nintendo 64",
-    "imageIcon": "/Images/010726.png",
+    "imageIcon": "/Images/168195.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,

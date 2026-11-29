@@ -377,15 +377,15 @@
     ]
   },
   {
-    "title": "Bust-A-Move Pocket | Puzzle Bobble Mini",
+    "title": "Bust-A-Move Pocket",
     "id": 11573,
     "consoleId": 14,
     "consoleName": "Neo Geo Pocket",
-    "imageIcon": "/Images/049407.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/127968.png",
+    "numAchievements": 24,
+    "numLeaderboards": 1,
+    "points": 235,
+    "dateModified": "2026-04-19 17:48:14",
     "forumTopicId": 22120,
     "hashes": [
       "d91fd1c6c941bc2bde4ada3580fe408f"
@@ -426,7 +426,7 @@
     "id": 11692,
     "consoleId": 14,
     "consoleName": "Neo Geo Pocket",
-    "imageIcon": "/Images/068923.png",
+    "imageIcon": "/Images/172004.png",
     "numAchievements": 22,
     "numLeaderboards": 1,
     "points": 214,
@@ -519,7 +519,7 @@
     "id": 29753,
     "consoleId": 14,
     "consoleName": "Neo Geo Pocket",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171372.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -534,7 +534,7 @@
     "id": 29754,
     "consoleId": 14,
     "consoleName": "Neo Geo Pocket",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171373.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -624,9 +624,9 @@
     "id": 17338,
     "consoleId": 14,
     "consoleName": "Neo Geo Pocket",
-    "imageIcon": "/Images/057462.png",
+    "imageIcon": "/Images/130737.png",
     "numAchievements": 81,
-    "numLeaderboards": 0,
+    "numLeaderboards": 15,
     "points": 550,
     "dateModified": "2026-01-29 17:41:34",
     "forumTopicId": 16343,
@@ -727,7 +727,7 @@
     ]
   },
   {
-    "title": "Melon-chan no Seichou Nikki | Melon-chan's Growth Diary",
+    "title": "Melon-chan no Seichou Nikki",
     "id": 14698,
     "consoleId": 14,
     "consoleName": "Neo Geo Pocket",
@@ -761,7 +761,7 @@
     "id": 11691,
     "consoleId": 14,
     "consoleName": "Neo Geo Pocket",
-    "imageIcon": "/Images/015974.png",
+    "imageIcon": "/Images/137136.png",
     "numAchievements": 62,
     "numLeaderboards": 2,
     "points": 288,
@@ -776,7 +776,7 @@
     "id": 11766,
     "consoleId": 14,
     "consoleName": "Neo Geo Pocket",
-    "imageIcon": "/Images/055068.png",
+    "imageIcon": "/Images/137137.png",
     "numAchievements": 141,
     "numLeaderboards": 0,
     "points": 692,
@@ -1145,7 +1145,7 @@
     "dateModified": "2023-06-20 13:56:50",
     "forumTopicId": 8767,
     "hashes": [
-      "81d3c10271ad5b09032dd00321b41aa0"
+      "9a58387d2110138dbcb7199e208174da"
     ]
   },
   {
@@ -1240,6 +1240,21 @@
     ]
   },
   {
+    "title": "Renketsu Puzzle Tsunagete Pon!",
+    "id": 38902,
+    "consoleId": 14,
+    "consoleName": "Neo Geo Pocket",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9330c9a7bbd6a7dc5b5963a5b7623443"
+    ]
+  },
+  {
     "title": "Rockman Battle & Fighters",
     "id": 12895,
     "consoleId": 14,
@@ -1278,10 +1293,10 @@
     "consoleId": 14,
     "consoleName": "Neo Geo Pocket",
     "imageIcon": "/Images/092527.png",
-    "numAchievements": 0,
+    "numAchievements": 26,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 205,
+    "dateModified": "2026-10-25 10:14:02",
     "forumTopicId": 30482,
     "hashes": [
       "d13f954b2f1c703bdf857837c24e332e"
@@ -1385,7 +1400,7 @@
     "id": 11719,
     "consoleId": 14,
     "consoleName": "Neo Geo Pocket",
-    "imageIcon": "/Images/059550.png",
+    "imageIcon": "/Images/126638.png",
     "numAchievements": 37,
     "numLeaderboards": 1,
     "points": 530,
@@ -1448,12 +1463,13 @@
     "consoleId": 14,
     "consoleName": "Neo Geo Pocket",
     "imageIcon": "/Images/105531.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "numAchievements": 98,
+    "numLeaderboards": 5,
+    "points": 589,
+    "dateModified": "2026-03-21 21:28:31",
     "forumTopicId": 20825,
     "hashes": [
+      "7dc5073a7a3de1c87a69be5941dff1f9",
       "83fa4cb3c629aa57c12f9cec52c5a53d"
     ]
   }

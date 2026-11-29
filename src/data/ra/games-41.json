@@ -60,6 +60,21 @@
     ]
   },
   {
+    "title": "~Hack~ Seen in Liberty City",
+    "id": 38270,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e5004c8e979e29f602aeded4604d0b60"
+    ]
+  },
+  {
     "title": "~Hack~ Tactics Ogre: Let Us Cling Together - One Vision",
     "id": 25179,
     "consoleId": 41,
@@ -117,6 +132,36 @@
     "forumTopicId": 26523,
     "hashes": [
       "eae2c30852ee23d74bbead7e446c70f8"
+    ]
+  },
+  {
+    "title": "~Homebrew~ ~Prototype~ Touhou Imitation Style",
+    "id": 37981,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/156547.png",
+    "numAchievements": 54,
+    "numLeaderboards": 24,
+    "points": 820,
+    "dateModified": "2026-08-16 17:37:29",
+    "forumTopicId": 34342,
+    "hashes": [
+      "94d2eb37a05cc08185dff731bf5f5ab0"
+    ]
+  },
+  {
+    "title": "~Homebrew~ ~Prototype~ Touhou Imitation Style [Subset - Lunatic Clears]",
+    "id": 41315,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/155565.png",
+    "numAchievements": 16,
+    "numLeaderboards": 10,
+    "points": 640,
+    "dateModified": "2026-08-22 23:05:19",
+    "forumTopicId": 37209,
+    "hashes": [
+      "ea9a1800fc551a70142bebcc3b62e22f"
     ]
   },
   {
@@ -211,6 +256,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Castle Wars",
+    "id": 41193,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5b72f2cf0639cc4e1cd62689b5fafc5a"
+    ]
+  },
+  {
     "title": "~Homebrew~ Cave Story",
     "id": 29730,
     "consoleId": 41,
@@ -219,7 +279,7 @@
     "numAchievements": 183,
     "numLeaderboards": 25,
     "points": 1400,
-    "dateModified": "2026-01-15 04:42:04",
+    "dateModified": "2026-03-17 04:00:03",
     "forumTopicId": 27993,
     "hashes": [
       "e9bcdc2bc634a5ffaa3a06a0226d9c8c",
@@ -272,6 +332,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Chicken Invaders Portable",
+    "id": 38035,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/149916.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "f700bfa2491aa243aae00bc5f7938481"
+    ]
+  },
+  {
     "title": "~Homebrew~ Clever Frog",
     "id": 30085,
     "consoleId": 41,
@@ -321,11 +396,11 @@
     "id": 36934,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/124635.png",
+    "numAchievements": 11,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 46,
+    "dateModified": "2026-02-19 22:43:59",
     "forumTopicId": 33331,
     "hashes": [
       "3159992a4320bffedc9399d45782cd61"
@@ -430,7 +505,7 @@
     "numAchievements": 10,
     "numLeaderboards": 0,
     "points": 50,
-    "dateModified": "2026-01-29 18:04:18",
+    "dateModified": "2026-02-07 06:12:06",
     "forumTopicId": 23697,
     "hashes": [
       "fdfca64df08f378ccdf04383ef19a8ae"
@@ -475,7 +550,7 @@
     "numAchievements": 15,
     "numLeaderboards": 0,
     "points": 241,
-    "dateModified": "2024-07-17 05:00:43",
+    "dateModified": "2026-03-29 00:31:30",
     "forumTopicId": 23703,
     "hashes": [
       "60af4ef75aec6b7b4bcf3883ab6ed2cc"
@@ -722,6 +797,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Minicraft PSP",
+    "id": 38651,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/130387.png",
+    "numAchievements": 57,
+    "numLeaderboards": 1,
+    "points": 126,
+    "dateModified": "2026-06-06 16:37:14",
+    "forumTopicId": 36143,
+    "hashes": [
+      "c0d1b9f23c9b24157269fa8ae0373745"
+    ]
+  },
+  {
     "title": "~Homebrew~ Nazi Zombies: Portable",
     "id": 32922,
     "consoleId": 41,
@@ -797,6 +887,96 @@
     ]
   },
   {
+    "title": "~Homebrew~ Shadow Warrior",
+    "id": 38129,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "dea213a876c910dd0d6913a35eb89d19"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Slender PSP",
+    "id": 38493,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/129139.png",
+    "numAchievements": 8,
+    "numLeaderboards": 4,
+    "points": 50,
+    "dateModified": "2026-05-12 01:23:44",
+    "forumTopicId": 35837,
+    "hashes": [
+      "53b37b2bb2397ea3101530b77bb92bac"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Slender: Files",
+    "id": 38535,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "66831bc77d605852ac5e5ba2ecbc924d"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Slender: The Eight Pages",
+    "id": 38536,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e7ea172fe5d2f98019eb37ad60cff34a"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Slendytubbies 2D",
+    "id": 38537,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "754cb15a437b7f721ccb2e8dead01c54"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Subway Surfers",
+    "id": 46379,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/168021.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "ab615cfbdb72207c88bce1412ea3d336"
+    ]
+  },
+  {
     "title": "~Homebrew~ Super Luigi Fighter",
     "id": 30083,
     "consoleId": 41,
@@ -812,17 +992,49 @@
     ]
   },
   {
+    "title": "~Homebrew~ Super Mario War",
+    "id": 38018,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/124464.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2026-04-13 18:11:01",
+    "forumTopicId": 34500,
+    "hashes": [
+      "d61377c6139e86814a28fa1460331899"
+    ]
+  },
+  {
     "title": "~Homebrew~ Syobon Action",
     "id": 26981,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/114752.png",
-    "numAchievements": 0,
+    "numAchievements": 35,
+    "numLeaderboards": 13,
+    "points": 420,
+    "dateModified": "2026-02-26 11:22:05",
+    "forumTopicId": 34344,
+    "hashes": [
+      "3b970aa70d18538b8f31ec5c92a18b6b"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Syobon Action [Subset - Random Mode]",
+    "id": 38398,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/128286.png",
+    "numAchievements": 10,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": []
+    "points": 90,
+    "dateModified": "2026-04-27 16:07:17",
+    "forumTopicId": 35630,
+    "hashes": [
+      "a8b817aae79c81faa1ba7320a9511a17"
+    ]
   },
   {
     "title": "~Homebrew~ The Binding of Isaac: Rebirth",
@@ -837,6 +1049,21 @@
     "forumTopicId": 26982,
     "hashes": [
       "bab91e3fae443ff7c7c6241defad1b57"
+    ]
+  },
+  {
+    "title": "~Homebrew~ The Embodiment of Scarlet Hair Portable: I'm Lovin' It",
+    "id": 38577,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/129691.png",
+    "numAchievements": 6,
+    "numLeaderboards": 2,
+    "points": 45,
+    "dateModified": "2026-05-24 11:06:19",
+    "forumTopicId": 36036,
+    "hashes": [
+      "8f33b7f1264333fffeb8ca651c7304d6"
     ]
   },
   {
@@ -943,6 +1170,36 @@
     ]
   },
   {
+    "title": "~Prototype~ Battle Vs. Chess",
+    "id": 20874,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "64c901152fcb4b74dd23490534f0c2d2"
+    ]
+  },
+  {
+    "title": "~Prototype~ Duke Nukem: Critical Mass",
+    "id": 38421,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/128598.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "58974999b8650fa1758e8f3d921926ec"
+    ]
+  },
+  {
     "title": "~Prototype~ Isle of Minno",
     "id": 18171,
     "consoleId": 41,
@@ -988,6 +1245,21 @@
     ]
   },
   {
+    "title": "~Prototype~ Tomb Raider: 10th Anniversary Edition",
+    "id": 38675,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/130820.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2c4146754412dcadfd9b19ab79b35cd9"
+    ]
+  },
+  {
     "title": "~Unlicensed~ Divi-Dead",
     "id": 37647,
     "consoleId": 41,
@@ -1001,6 +1273,32 @@
     "hashes": [
       "e10a2bbdbb9191d6cffbd0c6ffce567a"
     ]
+  },
+  {
+    "title": "~Z~ Bleach: Heat the Soul 7 [Subset - DLC Normal and Battle Royale]",
+    "id": 20241,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/060478.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2022-12-21 02:46:58",
+    "forumTopicId": 17500,
+    "hashes": []
+  },
+  {
+    "title": "~Z~ Deprecated Page 28084",
+    "id": 28084,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": []
   },
   {
     "title": "007: From Russia with Love",
@@ -1067,7 +1365,7 @@
     "id": 18332,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/144249.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1129,7 +1427,7 @@
     "id": 18378,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/136241.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1146,7 +1444,7 @@
     "id": 32641,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/150654.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1176,7 +1474,7 @@
     "id": 28079,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/136652.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1191,7 +1489,7 @@
     "id": 21510,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/078593.png",
+    "imageIcon": "/Images/129138.png",
     "numAchievements": 15,
     "numLeaderboards": 10,
     "points": 123,
@@ -1241,7 +1539,7 @@
     "numAchievements": 80,
     "numLeaderboards": 0,
     "points": 475,
-    "dateModified": "2026-01-13 00:42:44",
+    "dateModified": "2026-02-26 01:28:45",
     "forumTopicId": 31142,
     "hashes": [
       "e325415639128477867df7310817d5b2",
@@ -1258,9 +1556,10 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 36578,
     "hashes": [
-      "1ceab5df977adc63c953053eb3296698"
+      "1ceab5df977adc63c953053eb3296698",
+      "11b6f6177c86f563775c6cd8771d8275"
     ]
   },
   {
@@ -1279,11 +1578,41 @@
     ]
   },
   {
+    "title": "Accel World: Gin'yoku no Kakusei",
+    "id": 41171,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "dcfd6aca74bdd434e5707f85bd37bd19"
+    ]
+  },
+  {
+    "title": "Accel World: Kasoku no Chouten",
+    "id": 41170,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "081163caa02fd7f89ef4c8cfb71f2b49"
+    ]
+  },
+  {
     "title": "Ace Armstrong vs the Alien Scumbags",
     "id": 2147,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/136997.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1302,7 +1631,7 @@
     "imageIcon": "/Images/117973.png",
     "numAchievements": 144,
     "numLeaderboards": 60,
-    "points": 1250,
+    "points": 1265,
     "dateModified": "2025-10-30 02:09:10",
     "forumTopicId": 30876,
     "hashes": [
@@ -1314,14 +1643,14 @@
     "id": 18534,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/133723.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38016,
     "hashes": [
-      "25343f2149f6e8efa16ec2783ef2d346"
+      "8fb6d6869f96f01c10850ca7bafae371"
     ]
   },
   {
@@ -1329,7 +1658,7 @@
     "id": 2164,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/161877.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -1401,7 +1730,7 @@
     ]
   },
   {
-    "title": "Aero Racer | Rocket Racing",
+    "title": "Aero Racer",
     "id": 26931,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
@@ -1470,7 +1799,7 @@
     "numAchievements": 37,
     "numLeaderboards": 9,
     "points": 247,
-    "dateModified": "2025-09-02 12:58:34",
+    "dateModified": "2026-03-28 17:17:58",
     "forumTopicId": 27358,
     "hashes": [
       "9b3210dcc50cd879496b0b89d5af1fc8"
@@ -1567,7 +1896,7 @@
     ]
   },
   {
-    "title": "Akiba's Trip",
+    "title": "Akiba's Trip Plus",
     "id": 19878,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
@@ -1644,6 +1973,21 @@
     ]
   },
   {
+    "title": "All Kamen Rider: Rider Generation 2",
+    "id": 38693,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "caf7d957b567034a5f6cbdce3543bc0e"
+    ]
+  },
+  {
     "title": "Ambassador Kane",
     "id": 18380,
     "consoleId": 41,
@@ -1708,12 +2052,12 @@
     "id": 18503,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/168484.png",
+    "numAchievements": 28,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 154,
+    "dateModified": "2026-11-03 19:17:21",
+    "forumTopicId": 38167,
     "hashes": [
       "e763bbb178348b5695bd0c4a712433cb"
     ]
@@ -1815,11 +2159,11 @@
     "id": 2193,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/050906.png",
+    "imageIcon": "/Images/125956.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 73,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-09-11 10:19:20",
     "forumTopicId": 14485,
     "hashes": [
       "7f91ba17b2ef1781777e69d3fe7a960a",
@@ -1908,7 +2252,7 @@
     "id": 31088,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/140600.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2035,9 +2379,26 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
+    "forumTopicId": 38432,
+    "hashes": [
+      "433e7bfccf389d9d85d25924eed0b7d7",
+      "95a6283feccd03ca7aa7abcf42f6b201"
+    ]
+  },
+  {
+    "title": "Arthur and the Invisibles",
+    "id": 46278,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "433e7bfccf389d9d85d25924eed0b7d7"
+      "9027a5e76a092b6ead60fd0b9abd654a",
+      "66d12dfdd6edafc0b071793bc6b530e5"
     ]
   },
   {
@@ -2105,7 +2466,7 @@
     "id": 22487,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/164048.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2128,6 +2489,36 @@
     "forumTopicId": null,
     "hashes": [
       "6fa03a28acc247f5fff47fc58beae67e"
+    ]
+  },
+  {
+    "title": "Atelier Elkrone: Dear for Otomate",
+    "id": 37985,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "378ab3a65665b30bca0eda4cb6e4ca5c"
+    ]
+  },
+  {
+    "title": "Atelier Judie: Gramnad no Renkinjutsushi - Toraware no Moribito",
+    "id": 38728,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "63b6482c1daec4f729a8264c1ada89d2"
     ]
   },
   {
@@ -2268,6 +2659,21 @@
     ]
   },
   {
+    "title": "Bakumatsu Rock: Ultra Soul",
+    "id": 37984,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "febfb74635bf00be2244ffe0510fd0d4"
+    ]
+  },
+  {
     "title": "Ballpen Koujou 2",
     "id": 31161,
     "consoleId": 41,
@@ -2359,6 +2765,22 @@
     ]
   },
   {
+    "title": "Battle Dodgeball 3",
+    "id": 45037,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b6b1cc64a6083e288ca49f62f7714711",
+      "5367a3f1777f091d558cfbe590f3d8ec"
+    ]
+  },
+  {
     "title": "Battle Poker",
     "id": 31156,
     "consoleId": 41,
@@ -2405,8 +2827,8 @@
     ]
   },
   {
-    "title": "Battle Vs. Chess",
-    "id": 20874,
+    "title": "Battle Spirits: Heroes Soul",
+    "id": 38964,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/000001.png",
@@ -2416,7 +2838,22 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "64c901152fcb4b74dd23490534f0c2d2"
+      "59e254148297fd5a605f181aa65be8da"
+    ]
+  },
+  {
+    "title": "Battle Spirits: Kiseki no Hasha",
+    "id": 38965,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7cb8f12e3e8e8e080dee6c0d57489259"
     ]
   },
   {
@@ -2470,7 +2907,7 @@
     "id": 27482,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/162000.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2545,7 +2982,7 @@
     "id": 18137,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/138338.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -2877,21 +3314,6 @@
     ]
   },
   {
-    "title": "Bleach: Heat the Soul 7 [Subset - DLC Normal and Battle Royale]",
-    "id": 20241,
-    "consoleId": 41,
-    "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/060478.png",
-    "numAchievements": 85,
-    "numLeaderboards": 0,
-    "points": 85,
-    "dateModified": "2022-12-21 02:46:58",
-    "forumTopicId": 17500,
-    "hashes": [
-      "227397e64bf77c2966d11a858293e615"
-    ]
-  },
-  {
     "title": "Bleach: Soul Carnival",
     "id": 27576,
     "consoleId": 41,
@@ -2988,7 +3410,7 @@
     "id": 18658,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/139006.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -3041,6 +3463,21 @@
     "forumTopicId": 22866,
     "hashes": [
       "cee6b95bb1eeba85309e024456eefc8c"
+    ]
+  },
+  {
+    "title": "Blue Roses: Yousei to Aoi Hitomi no Senshitachi",
+    "id": 38497,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "fbdb3b39b4b6a5eb8b88296920da526c"
     ]
   },
   {
@@ -3127,7 +3564,7 @@
     "numAchievements": 66,
     "numLeaderboards": 1,
     "points": 400,
-    "dateModified": "2026-01-02 20:11:56",
+    "dateModified": "2026-02-27 01:26:31",
     "forumTopicId": 33091,
     "hashes": [
       "ede0ea1876b60e0c1935b1067e7ef4bd"
@@ -3292,10 +3729,10 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/093482.png",
-    "numAchievements": 0,
+    "numAchievements": 74,
     "numLeaderboards": 1,
-    "points": 0,
-    "dateModified": "2026-01-24 07:25:59",
+    "points": 652,
+    "dateModified": "2026-03-22 18:50:29",
     "forumTopicId": 26444,
     "hashes": [
       "a9be98c4442b918766dd72bc6be5449a"
@@ -3336,14 +3773,29 @@
     "id": 3044,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/064274.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2023-05-27 01:07:39",
+    "imageIcon": "/Images/124102.png",
+    "numAchievements": 178,
+    "numLeaderboards": 4,
+    "points": 1220,
+    "dateModified": "2026-08-09 02:56:15",
     "forumTopicId": 18708,
     "hashes": [
       "3bada47b4163a03381e89a04fc898af2"
+    ]
+  },
+  {
+    "title": "Breath of Fire III [Subset - Challenge Runs]",
+    "id": 49329,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/170974.png",
+    "numAchievements": 93,
+    "numLeaderboards": 0,
+    "points": 830,
+    "dateModified": "2026-11-21 02:37:33",
+    "forumTopicId": 38458,
+    "hashes": [
+      "d8eabdaa706e5f84b552df1245188573"
     ]
   },
   {
@@ -3382,9 +3834,9 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/108524.png",
-    "numAchievements": 63,
+    "numAchievements": 62,
     "numLeaderboards": 0,
-    "points": 412,
+    "points": 402,
     "dateModified": "2025-02-28 10:56:50",
     "forumTopicId": 29900,
     "hashes": [
@@ -3516,6 +3968,21 @@
     ]
   },
   {
+    "title": "Busou Shinki: Battle Masters Mk. 2",
+    "id": 38097,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "5c87437d53be7081d3c29924880a76e0"
+    ]
+  },
+  {
     "title": "Bust-A-Move Deluxe",
     "id": 2365,
     "consoleId": 41,
@@ -3588,6 +4055,21 @@
     "forumTopicId": null,
     "hashes": [
       "fde214668c084f1a482d3a4f236887c4"
+    ]
+  },
+  {
+    "title": "Buzz! Quiz World",
+    "id": 47230,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "391e4f40584fbd8b76b624cddedbfa56"
     ]
   },
   {
@@ -3674,10 +4156,11 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-22 04:46:40",
+    "forumTopicId": 38142,
     "hashes": [
-      "d7876edbcd6a928e4b89a668e55f0645"
+      "d7876edbcd6a928e4b89a668e55f0645",
+      "cf1142cb5ea542ff3cac50a83c0439ce"
     ]
   },
   {
@@ -3689,7 +4172,7 @@
     "numAchievements": 7,
     "numLeaderboards": 1,
     "points": 101,
-    "dateModified": "2022-11-28 23:13:59",
+    "dateModified": "2026-02-10 13:32:46",
     "forumTopicId": 18109,
     "hashes": [
       "2db9d0e5ecf6feaa559695cd2cea1b6e"
@@ -3788,11 +4271,26 @@
     ]
   },
   {
+    "title": "Carnage Heart Portable",
+    "id": 38736,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/136195.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9deea911c7791e733614ee4298293c80"
+    ]
+  },
+  {
     "title": "Carnivores: Dinosaur Hunter",
     "id": 17977,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/048589.png",
+    "imageIcon": "/Images/124429.png",
     "numAchievements": 50,
     "numLeaderboards": 0,
     "points": 425,
@@ -3807,7 +4305,7 @@
     "id": 25694,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/082520.png",
+    "imageIcon": "/Images/124428.png",
     "numAchievements": 43,
     "numLeaderboards": 11,
     "points": 335,
@@ -3901,7 +4399,7 @@
     "numAchievements": 191,
     "numLeaderboards": 32,
     "points": 1570,
-    "dateModified": "2026-01-02 10:10:27",
+    "dateModified": "2026-03-13 11:19:09",
     "forumTopicId": 13800,
     "hashes": [
       "59b37df8ade6d7020391eb96a5acd549"
@@ -3997,6 +4495,22 @@
     "hashes": [
       "d145797321add277ba4dd2e60d35c68e",
       "3535ef82436d523dcc7749819ebb15b1"
+    ]
+  },
+  {
+    "title": "Chessmaster: The Art of Learning",
+    "id": 45038,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "912327e2f7469709deccc3d24f7dcc40",
+      "d0353139895da68e6e1f7ad1d257701b"
     ]
   },
   {
@@ -4186,14 +4700,15 @@
     "id": 34172,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/161942.png",
+    "numAchievements": 36,
+    "numLeaderboards": 23,
+    "points": 286,
+    "dateModified": "2026-10-02 09:25:47",
+    "forumTopicId": 37668,
     "hashes": [
-      "1e6fffb80615fa7f83c0cf7b7356c6cd"
+      "1e6fffb80615fa7f83c0cf7b7356c6cd",
+      "1c850ffc7b5ec299dfd1bf70ce02882e"
     ]
   },
   {
@@ -4400,13 +4915,14 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/083352.png",
-    "numAchievements": 0,
+    "numAchievements": 31,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 84,
+    "dateModified": "2026-06-14 08:50:40",
+    "forumTopicId": 35806,
     "hashes": [
-      "afcddc602f5d0022698cdeb0ccf8e129"
+      "afcddc602f5d0022698cdeb0ccf8e129",
+      "03d394421dea1cfbc260b429cf109284"
     ]
   },
   {
@@ -4477,7 +4993,7 @@
     "imageIcon": "/Images/081068.png",
     "numAchievements": 76,
     "numLeaderboards": 23,
-    "points": 491,
+    "points": 516,
     "dateModified": "2024-10-13 16:54:07",
     "forumTopicId": 28042,
     "hashes": [
@@ -4564,14 +5080,15 @@
     "id": 36647,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/129778.png",
+    "numAchievements": 20,
+    "numLeaderboards": 8,
+    "points": 70,
+    "dateModified": "2026-05-31 01:04:59",
+    "forumTopicId": 36064,
     "hashes": [
-      "1040cb74b1532e801176adf93ceb8a67"
+      "1040cb74b1532e801176adf93ceb8a67",
+      "0aec6dcd52f48dde03fc4e81d4667431"
     ]
   },
   {
@@ -4624,7 +5141,7 @@
     "id": 3466,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/048344.png",
+    "imageIcon": "/Images/146107.png",
     "numAchievements": 36,
     "numLeaderboards": 0,
     "points": 300,
@@ -4693,6 +5210,36 @@
     "hashes": [
       "62daa823948d5b8fb8eddacf89869fa9",
       "0c7634846636be0f5ad9889377ccfb36"
+    ]
+  },
+  {
+    "title": "Dai-2-Ji Super Robot Taisen Z Hakai-hen",
+    "id": 21923,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/065691.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4c96a46fd1eeb5e79551cfcfd9953756"
+    ]
+  },
+  {
+    "title": "Dai-2-Ji Super Robot Taisen Z Saisei-hen",
+    "id": 21924,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/065696.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "ef84669dbd59ef16d83676cc5887154c"
     ]
   },
   {
@@ -4767,7 +5314,8 @@
     "dateModified": "2025-05-01 16:14:21",
     "forumTopicId": 14038,
     "hashes": [
-      "ed79fecd5018ab4c11f5ae74e1dba53a"
+      "ed79fecd5018ab4c11f5ae74e1dba53a",
+      "9cd246a7af9f3d81e491b41e1225ff7b"
     ]
   },
   {
@@ -4872,13 +5420,12 @@
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/071039.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 8,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-28 23:18:48",
+    "forumTopicId": 36994,
     "hashes": [
       "52b248817aba6e110e6bee1c2f81cb96",
-      "f3245c8c1c72ed6eb71b094481089577",
       "fc8f5dbb482ef5fdc0a676bd21bcd5b4"
     ]
   },
@@ -4888,10 +5435,10 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/070006.png",
-    "numAchievements": 204,
+    "numAchievements": 178,
     "numLeaderboards": 0,
-    "points": 882,
-    "dateModified": "2026-01-28 08:04:37",
+    "points": 2843,
+    "dateModified": "2026-06-07 22:34:37",
     "forumTopicId": 20779,
     "hashes": [
       "b907f7f5199b6ace7d66d579bd1327a5"
@@ -4917,7 +5464,7 @@
     "id": 3467,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/049472.png",
+    "imageIcon": "/Images/125174.png",
     "numAchievements": 56,
     "numLeaderboards": 16,
     "points": 659,
@@ -4950,7 +5497,7 @@
     "imageIcon": "/Images/112295.png",
     "numAchievements": 42,
     "numLeaderboards": 0,
-    "points": 365,
+    "points": 370,
     "dateModified": "2025-11-23 10:49:23",
     "forumTopicId": 30820,
     "hashes": [
@@ -4962,7 +5509,7 @@
     "id": 16421,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/125040.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5131,11 +5678,11 @@
     "id": 3935,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/100218.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/124983.png",
+    "numAchievements": 220,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "points": 1745,
+    "dateModified": "2026-04-07 14:12:28",
     "forumTopicId": 13846,
     "hashes": [
       "a13d920a68e94b1bd846ee3623524cfb",
@@ -5194,10 +5741,10 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/122485.png",
-    "numAchievements": 0,
+    "numAchievements": 17,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2026-01-14 12:06:35",
+    "points": 115,
+    "dateModified": "2026-02-22 16:17:15",
     "forumTopicId": 33435,
     "hashes": [
       "2ee224b56776470f78b4789c75997867"
@@ -5210,7 +5757,7 @@
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/061059.png",
     "numAchievements": 82,
-    "numLeaderboards": 0,
+    "numLeaderboards": 6,
     "points": 914,
     "dateModified": "2023-03-29 05:03:08",
     "forumTopicId": 14729,
@@ -5389,7 +5936,7 @@
     "id": 36576,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/162843.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5404,7 +5951,7 @@
     "id": 36577,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/163011.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -5627,6 +6174,22 @@
     ]
   },
   {
+    "title": "Dragon's Lair",
+    "id": 49280,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2c38351253b62b5634436dc85c5ab9ab",
+      "cd588a71b454f757fd5a229dee1f92ac"
+    ]
+  },
+  {
     "title": "Dragonball: Evolution",
     "id": 25101,
     "consoleId": 41,
@@ -5654,6 +6217,21 @@
     "forumTopicId": null,
     "hashes": [
       "c847afc0f5b3db14ec144ce2efb4ed84"
+    ]
+  },
+  {
+    "title": "Dream C Club Portable",
+    "id": 41215,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "24e6b20bcde912a03f771a18570b7c01"
     ]
   },
   {
@@ -5790,6 +6368,21 @@
     "forumTopicId": 14328,
     "hashes": [
       "66a01028cd7aeaa9beb8afd59eaef5e4"
+    ]
+  },
+  {
+    "title": "Dungeon Travelers 2: Ouritsu Toshokan to Mamono no Fuuin",
+    "id": 38212,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7100d66c42192e87b307c1cacee70c25"
     ]
   },
   {
@@ -5963,7 +6556,7 @@
     "id": 20508,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/169234.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6025,12 +6618,27 @@
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/112017.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 46,
     "points": 0,
-    "dateModified": null,
+    "dateModified": "2026-06-09 11:33:08",
     "forumTopicId": 31148,
     "hashes": [
       "9395f3c5d0e926542466183895f65136"
+    ]
+  },
+  {
+    "title": "Eien no Aselia: Kono Daichi no Hate de",
+    "id": 41313,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6f9ee036d253a4e8e672ac1877a2577c"
     ]
   },
   {
@@ -6203,8 +6811,24 @@
     ]
   },
   {
-    "title": "Everybody's Stress Buster",
-    "id": 28084,
+    "title": "Everybody's Golf",
+    "id": 3969,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/114266.png",
+    "numAchievements": 95,
+    "numLeaderboards": 78,
+    "points": 939,
+    "dateModified": "2022-06-16 18:38:41",
+    "forumTopicId": 14147,
+    "hashes": [
+      "75dae6957b4906668bbca1a2196929ac",
+      "f55a5aface22c97c41edc690386e2a68"
+    ]
+  },
+  {
+    "title": "Everybody's Golf 2",
+    "id": 13159,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/000001.png",
@@ -6214,7 +6838,45 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "a5062aab94638253683bf4df89be85e4"
+      "88cae455497e8145d1e57ec3e01f7344"
+    ]
+  },
+  {
+    "title": "Everybody's Stress Buster",
+    "id": 29852,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 26706,
+    "hashes": [
+      "ace72873059916f6a6da2a000a4ab90b",
+      "ccddd4b628637f31b38c320a3efe4ddc",
+      "4d1fd0e233bc2e05040b08011076e777",
+      "bf06467988dd9f69d602814fdc1438b5"
+    ]
+  },
+  {
+    "title": "Everybody's Tennis",
+    "id": 18265,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/152535.png",
+    "numAchievements": 75,
+    "numLeaderboards": 1,
+    "points": 536,
+    "dateModified": "2026-08-09 07:44:42",
+    "forumTopicId": 36883,
+    "hashes": [
+      "8056024b0744c9160cdd5a7356932661",
+      "16a489789789f0d89de385f95ca6f0e2",
+      "0afb15bf15e0ef74759010e2543ab4ab",
+      "2b45e36460c1c0367679367bfbe22e9f",
+      "a66202c61153c2636f823971dc9e194c",
+      "ae60d1aba1f7dedeceb8fd074b54ba0a"
     ]
   },
   {
@@ -6248,6 +6910,21 @@
     ]
   },
   {
+    "title": "Exit [Subset - Extra Situations]",
+    "id": 38252,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/128126.png",
+    "numAchievements": 0,
+    "numLeaderboards": 110,
+    "points": 0,
+    "dateModified": "2026-07-05 18:01:35",
+    "forumTopicId": 35389,
+    "hashes": [
+      "74b462c64c33d89f4d507a3c8bbebf61"
+    ]
+  },
+  {
     "title": "Exit 2",
     "id": 18316,
     "consoleId": 41,
@@ -6260,6 +6937,21 @@
     "forumTopicId": 28711,
     "hashes": [
       "8c7f43c5282d82395c1027f15e5cc8d0"
+    ]
+  },
+  {
+    "title": "Exit 2 [Subset - Extra Situations]",
+    "id": 38253,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/129550.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 35391,
+    "hashes": [
+      "c9719354cc872aba541b3687d36e0c73"
     ]
   },
   {
@@ -6418,7 +7110,7 @@
     "id": 3962,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/089916.png",
+    "imageIcon": "/Images/127837.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6632,7 +7324,7 @@
     "id": 23959,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/137810.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6647,7 +7339,7 @@
     "id": 23960,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/138920.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6662,7 +7354,7 @@
     "id": 23961,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/140071.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6677,7 +7369,7 @@
     "id": 23962,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/074622.png",
+    "imageIcon": "/Images/140125.png",
     "numAchievements": 45,
     "numLeaderboards": 2,
     "points": 273,
@@ -6692,7 +7384,7 @@
     "id": 23963,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/153887.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6707,7 +7399,7 @@
     "id": 23964,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/155085.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6767,7 +7459,7 @@
     "id": 26297,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/158904.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6782,7 +7474,7 @@
     "id": 18268,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/158910.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -6966,9 +7658,9 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/074335.png",
-    "numAchievements": 172,
+    "numAchievements": 171,
     "numLeaderboards": 0,
-    "points": 1415,
+    "points": 1405,
     "dateModified": "2025-07-03 19:48:50",
     "forumTopicId": 13793,
     "hashes": [
@@ -6991,6 +7683,51 @@
     "forumTopicId": 15250,
     "hashes": [
       "cf153c4979f64b97c8e2b49db47f0f01"
+    ]
+  },
+  {
+    "title": "Finder Love: Hara Fumina - Futari no Futari de",
+    "id": 41306,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/156232.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4cceab3eabba411107a0e5185eb9bd75"
+    ]
+  },
+  {
+    "title": "Finder Love: Hoshino Aki - Nangoku Trouble Rendezvous",
+    "id": 41305,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/155979.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "256e9f8cdeda394f265731548df2de24"
+    ]
+  },
+  {
+    "title": "Finder Love: Kudou Risa - First Shoot wa Kimi to",
+    "id": 41307,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "9a468a2890fa1c57cd63ba76c19744b5"
     ]
   },
   {
@@ -7117,6 +7854,21 @@
     ]
   },
   {
+    "title": "Flowers",
+    "id": 38420,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "73384af9d1648dc34ce33df6d2670ac0"
+    ]
+  },
+  {
     "title": "Fly Fu",
     "id": 31108,
     "consoleId": 41,
@@ -7214,7 +7966,7 @@
     "id": 25860,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/158833.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -7290,7 +8042,7 @@
     ]
   },
   {
-    "title": "Freak Out - Extreme Freeride",
+    "title": "Freak Out: Extreme Freeride",
     "id": 20906,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
@@ -7519,16 +8271,16 @@
     ]
   },
   {
-    "title": "Gamocracy One - Legend of Robot",
+    "title": "Gamocracy One: Legend of Robot",
     "id": 31139,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/125038.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 34637,
     "hashes": [
       "bc8cfa66a9d609da0e3c788d19bf8d69",
       "46a8f9600bf6d199c6132a2d762a36a0"
@@ -7604,7 +8356,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37058,
     "hashes": [
       "36e35938ff42651bd52d14f7d7eccc1f"
     ]
@@ -7659,12 +8411,12 @@
     "id": 2812,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/083353.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/128308.png",
+    "numAchievements": 48,
+    "numLeaderboards": 22,
+    "points": 315,
+    "dateModified": "2026-04-28 22:03:24",
+    "forumTopicId": 35453,
     "hashes": [
       "a16a4ff2f3e7b84bf68acde36a0ca1f7"
     ]
@@ -7804,7 +8556,10 @@
     "dateModified": null,
     "forumTopicId": 19710,
     "hashes": [
-      "68fe326df93eb104fd823d78a2f07e0e"
+      "68fe326df93eb104fd823d78a2f07e0e",
+      "185c82120ba6c4fe1420bf8cbaa8e170",
+      "0d8a77f4e46f4ecb6879b6a2f45e05f8",
+      "81e94c930ff3ec9dd73b8a4461e847b0"
     ]
   },
   {
@@ -7935,9 +8690,9 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/115804.png",
-    "numAchievements": 229,
+    "numAchievements": 227,
     "numLeaderboards": 26,
-    "points": 1913,
+    "points": 1763,
     "dateModified": "2026-01-23 02:35:35",
     "forumTopicId": 15753,
     "hashes": [
@@ -7968,7 +8723,7 @@
     "imageIcon": "/Images/098730.png",
     "numAchievements": 105,
     "numLeaderboards": 66,
-    "points": 811,
+    "points": 846,
     "dateModified": "2025-12-08 02:47:12",
     "forumTopicId": 26947,
     "hashes": [
@@ -7981,9 +8736,9 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/048626.png",
-    "numAchievements": 105,
+    "numAchievements": 93,
     "numLeaderboards": 33,
-    "points": 1016,
+    "points": 741,
     "dateModified": "2024-12-28 16:27:26",
     "forumTopicId": 14014,
     "hashes": [
@@ -7997,9 +8752,9 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/089903.png",
-    "numAchievements": 189,
+    "numAchievements": 136,
     "numLeaderboards": 113,
-    "points": 1527,
+    "points": 949,
     "dateModified": "2024-08-15 04:59:24",
     "forumTopicId": 24971,
     "hashes": [
@@ -8020,6 +8775,21 @@
     "forumTopicId": null,
     "hashes": [
       "3598e65fd4d186ee87072712b02c53c1"
+    ]
+  },
+  {
+    "title": "Great Battle Fullblast",
+    "id": 47241,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "ea0383e17a44e9fc0761aaf592849bbf"
     ]
   },
   {
@@ -8181,7 +8951,7 @@
     "imageIcon": "/Images/108348.png",
     "numAchievements": 231,
     "numLeaderboards": 0,
-    "points": 1509,
+    "points": 1584,
     "dateModified": "2025-11-22 21:31:54",
     "forumTopicId": 30790,
     "hashes": [
@@ -8193,7 +8963,7 @@
     "id": 20876,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/111064.png",
+    "imageIcon": "/Images/153684.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8238,7 +9008,7 @@
     "id": 36578,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128791.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8253,7 +9023,7 @@
     "id": 36579,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128778.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8269,7 +9039,7 @@
     "id": 36580,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128769.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8284,7 +9054,7 @@
     "id": 36581,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128756.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8314,7 +9084,7 @@
     "id": 36582,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128805.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8452,7 +9222,7 @@
     "id": 3539,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/047362.png",
+    "imageIcon": "/Images/125562.png",
     "numAchievements": 110,
     "numLeaderboards": 192,
     "points": 795,
@@ -8463,7 +9233,7 @@
     ]
   },
   {
-    "title": "Half-Minute Hero: The Second Coming | Yuusha 30 Second",
+    "title": "Half-Minute Hero: The Second Coming",
     "id": 3477,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
@@ -8482,12 +9252,12 @@
     "id": 3550,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/048612.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/154987.png",
+    "numAchievements": 48,
+    "numLeaderboards": 96,
+    "points": 405,
+    "dateModified": "2026-08-21 03:58:11",
+    "forumTopicId": 37045,
     "hashes": [
       "80785b10b7c3c555f5704ddd940d70c5"
     ]
@@ -8510,11 +9280,26 @@
     ]
   },
   {
+    "title": "Hard Rock Casino",
+    "id": 47231,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b403473d052994e91983c04d89990a6e"
+    ]
+  },
+  {
     "title": "Harry Potter and the Goblet of Fire",
     "id": 22490,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/158909.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8552,6 +9337,21 @@
     "forumTopicId": null,
     "hashes": [
       "eb3a6ab3da226bdc2677895761d5227d"
+    ]
+  },
+  {
+    "title": "Harukanaru Toki no Naka de 4: Aizouban",
+    "id": 38167,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e41df35538febf11887598756ef7f590"
     ]
   },
   {
@@ -8622,12 +9422,12 @@
     "id": 36644,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/154680.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37160,
     "hashes": [
       "a996dd0d020c0f0f65d116345d2bd1f8"
     ]
@@ -8637,12 +9437,12 @@
     "id": 36645,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/154682.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37161,
     "hashes": [
       "5556fe9d9c224a3808ff84ed741d66e0"
     ]
@@ -8670,7 +9470,7 @@
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/061883.png",
     "numAchievements": 108,
-    "numLeaderboards": 184,
+    "numLeaderboards": 185,
     "points": 926,
     "dateModified": "2023-09-18 05:32:58",
     "forumTopicId": 13785,
@@ -8741,7 +9541,7 @@
     "id": 28869,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/141669.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -8814,6 +9614,21 @@
     ]
   },
   {
+    "title": "Heroes' VS",
+    "id": 47243,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b1dc240ca38751c1d5da3434794a4ed6"
+    ]
+  },
+  {
     "title": "Hexyz Force",
     "id": 2883,
     "consoleId": 41,
@@ -8822,7 +9637,7 @@
     "numAchievements": 151,
     "numLeaderboards": 4,
     "points": 1300,
-    "dateModified": "2024-12-11 18:37:04",
+    "dateModified": "2026-03-08 16:13:53",
     "forumTopicId": 15953,
     "hashes": [
       "9ca9181c192ea6c81b235869100e9096"
@@ -8945,7 +9760,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 34437,
     "hashes": [
       "b44c10a046b8383e8d6191876d5b3175"
     ]
@@ -8997,75 +9812,11 @@
     ]
   },
   {
-    "title": "Hot Shots Golf: Open Tee",
-    "id": 3969,
-    "consoleId": 41,
-    "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/114266.png",
-    "numAchievements": 95,
-    "numLeaderboards": 78,
-    "points": 939,
-    "dateModified": "2022-06-16 18:38:41",
-    "forumTopicId": 14147,
-    "hashes": [
-      "75dae6957b4906668bbca1a2196929ac",
-      "f55a5aface22c97c41edc690386e2a68"
-    ]
-  },
-  {
-    "title": "Hot Shots Golf: Open Tee 2",
-    "id": 13159,
-    "consoleId": 41,
-    "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "88cae455497e8145d1e57ec3e01f7344"
-    ]
-  },
-  {
-    "title": "Hot Shots Shorties",
-    "id": 29852,
-    "consoleId": 41,
-    "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": 26706,
-    "hashes": [
-      "ace72873059916f6a6da2a000a4ab90b",
-      "ccddd4b628637f31b38c320a3efe4ddc",
-      "4d1fd0e233bc2e05040b08011076e777",
-      "bf06467988dd9f69d602814fdc1438b5"
-    ]
-  },
-  {
-    "title": "Hot Shots Tennis: Get a Grip",
-    "id": 18265,
-    "consoleId": 41,
-    "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "2b45e36460c1c0367679367bfbe22e9f"
-    ]
-  },
-  {
     "title": "Hot Wheels: Ultimate Racing",
     "id": 20287,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/162565.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -9261,12 +10012,12 @@
     "id": 18618,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171192.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 17,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-19 15:09:15",
+    "forumTopicId": 38333,
     "hashes": [
       "d17dc4f209312e5f672cd9e19b4f2fea"
     ]
@@ -9276,12 +10027,12 @@
     "id": 2981,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/117301.png",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 38334,
     "hashes": [
       "16227223420d97dd9f6499c5d6284bff"
     ]
@@ -9336,7 +10087,7 @@
     "id": 3233,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/164766.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -9367,7 +10118,7 @@
     "id": 3995,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/047610.png",
+    "imageIcon": "/Images/140088.png",
     "numAchievements": 40,
     "numLeaderboards": 0,
     "points": 348,
@@ -9390,6 +10141,21 @@
     "forumTopicId": 22186,
     "hashes": [
       "8fb071c9ebae940de401b0fca29c33a0"
+    ]
+  },
+  {
+    "title": "International Athletics",
+    "id": 38141,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "0dabdbd656de5b598f6a006b4b076633"
     ]
   },
   {
@@ -9733,7 +10499,7 @@
     ]
   },
   {
-    "title": "K-ON! Ho-kago Live!!",
+    "title": "K-ON! Houkago Live!!",
     "id": 3519,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
@@ -9749,14 +10515,14 @@
     ]
   },
   {
-    "title": "K-ON! Ho-kago Live!! [Subset - Full Combo Songs]",
+    "title": "K-ON! Houkago Live!! [Subset - Full Combo Songs]",
     "id": 37509,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/122434.png",
+    "imageIcon": "/Images/130476.png",
     "numAchievements": 95,
     "numLeaderboards": 95,
-    "points": 1215,
+    "points": 1235,
     "dateModified": "2026-01-16 08:51:53",
     "forumTopicId": 33545,
     "hashes": [
@@ -10058,7 +10824,7 @@
     "id": 31410,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/165476.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10069,7 +10835,82 @@
     ]
   },
   {
-    "title": "Kidou Senshi Gundam - Gundam vs. Gundam",
+    "title": "Kidou Senshi Gundam AGE: Cosmic Drive",
+    "id": 38481,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/128801.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "b799499af2dea90eae18c6e7e6e6b265"
+    ]
+  },
+  {
+    "title": "Kidou Senshi Gundam AGE: Universe Accel",
+    "id": 38480,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/128797.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e25777b7fd81714aa678363a50df7c2b"
+    ]
+  },
+  {
+    "title": "Kidou Senshi Gundam Seed: Rengou vs. Z.A.F.T. Portable",
+    "id": 38477,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/128773.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "991c8402ed7b5988bd68ce43024977e8"
+    ]
+  },
+  {
+    "title": "Kidou Senshi Gundam: Gihren no Yabou - Axis no Kyoui V",
+    "id": 38478,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/128783.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "164a64f874769394ace4e27e460d5b7a"
+    ]
+  },
+  {
+    "title": "Kidou Senshi Gundam: Gihren no Yabou - Zeon no Keifu",
+    "id": 38476,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/128765.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d7fba702a7f1b8c1f7a70546066969d0"
+    ]
+  },
+  {
+    "title": "Kidou Senshi Gundam: Gundam vs. Gundam",
     "id": 36270,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
@@ -10096,6 +10937,21 @@
     "forumTopicId": null,
     "hashes": [
       "d40ed86e95b5589ed12939f4a097aec6"
+    ]
+  },
+  {
+    "title": "Kidou Senshi Gundam: Senjou no Kizuna Portable",
+    "id": 38479,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/128787.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d1dc9712132b4589d565e65993a12fc0"
     ]
   },
   {
@@ -10149,7 +11005,7 @@
     "id": 33619,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/116268.png",
+    "imageIcon": "/Images/158587.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10164,10 +11020,10 @@
     "id": 3556,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/111025.png",
-    "numAchievements": 132,
+    "imageIcon": "/Images/158588.png",
+    "numAchievements": 131,
     "numLeaderboards": 5,
-    "points": 1654,
+    "points": 1554,
     "dateModified": "2025-05-19 03:00:33",
     "forumTopicId": 13845,
     "hashes": [
@@ -10179,11 +11035,11 @@
     "id": 32426,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/105741.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/158589.png",
+    "numAchievements": 32,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": "2025-10-19 14:41:39",
+    "points": 469,
+    "dateModified": "2026-03-15 03:33:05",
     "forumTopicId": 29012,
     "hashes": [
       "83bf2fbc26d0f921a4b535d27889018b"
@@ -10323,6 +11179,21 @@
     "forumTopicId": 28645,
     "hashes": [
       "fe74f8039dd883241a51dcf752871d0a"
+    ]
+  },
+  {
+    "title": "Koukyou Shihen Eureka Seven",
+    "id": 38966,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4dc6baa38b4fe164ada137831192d0cc"
     ]
   },
   {
@@ -10512,6 +11383,22 @@
     ]
   },
   {
+    "title": "Legend of the Dragon",
+    "id": 41216,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "a7c59578e13550685db44f4176444f79",
+      "95c357214df7a373fe33c1a647e398d9"
+    ]
+  },
+  {
     "title": "Legends of War: Patton's Campaign",
     "id": 29301,
     "consoleId": 41,
@@ -10535,7 +11422,7 @@
     "numAchievements": 45,
     "numLeaderboards": 0,
     "points": 370,
-    "dateModified": "2026-01-04 09:16:23",
+    "dateModified": "2026-03-11 21:24:51",
     "forumTopicId": 14167,
     "hashes": [
       "cbf8464f5e119106f9cf5679cca4472d"
@@ -10562,10 +11449,10 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/074128.png",
-    "numAchievements": 29,
+    "numAchievements": 33,
     "numLeaderboards": 0,
-    "points": 231,
-    "dateModified": "2023-07-24 18:07:39",
+    "points": 261,
+    "dateModified": "2026-11-02 20:26:58",
     "forumTopicId": 21798,
     "hashes": [
       "1ec8754b60a0515d07d7c82d35e953c1"
@@ -10576,7 +11463,7 @@
     "id": 18063,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/080996.png",
+    "imageIcon": "/Images/124080.png",
     "numAchievements": 63,
     "numLeaderboards": 29,
     "points": 513,
@@ -10606,7 +11493,7 @@
     "id": 3040,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/081955.png",
+    "imageIcon": "/Images/161454.png",
     "numAchievements": 30,
     "numLeaderboards": 0,
     "points": 245,
@@ -10745,7 +11632,7 @@
     "numAchievements": 101,
     "numLeaderboards": 88,
     "points": 1225,
-    "dateModified": "2024-12-31 06:29:35",
+    "dateModified": "2026-02-07 02:49:43",
     "forumTopicId": 20653,
     "hashes": [
       "199515744d49ef3620a5f9297c6116f9"
@@ -10812,6 +11699,21 @@
     ]
   },
   {
+    "title": "Lost Heroes",
+    "id": 47242,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4ecc4de18939d49f2764909c99792ede"
+    ]
+  },
+  {
     "title": "Love Cupid",
     "id": 31054,
     "consoleId": 41,
@@ -10873,15 +11775,15 @@
     ]
   },
   {
-    "title": "Lumines 2",
+    "title": "Lumines II",
     "id": 14203,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/082265.png",
-    "numAchievements": 0,
-    "numLeaderboards": 34,
-    "points": 0,
-    "dateModified": "2026-01-25 04:04:57",
+    "numAchievements": 92,
+    "numLeaderboards": 310,
+    "points": 1011,
+    "dateModified": "2026-10-30 15:06:16",
     "forumTopicId": 33604,
     "hashes": [
       "5b3093cfb25bc33603b5af82b93a3acd",
@@ -10969,7 +11871,7 @@
     "id": 18617,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/058745.png",
+    "imageIcon": "/Images/149124.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10984,7 +11886,7 @@
     "id": 34281,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/148956.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -10999,7 +11901,7 @@
     "id": 34280,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/148958.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11333,7 +12235,7 @@
     "id": 31586,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/145730.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11400,7 +12302,23 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "e623a128a37da284f8d50ba73878f87c"
+      "e623a128a37da284f8d50ba73878f87c",
+      "d67eab58679cf4664c600efa9dfcbe91"
+    ]
+  },
+  {
+    "title": "Mana-Khemia 2: Ochita Gakuen to Renkinjutsushi-tachi Portable+",
+    "id": 37986,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "539cca1d8dc99b66dac55ea2c0e3878a"
     ]
   },
   {
@@ -11455,7 +12373,7 @@
     "id": 18459,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/103019.png",
+    "imageIcon": "/Images/124478.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11500,7 +12418,7 @@
     "id": 3996,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/164106.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11515,7 +12433,7 @@
     "id": 31116,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124586.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11557,7 +12475,7 @@
     ]
   },
   {
-    "title": "Me Monstar - Hear Me Roar!",
+    "title": "Me Monstar: Hear Me Roar!",
     "id": 31115,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
@@ -11592,7 +12510,7 @@
     "id": 2973,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/048163.png",
+    "imageIcon": "/Images/128252.png",
     "numAchievements": 40,
     "numLeaderboards": 0,
     "points": 300,
@@ -11613,7 +12531,7 @@
     "id": 5919,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/096238.png",
+    "imageIcon": "/Images/128255.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -11863,7 +12781,7 @@
     "numAchievements": 54,
     "numLeaderboards": 0,
     "points": 900,
-    "dateModified": "2025-10-25 21:49:43",
+    "dateModified": "2026-02-05 22:28:31",
     "forumTopicId": 13792,
     "hashes": [
       "03f5a2de7befe89d4ee20d14394a86bf"
@@ -11981,7 +12899,7 @@
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/047360.png",
     "numAchievements": 94,
-    "numLeaderboards": 174,
+    "numLeaderboards": 173,
     "points": 1001,
     "dateModified": "2026-01-25 00:54:40",
     "forumTopicId": 34151,
@@ -11995,10 +12913,10 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/105220.png",
-    "numAchievements": 61,
+    "numAchievements": 59,
     "numLeaderboards": 143,
-    "points": 581,
-    "dateModified": "2025-12-18 16:47:47",
+    "points": 541,
+    "dateModified": "2026-02-07 10:39:53",
     "forumTopicId": 30220,
     "hashes": [
       "16e472c3853f2faaa265a4410a6400c5"
@@ -12084,7 +13002,7 @@
     "id": 32888,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/154482.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12129,7 +13047,7 @@
     "id": 32682,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/157194.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12144,7 +13062,7 @@
     "id": 32683,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/157282.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12159,7 +13077,7 @@
     "id": 32684,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/157785.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12174,7 +13092,7 @@
     "id": 32685,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/157788.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12189,7 +13107,7 @@
     "id": 32686,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/157511.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12204,7 +13122,7 @@
     "id": 32687,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/157508.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12264,7 +13182,7 @@
     "id": 18980,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/125039.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12313,10 +13231,40 @@
     "numAchievements": 242,
     "numLeaderboards": 0,
     "points": 5020,
-    "dateModified": "2026-01-26 06:32:59",
+    "dateModified": "2026-04-03 15:21:07",
     "forumTopicId": 13794,
     "hashes": [
       "cfc5625956c606b5d0333033d28daffb"
+    ]
+  },
+  {
+    "title": "Monster Hunter Freedom Unite [Subset - Guild Master]",
+    "id": 44728,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/164226.png",
+    "numAchievements": 41,
+    "numLeaderboards": 83,
+    "points": 1000,
+    "dateModified": "2026-09-26 20:00:04",
+    "forumTopicId": 37689,
+    "hashes": [
+      "e3ca28bacc12951603aab5ac1eff8988"
+    ]
+  },
+  {
+    "title": "Monster Hunter Freedom Unite [Subset - Multiplayer]",
+    "id": 45079,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/164225.png",
+    "numAchievements": 128,
+    "numLeaderboards": 48,
+    "points": 1345,
+    "dateModified": "2026-10-06 19:01:15",
+    "forumTopicId": 37891,
+    "hashes": [
+      "0818485fe5093cc8057c313aef78e28a"
     ]
   },
   {
@@ -12324,7 +13272,7 @@
     "id": 17976,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/107426.png",
+    "imageIcon": "/Images/163184.png",
     "numAchievements": 506,
     "numLeaderboards": 36,
     "points": 5788,
@@ -12415,7 +13363,7 @@
     "id": 3951,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/075383.png",
+    "imageIcon": "/Images/124121.png",
     "numAchievements": 74,
     "numLeaderboards": 0,
     "points": 615,
@@ -12655,7 +13603,7 @@
     "id": 32887,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/171233.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12704,7 +13652,7 @@
     "numAchievements": 383,
     "numLeaderboards": 54,
     "points": 3681,
-    "dateModified": "2026-01-11 16:33:26",
+    "dateModified": "2026-02-14 17:45:42",
     "forumTopicId": 29493,
     "hashes": [
       "1e8ddb2c47a74675e3f76cff5365c4a3"
@@ -12730,7 +13678,7 @@
     "id": 29718,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128319.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -12805,7 +13753,7 @@
     "id": 20495,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/079893.png",
+    "imageIcon": "/Images/126613.png",
     "numAchievements": 56,
     "numLeaderboards": 191,
     "points": 468,
@@ -12821,7 +13769,7 @@
     "id": 22484,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/079890.png",
+    "imageIcon": "/Images/126561.png",
     "numAchievements": 157,
     "numLeaderboards": 536,
     "points": 1168,
@@ -12877,38 +13825,6 @@
     ]
   },
   {
-    "title": "Nayuta no Kiseki",
-    "id": 3999,
-    "consoleId": 41,
-    "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/057745.png",
-    "numAchievements": 249,
-    "numLeaderboards": 61,
-    "points": 1747,
-    "dateModified": "2024-12-17 01:34:21",
-    "forumTopicId": 16379,
-    "hashes": [
-      "4a91cfff0cbd7d85c95653089d6de649",
-      "91f439c3b24b6d6ef98c037c6cd74119"
-    ]
-  },
-  {
-    "title": "Nayuta no Kiseki [Subset - Boss Challenges]",
-    "id": 19563,
-    "consoleId": 41,
-    "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/093539.png",
-    "numAchievements": 30,
-    "numLeaderboards": 1,
-    "points": 865,
-    "dateModified": "2025-08-05 06:17:45",
-    "forumTopicId": 16379,
-    "hashes": [
-      "b079f140baf6c592dff8b53385955861",
-      "f6e123671e85305561e771a996f72262"
-    ]
-  },
-  {
     "title": "NBA",
     "id": 32022,
     "consoleId": 41,
@@ -12928,7 +13844,7 @@
     "id": 32023,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/144883.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13214,10 +14130,10 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/114277.png",
-    "numAchievements": 0,
-    "numLeaderboards": 42,
-    "points": 0,
-    "dateModified": "2026-01-25 21:10:49",
+    "numAchievements": 93,
+    "numLeaderboards": 23,
+    "points": 838,
+    "dateModified": "2026-04-05 17:35:30",
     "forumTopicId": 15052,
     "hashes": [
       "b0117fc7fe2558654905ecc53e363bd9",
@@ -13355,14 +14271,15 @@
     "id": 18129,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/135650.png",
+    "numAchievements": 25,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 125,
+    "dateModified": "2026-07-27 10:58:31",
+    "forumTopicId": 36211,
     "hashes": [
-      "d8552947d673372ad559aa6b6e84802d"
+      "d8552947d673372ad559aa6b6e84802d",
+      "d670f15dfc42bcd05b73c782e5935e11"
     ]
   },
   {
@@ -13401,7 +14318,7 @@
     "id": 24521,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130744.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13416,7 +14333,7 @@
     "id": 28936,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/168192.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13660,7 +14577,7 @@
     "id": 31113,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/125187.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13846,7 +14763,7 @@
     "id": 36589,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/169239.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -13939,7 +14856,7 @@
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/070160.png",
     "numAchievements": 91,
-    "numLeaderboards": 0,
+    "numLeaderboards": 52,
     "points": 700,
     "dateModified": "2024-08-11 06:18:46",
     "forumTopicId": 14052,
@@ -14135,14 +15052,44 @@
     "id": 3507,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/105751.png",
-    "numAchievements": 144,
+    "imageIcon": "/Images/154559.png",
+    "numAchievements": 146,
     "numLeaderboards": 18,
-    "points": 1286,
-    "dateModified": "2025-12-16 18:48:04",
+    "points": 1306,
+    "dateModified": "2026-06-12 18:50:34",
     "forumTopicId": 29646,
     "hashes": [
       "6f3fe3f563d21bdfe8b96cddf499f796"
+    ]
+  },
+  {
+    "title": "Patapon 3 [Subset - Multiplayer]",
+    "id": 38690,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/154560.png",
+    "numAchievements": 7,
+    "numLeaderboards": 0,
+    "points": 70,
+    "dateModified": "2026-06-12 21:17:02",
+    "forumTopicId": 36250,
+    "hashes": [
+      "d308de800d85354700189cbdb47628cd"
+    ]
+  },
+  {
+    "title": "Patapon 3 [Subset - Ultimate Uberhero]",
+    "id": 38691,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/154561.png",
+    "numAchievements": 236,
+    "numLeaderboards": 0,
+    "points": 1415,
+    "dateModified": "2026-06-13 09:09:00",
+    "forumTopicId": 36251,
+    "hashes": [
+      "73107979534312483c1ef1609f37d1f3"
     ]
   },
   {
@@ -14158,6 +15105,21 @@
     "forumTopicId": 13778,
     "hashes": [
       "aa0cd747066bc7f499277bbc1d589c59"
+    ]
+  },
+  {
+    "title": "Patito Feo: El juego más bonito",
+    "id": 38396,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "bd1bdd5db98dbd43d180ad64b5468e52"
     ]
   },
   {
@@ -14271,7 +15233,7 @@
     "id": 23952,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/150766.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14286,7 +15248,7 @@
     "id": 26601,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/148441.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14301,7 +15263,7 @@
     "id": 26602,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/148445.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14316,7 +15278,7 @@
     "id": 26604,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/147860.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14331,7 +15293,7 @@
     "id": 26605,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/141664.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14346,7 +15308,7 @@
     "id": 26606,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/141662.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14422,17 +15384,45 @@
     "id": 18762,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/090176.png",
+    "imageIcon": "/Images/153986.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 1,
     "points": 0,
-    "dateModified": "2025-07-23 14:10:03",
+    "dateModified": "2026-11-16 20:03:17",
     "forumTopicId": 25009,
     "hashes": [
       "ce3aef49b6d24fb1dc79f99824283229",
       "ea35726f9ca3ba51a33f2ecfe486b32e",
-      "23cfc8d7034f6a8c263e51c6704c78f2"
+      "23cfc8d7034f6a8c263e51c6704c78f2",
+      "149862d676100ba4613e9d2983508d17",
+      "0387482f0a819a3109cd67c5a88e9b1c"
     ]
+  },
+  {
+    "title": "Phantasy Star Portable 2 Infinity [Subset - Completionist]",
+    "id": 43625,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/160689.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2026-11-21 17:40:12",
+    "forumTopicId": 38494,
+    "hashes": []
+  },
+  {
+    "title": "Phantasy Star Portable 2 Infinity [Subset - Multiplayer]",
+    "id": 41270,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/160692.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2026-09-14 11:35:49",
+    "forumTopicId": 37517,
+    "hashes": []
   },
   {
     "title": "Phantom Brave: The Hermuda Triangle",
@@ -14470,14 +15460,29 @@
     "id": 27014,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/103984.png",
+    "imageIcon": "/Images/151469.png",
+    "numAchievements": 0,
+    "numLeaderboards": 2,
+    "points": 0,
+    "dateModified": "2026-04-06 03:08:36",
+    "forumTopicId": 29075,
+    "hashes": [
+      "7ad8ce6f457e5004a8c743df5f2be024"
+    ]
+  },
+  {
+    "title": "PhotoKano",
+    "id": 41217,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": 29075,
+    "forumTopicId": null,
     "hashes": [
-      "7ad8ce6f457e5004a8c743df5f2be024"
+      "8b4e2e692fd0be8c0a5bb4af0c50dae0"
     ]
   },
   {
@@ -14504,7 +15509,7 @@
     "imageIcon": "/Images/049245.png",
     "numAchievements": 84,
     "numLeaderboards": 0,
-    "points": 325,
+    "points": 360,
     "dateModified": "2021-10-27 19:39:10",
     "forumTopicId": 14143,
     "hashes": [
@@ -14648,11 +15653,11 @@
     ]
   },
   {
-    "title": "PixelJunk Monsters",
+    "title": "PixelJunk Monsters: Deluxe",
     "id": 3883,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/150092.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14689,7 +15694,6 @@
     "dateModified": "2025-01-01 17:46:34",
     "forumTopicId": 22610,
     "hashes": [
-      "aa23457f19030458e78633f4e02f35b9",
       "501e884a2accaf29b471cbc042e713b3",
       "951ca50d673abd38ba7b61e0284aa7dc",
       "a962a5b8552fcf15ce8912c2b96c2992"
@@ -14703,7 +15707,7 @@
     "imageIcon": "/Images/050747.png",
     "numAchievements": 40,
     "numLeaderboards": 1,
-    "points": 482,
+    "points": 614,
     "dateModified": "2022-05-02 19:25:47",
     "forumTopicId": 14346,
     "hashes": [
@@ -14723,6 +15727,21 @@
     "forumTopicId": null,
     "hashes": [
       "5e8dd18531769e27dac6974c651b5226"
+    ]
+  },
+  {
+    "title": "Pocket Pool",
+    "id": 47229,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "03a44afcabced061c854518ccc368a64"
     ]
   },
   {
@@ -14835,7 +15854,7 @@
     "id": 27086,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/125037.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -14925,7 +15944,7 @@
     "id": 10846,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/047369.png",
+    "imageIcon": "/Images/133949.png",
     "numAchievements": 98,
     "numLeaderboards": 110,
     "points": 1744,
@@ -14975,10 +15994,11 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-06 19:51:22",
+    "forumTopicId": 37719,
     "hashes": [
-      "0c7e47bd60019b1ccc49d4a09fd87995"
+      "0c7e47bd60019b1ccc49d4a09fd87995",
+      "f1132ec251002de5059b88fa2c26a447"
     ]
   },
   {
@@ -15017,9 +16037,9 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/104477.png",
-    "numAchievements": 153,
+    "numAchievements": 152,
     "numLeaderboards": 78,
-    "points": 763,
+    "points": 753,
     "dateModified": "2025-01-15 00:56:28",
     "forumTopicId": 23472,
     "hashes": [
@@ -15036,7 +16056,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 37124,
     "hashes": [
       "497e0c2073409c500d2babbb87837050"
     ]
@@ -15046,7 +16066,7 @@
     "id": 18358,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/124144.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -15061,7 +16081,7 @@
     "id": 18356,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/117892.png",
+    "imageIcon": "/Images/162909.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -15106,7 +16126,7 @@
     "id": 18361,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/123916.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -15114,6 +16134,21 @@
     "forumTopicId": null,
     "hashes": [
       "d7aef32799d70623127d8affb44dc9b2"
+    ]
+  },
+  {
+    "title": "Puzzle Challenge: Crosswords and More!",
+    "id": 49848,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "2e4f051f4b82a2a493df0005de2f234a"
     ]
   },
   {
@@ -15196,7 +16231,7 @@
     "id": 19864,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128425.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -15235,6 +16270,21 @@
     "hashes": [
       "a9fdd672faed6cfd7f97dc13bbf5cb62",
       "5d51ca43879497e3e605baeddf9831fb"
+    ]
+  },
+  {
+    "title": "Quiz Kidou Senshi Gundam Toi Senshi Deluxe",
+    "id": 38475,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/128752.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "96160ee41f5416b4f0946fb256a94fd9"
     ]
   },
   {
@@ -15287,7 +16337,7 @@
     "id": 3963,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/163196.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -15378,7 +16428,7 @@
     "id": 26497,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/106230.png",
+    "imageIcon": "/Images/136246.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -15590,6 +16640,22 @@
     ]
   },
   {
+    "title": "Rezel Cross",
+    "id": 38213,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "e760aab21ac88dbf523a5ddf43add1ba",
+      "8dd86165b2d4cf00ee456b0e5791e976"
+    ]
+  },
+  {
     "title": "Ridge Racer",
     "id": 18079,
     "consoleId": 41,
@@ -15656,7 +16722,7 @@
     "id": 14202,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/048884.png",
+    "imageIcon": "/Images/150403.png",
     "numAchievements": 230,
     "numLeaderboards": 98,
     "points": 1620,
@@ -15853,7 +16919,7 @@
     "id": 33205,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/154486.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -15868,7 +16934,7 @@
     "id": 36623,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/149136.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -16030,6 +17096,21 @@
     ]
   },
   {
+    "title": "Saru Get You: SaruSaru Daisakusen",
+    "id": 20280,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/104350.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 18186,
+    "hashes": [
+      "0da0fc020790a5cd0ca137e357b00f0c"
+    ]
+  },
+  {
     "title": "Saru! Get You! Piposaru Racer",
     "id": 25193,
     "consoleId": 41,
@@ -16042,21 +17123,6 @@
     "forumTopicId": null,
     "hashes": [
       "1c7c2e3dc7bacbfdb902af565527d326"
-    ]
-  },
-  {
-    "title": "Saru! Get You! SaruSaru Big Mission | Saru Get You: SaruSaru Daisakusen",
-    "id": 20280,
-    "consoleId": 41,
-    "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/104350.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": 18186,
-    "hashes": [
-      "0da0fc020790a5cd0ca137e357b00f0c"
     ]
   },
   {
@@ -16183,6 +17249,21 @@
     ]
   },
   {
+    "title": "Scrabble",
+    "id": 38190,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "fa96c72fbd5d16c69ea7391abb83f0e7"
+    ]
+  },
+  {
     "title": "SD Gundam G Generation Overworld",
     "id": 21687,
     "consoleId": 41,
@@ -16258,11 +17339,11 @@
     ]
   },
   {
-    "title": "SEGA Mega Drive Collection | Sega Genesis Collection",
+    "title": "Sega Genesis Collection",
     "id": 18984,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/164250.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -16468,7 +17549,7 @@
     "numAchievements": 96,
     "numLeaderboards": 0,
     "points": 699,
-    "dateModified": "2026-01-10 06:21:30",
+    "dateModified": "2026-03-03 11:58:52",
     "forumTopicId": 22116,
     "hashes": [
       "dcf3cb505ca49469ea2667d0398cea10",
@@ -16499,11 +17580,12 @@
     "numAchievements": 139,
     "numLeaderboards": 0,
     "points": 1195,
-    "dateModified": "2025-10-13 15:45:15",
+    "dateModified": "2026-02-26 02:46:29",
     "forumTopicId": 13850,
     "hashes": [
       "9c009f251fa110d6f91100600fea2be2",
-      "f56e60e76a5f53ac8fb18da480c86f4a"
+      "f56e60e76a5f53ac8fb18da480c86f4a",
+      "f0d0a5ce764cca7e159e55188ac58833"
     ]
   },
   {
@@ -16649,10 +17731,10 @@
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/082118.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 1,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-11-29 03:02:36",
+    "forumTopicId": 38359,
     "hashes": [
       "335c4eb34dae90c983287d76443fadf1",
       "9ccc56ea92041e3531a772331c1b59e0"
@@ -16902,6 +17984,21 @@
     ]
   },
   {
+    "title": "Snow Portable",
+    "id": 43325,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "14b0331cf5b4a2fa1f204d7d7fadb7bd"
+    ]
+  },
+  {
     "title": "Snowy: The Bear's Adventures",
     "id": 31021,
     "consoleId": 41,
@@ -16952,7 +18049,7 @@
     "id": 24584,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/144926.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -16967,7 +18064,7 @@
     "id": 28846,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/144931.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -16982,7 +18079,7 @@
     "id": 24585,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/134412.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -17241,7 +18338,7 @@
     "id": 18173,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/084493.png",
+    "imageIcon": "/Images/164366.png",
     "numAchievements": 100,
     "numLeaderboards": 60,
     "points": 769,
@@ -17320,7 +18417,7 @@
     "numAchievements": 84,
     "numLeaderboards": 42,
     "points": 509,
-    "dateModified": "2025-11-14 16:53:21",
+    "dateModified": "2026-03-08 17:25:48",
     "forumTopicId": 32380,
     "hashes": [
       "612710a7c3bf99784a767473a0c03c5b"
@@ -17338,7 +18435,8 @@
     "dateModified": null,
     "forumTopicId": 25910,
     "hashes": [
-      "a0a5224cd117374f10384d29fe9dba81"
+      "a0a5224cd117374f10384d29fe9dba81",
+      "718e70a08fbecb33c7436843812c6b82"
     ]
   },
   {
@@ -17346,7 +18444,7 @@
     "id": 18350,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/069963.png",
+    "imageIcon": "/Images/168825.png",
     "numAchievements": 52,
     "numLeaderboards": 0,
     "points": 226,
@@ -17517,7 +18615,7 @@
     "id": 18362,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/086725.png",
+    "imageIcon": "/Images/131019.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -17547,7 +18645,7 @@
     "id": 29851,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/153691.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -17563,10 +18661,10 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/113878.png",
-    "numAchievements": 57,
+    "numAchievements": 55,
     "numLeaderboards": 9,
-    "points": 519,
-    "dateModified": "2025-12-25 20:54:32",
+    "points": 469,
+    "dateModified": "2026-04-04 18:09:17",
     "forumTopicId": 28016,
     "hashes": [
       "659faa4a242691ad0e33b66e08ea0c5d"
@@ -17746,12 +18844,12 @@
     "id": 19427,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/096681.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/124710.png",
+    "numAchievements": 126,
+    "numLeaderboards": 10,
+    "points": 576,
+    "dateModified": "2026-05-03 18:04:55",
+    "forumTopicId": 34364,
     "hashes": [
       "2a983b975f6b1ebf0a772cba140c860c",
       "f0db4f0719d46ab66635958ab3ddd365"
@@ -17777,7 +18875,7 @@
     "id": 23955,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/125036.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -17807,7 +18905,7 @@
     "id": 18472,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/090994.png",
+    "imageIcon": "/Images/124494.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -17841,7 +18939,7 @@
     "numAchievements": 110,
     "numLeaderboards": 64,
     "points": 796,
-    "dateModified": "2025-08-24 15:28:57",
+    "dateModified": "2026-03-15 12:46:17",
     "forumTopicId": 31938,
     "hashes": [
       "0619de5b4cb4e3139c8376f42c270df2"
@@ -17874,7 +18972,8 @@
     "dateModified": "2025-02-26 23:06:37",
     "forumTopicId": 14152,
     "hashes": [
-      "e6032bad99947ccf3eca97daf42984ca"
+      "e6032bad99947ccf3eca97daf42984ca",
+      "b6401386d2dd258e54e83cd0512f00db"
     ]
   },
   {
@@ -17897,7 +18996,7 @@
     "id": 18145,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/129450.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -17980,36 +19079,6 @@
     "forumTopicId": null,
     "hashes": [
       "589d2ebb9b534aadb73ab5d43ca5f469"
-    ]
-  },
-  {
-    "title": "Super Robot Wars ZII Hakai-hen | Dai-2-Ji Super Robot Taisen Z Hakai-hen",
-    "id": 21923,
-    "consoleId": 41,
-    "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/065691.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "4c96a46fd1eeb5e79551cfcfd9953756"
-    ]
-  },
-  {
-    "title": "Super Robot Wars ZII Saisei-hen | Dai-2-Ji Super Robot Taisen Z Saisei-hen",
-    "id": 21924,
-    "consoleId": 41,
-    "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/065696.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "ef84669dbd59ef16d83676cc5887154c"
     ]
   },
   {
@@ -18139,7 +19208,7 @@
     "id": 28871,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/134385.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -18322,14 +19391,44 @@
     "id": 19377,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/056784.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
+    "imageIcon": "/Images/170643.png",
+    "numAchievements": 179,
+    "numLeaderboards": 320,
+    "points": 1660,
+    "dateModified": "2026-11-16 13:26:21",
     "forumTopicId": 27625,
     "hashes": [
       "b626992a355972cc783bb9fc24998daf"
+    ]
+  },
+  {
+    "title": "Taiko no Tatsujin: Portable DX [Subset - DLC]",
+    "id": 46377,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/169766.png",
+    "numAchievements": 117,
+    "numLeaderboards": 468,
+    "points": 955,
+    "dateModified": "2026-11-16 13:30:11",
+    "forumTopicId": 38206,
+    "hashes": [
+      "2439950066e9fc35ef5a7f5ff8a08737"
+    ]
+  },
+  {
+    "title": "Taiko no Tatsujin: Portable DX [Subset - Oni Full Combos]",
+    "id": 46378,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/169767.png",
+    "numAchievements": 197,
+    "numLeaderboards": 0,
+    "points": 4835,
+    "dateModified": "2026-11-16 13:36:22",
+    "forumTopicId": 38207,
+    "hashes": [
+      "96e10a9b93dc87bfd143a94cff9c1e0b"
     ]
   },
   {
@@ -18389,7 +19488,8 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "67d045e21a44ea04ad7f851ad2d64865"
+      "67d045e21a44ea04ad7f851ad2d64865",
+      "7596c7109753b7a9a1673af81e68ed91"
     ]
   },
   {
@@ -18397,14 +19497,16 @@
     "id": 18582,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130985.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-08-16 12:32:34",
+    "forumTopicId": 36261,
     "hashes": [
-      "4f7bbfafa9b1b767bb4d208490b54bca"
+      "4f7bbfafa9b1b767bb4d208490b54bca",
+      "0499523aabe569aa737e07c4c61eecec",
+      "9fc182a36066fa2acdefde41f46e3c12"
     ]
   },
   {
@@ -18495,7 +19597,8 @@
     "dateModified": null,
     "forumTopicId": 33004,
     "hashes": [
-      "57512ec8845a707f03a398ec4cc67803"
+      "57512ec8845a707f03a398ec4cc67803",
+      "8ee6f8aae2984630cfedc7272854f6e5"
     ]
   },
   {
@@ -18568,7 +19671,7 @@
     "id": 3186,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/086823.png",
+    "imageIcon": "/Images/131219.png",
     "numAchievements": 65,
     "numLeaderboards": 3,
     "points": 536,
@@ -18583,7 +19686,7 @@
     "id": 27231,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/086824.png",
+    "imageIcon": "/Images/131220.png",
     "numAchievements": 40,
     "numLeaderboards": 0,
     "points": 1000,
@@ -18598,7 +19701,7 @@
     "id": 3203,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/086827.png",
+    "imageIcon": "/Images/131217.png",
     "numAchievements": 92,
     "numLeaderboards": 0,
     "points": 663,
@@ -18613,7 +19716,7 @@
     "id": 21543,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/086828.png",
+    "imageIcon": "/Images/160419.png",
     "numAchievements": 34,
     "numLeaderboards": 0,
     "points": 850,
@@ -18691,11 +19794,11 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/078407.png",
-    "numAchievements": 0,
+    "numAchievements": 149,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 1300,
+    "dateModified": "2026-05-31 04:11:39",
+    "forumTopicId": 36075,
     "hashes": [
       "f8ce30d7efcfc73324ed542c16355f7e"
     ]
@@ -18750,7 +19853,7 @@
     "id": 13944,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/132161.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -18766,7 +19869,7 @@
     "id": 3511,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/114692.png",
+    "imageIcon": "/Images/127402.png",
     "numAchievements": 74,
     "numLeaderboards": 7,
     "points": 1205,
@@ -18837,11 +19940,11 @@
     ]
   },
   {
-    "title": "The Dog: Happy Life",
+    "title": "The Dog: Happy Life - Shiawase Wanko Seikatsu Dai-1-dan",
     "id": 29204,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/128380.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -18932,7 +20035,7 @@
     "id": 30152,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/117277.png",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -19066,6 +20169,23 @@
     ]
   },
   {
+    "title": "The King of Fighters Collection: The Orochi Saga",
+    "id": 41221,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "014bb7975f37e82adf9362d9a56a8ec1",
+      "7c4e03fa6742678e90b6def0d34bd1b6",
+      "77aa0ce2f8dd3927363c4705f0e1d934"
+    ]
+  },
+  {
     "title": "The Legend of Heroes II: Prophecy of the Moonlight Witch",
     "id": 3563,
     "consoleId": 41,
@@ -19074,7 +20194,7 @@
     "numAchievements": 59,
     "numLeaderboards": 0,
     "points": 394,
-    "dateModified": "2023-10-17 11:04:25",
+    "dateModified": "2026-02-05 05:00:16",
     "forumTopicId": 15196,
     "hashes": [
       "ac01d198dbefc4f4798d9c751b430ce5"
@@ -19151,7 +20271,7 @@
     "numAchievements": 150,
     "numLeaderboards": 1,
     "points": 1400,
-    "dateModified": "2025-06-26 09:13:09",
+    "dateModified": "2026-04-15 03:49:28",
     "forumTopicId": 13769,
     "hashes": [
       "c183b117a01a596ce5cf0378ecc9b766",
@@ -19220,7 +20340,7 @@
     ]
   },
   {
-    "title": "The Legend of Heroes: Trails to Azure | Eiyuu Densetsu: Ao no Kiseki",
+    "title": "The Legend of Heroes: Trails to Azure",
     "id": 10513,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
@@ -19235,11 +20355,43 @@
     ]
   },
   {
+    "title": "The Legend of Nayuta: Boundless Trails",
+    "id": 3999,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/057745.png",
+    "numAchievements": 249,
+    "numLeaderboards": 61,
+    "points": 1747,
+    "dateModified": "2024-12-17 01:34:21",
+    "forumTopicId": 16379,
+    "hashes": [
+      "4a91cfff0cbd7d85c95653089d6de649",
+      "91f439c3b24b6d6ef98c037c6cd74119"
+    ]
+  },
+  {
+    "title": "The Legend of Nayuta: Boundless Trails [Subset - Boss Challenges]",
+    "id": 19563,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/093539.png",
+    "numAchievements": 30,
+    "numLeaderboards": 1,
+    "points": 865,
+    "dateModified": "2025-08-05 06:17:45",
+    "forumTopicId": 16379,
+    "hashes": [
+      "b079f140baf6c592dff8b53385955861",
+      "f6e123671e85305561e771a996f72262"
+    ]
+  },
+  {
     "title": "The Lord of the Rings: Aragorn's Quest",
     "id": 22938,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/115752.png",
+    "imageIcon": "/Images/131077.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -19254,14 +20406,19 @@
     "id": 25057,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/076783.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/160713.png",
+    "numAchievements": 169,
+    "numLeaderboards": 50,
+    "points": 1069,
+    "dateModified": "2026-03-18 03:17:00",
+    "forumTopicId": 34353,
     "hashes": [
-      "97eafc37a9efb8377830b4540fa21f65"
+      "97eafc37a9efb8377830b4540fa21f65",
+      "71ba8be20193b377557b874f0c24bcb6",
+      "df46a01713d8b8ebc0678d8ac72f9054",
+      "094c3a6fd07da2ff58c821f473dbf1e4",
+      "9567dc3ca7c4f80b60805cc4393c2da9",
+      "7e3422a2569868efacfbd86d0287abb0"
     ]
   },
   {
@@ -19361,7 +20518,7 @@
     "id": 18067,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/064779.png",
+    "imageIcon": "/Images/166554.png",
     "numAchievements": 39,
     "numLeaderboards": 0,
     "points": 332,
@@ -19391,7 +20548,7 @@
     "id": 28679,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/164341.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -19442,7 +20599,7 @@
     "numAchievements": 47,
     "numLeaderboards": 25,
     "points": 605,
-    "dateModified": "2025-09-17 08:05:42",
+    "dateModified": "2026-03-20 17:52:44",
     "forumTopicId": 15603,
     "hashes": [
       "a2309bdc6dfa328e4574aa83aec76fb6"
@@ -19573,7 +20730,7 @@
     "id": 27198,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/157037.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -19588,7 +20745,7 @@
     "id": 27199,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/156499.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -19689,6 +20846,21 @@
     ]
   },
   {
+    "title": "To Heart 2: Dungeon Travelers",
+    "id": 41218,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "147f01c81e7d41f7f4e58b1e0aef5806"
+    ]
+  },
+  {
     "title": "To Love-Ru: Doki Doki Rinkai Gakkou Hen",
     "id": 31176,
     "consoleId": 41,
@@ -19701,6 +20873,21 @@
     "forumTopicId": null,
     "hashes": [
       "46f550d40f5d390001e6aa94a6c773d0"
+    ]
+  },
+  {
+    "title": "Toaru Kagaku no Railgun",
+    "id": 49847,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7f652c0a52227c20f7d4a40bff34997d"
     ]
   },
   {
@@ -19762,6 +20949,21 @@
     "forumTopicId": null,
     "hashes": [
       "d91530eec0b72154542d777a610f19bc"
+    ]
+  },
+  {
+    "title": "Tokimeki Memorial Girl's Side Premium - 3rd Story",
+    "id": 39046,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/136736.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "c16658b5277c9bf2ff43b2213773901b"
     ]
   },
   {
@@ -19934,7 +21136,7 @@
     "id": 3199,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/082839.png",
+    "imageIcon": "/Images/160956.png",
     "numAchievements": 147,
     "numLeaderboards": 19,
     "points": 1635,
@@ -20063,13 +21265,17 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/082679.png",
-    "numAchievements": 90,
+    "numAchievements": 97,
     "numLeaderboards": 26,
-    "points": 385,
-    "dateModified": "2025-02-12 06:38:06",
+    "points": 502,
+    "dateModified": "2026-04-08 04:35:37",
     "forumTopicId": 23619,
     "hashes": [
-      "27820462320aa611bc43d97ccfc5db49"
+      "27820462320aa611bc43d97ccfc5db49",
+      "c4d2ce23c4159d8a4889486460ee1a1b",
+      "0309310218ef26f6b2a07b2c508d29a8",
+      "e31859cd0144debb1cfe547da7cbf088",
+      "95f40dd151f9a34f301f393701212717"
     ]
   },
   {
@@ -20212,7 +21418,7 @@
     "id": 27338,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/134811.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -20242,7 +21448,7 @@
     "id": 3587,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/052631.png",
+    "imageIcon": "/Images/144953.png",
     "numAchievements": 42,
     "numLeaderboards": 0,
     "points": 343,
@@ -20298,6 +21504,39 @@
     ]
   },
   {
+    "title": "Umineko no Naku Koro ni Portable 1",
+    "id": 41219,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/158830.png",
+    "numAchievements": 38,
+    "numLeaderboards": 0,
+    "points": 25,
+    "dateModified": "2026-10-09 13:52:13",
+    "forumTopicId": 37625,
+    "hashes": [
+      "f0f0e207bff457f81fa950f443e32e9b",
+      "f4348c163a85d3ec4153ed2c6247e5c3",
+      "87131883413cc64dfa5ffcda64d2e966"
+    ]
+  },
+  {
+    "title": "Umineko no Naku Koro ni Portable 2",
+    "id": 41220,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/160975.png",
+    "numAchievements": 45,
+    "numLeaderboards": 1,
+    "points": 25,
+    "dateModified": "2026-11-11 17:29:44",
+    "forumTopicId": 38118,
+    "hashes": [
+      "ad8c2b183a75b442b617ae40761dad55",
+      "b943db642a22e505759faa29edda6e2e"
+    ]
+  },
+  {
     "title": "Unbound Saga",
     "id": 32891,
     "consoleId": 41,
@@ -20337,7 +21576,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35221,
     "hashes": [
       "ff0f7099afa2779cd6799b8bc0db4dd5"
     ]
@@ -20347,12 +21586,12 @@
     "id": 17998,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/112201.png",
+    "imageIcon": "/Images/163565.png",
     "numAchievements": 0,
-    "numLeaderboards": 0,
+    "numLeaderboards": 2,
     "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "dateModified": "2026-09-15 11:38:04",
+    "forumTopicId": 36570,
     "hashes": [
       "3f3fafaed89acc20e34adcf53abc6664"
     ]
@@ -20366,7 +21605,7 @@
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
-    "dateModified": "2024-03-04 04:25:24",
+    "dateModified": null,
     "forumTopicId": 15171,
     "hashes": [
       "122b6f8d0464629419f7f37a9891f7e5"
@@ -20392,7 +21631,7 @@
     "id": 28648,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/125539.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -20526,7 +21765,7 @@
     ]
   },
   {
-    "title": "Valkyria Chronicles 3 E2: Extra Edition",
+    "title": "Valkyria Chronicles 3",
     "id": 2757,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
@@ -20537,7 +21776,7 @@
     "dateModified": null,
     "forumTopicId": 31039,
     "hashes": [
-      "b7e386139782c244a2a668b531c8d12e"
+      "8174d95272780e5e3d55e06879941a80"
     ]
   },
   {
@@ -20590,14 +21829,30 @@
     "id": 3251,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/163150.png",
+    "numAchievements": 167,
+    "numLeaderboards": 20,
+    "points": 1548,
+    "dateModified": "2026-10-01 22:20:10",
+    "forumTopicId": 36804,
     "hashes": [
-      "9dc7fa8baa2f2684b53112c7ad1c99b8"
+      "9dc7fa8baa2f2684b53112c7ad1c99b8",
+      "09b5b018a1f29f0f4d8fd404e2d4de4f"
+    ]
+  },
+  {
+    "title": "Vantage Master Portable [Subset - 28 Master Clears]",
+    "id": 45029,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/163149.png",
+    "numAchievements": 196,
+    "numLeaderboards": 0,
+    "points": 1820,
+    "dateModified": "2026-10-01 22:26:46",
+    "forumTopicId": 37775,
+    "hashes": [
+      "35c4ce4582716dec8e79549920615e72"
     ]
   },
   {
@@ -20680,11 +21935,26 @@
     ]
   },
   {
+    "title": "Violet no Atelier: Gramnad no Renkinjutsushi 2 - Gunjou no Omoide",
+    "id": 42805,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3fb0b84783e86e8dc05f7a2f0cf2c801"
+    ]
+  },
+  {
     "title": "Virtua Tennis 3",
     "id": 18147,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/144884.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -20699,7 +21969,7 @@
     "id": 12802,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/047225.png",
+    "imageIcon": "/Images/000001.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -20908,7 +22178,7 @@
     ]
   },
   {
-    "title": "Weiss Schwarz Portable",
+    "title": "Weiss Schwarz Portable: Boost Weiss",
     "id": 31722,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
@@ -20919,7 +22189,6 @@
     "dateModified": null,
     "forumTopicId": null,
     "hashes": [
-      "3962bc9e1bda83738bd97365c1c7afbc",
       "1183d7cff6a0886f927c7045b3c18e69"
     ]
   },
@@ -21018,7 +22287,7 @@
     "id": 8998,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/066576.png",
+    "imageIcon": "/Images/163715.png",
     "numAchievements": 9,
     "numLeaderboards": 0,
     "points": 45,
@@ -21199,7 +22468,7 @@
     "id": 3224,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/049610.png",
+    "imageIcon": "/Images/126004.png",
     "numAchievements": 237,
     "numLeaderboards": 120,
     "points": 1283,
@@ -21275,7 +22544,7 @@
     "id": 26603,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/148208.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -21290,7 +22559,7 @@
     "id": 34941,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/147425.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -21305,7 +22574,7 @@
     "id": 26599,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/148765.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -21399,7 +22668,7 @@
     "numAchievements": 275,
     "numLeaderboards": 38,
     "points": 3860,
-    "dateModified": "2025-07-09 14:10:20",
+    "dateModified": "2026-03-22 08:05:28",
     "forumTopicId": 11316,
     "hashes": [
       "4c3dfd4ac6bb699d5ced226c3f522ed4"
@@ -21669,7 +22938,7 @@
     "numAchievements": 182,
     "numLeaderboards": 25,
     "points": 1752,
-    "dateModified": "2025-11-27 15:16:59",
+    "dateModified": "2026-02-16 05:15:09",
     "forumTopicId": 15926,
     "hashes": [
       "2ed3400be6ea08adc81810058f3e3ed0"
@@ -21725,7 +22994,7 @@
     "id": 3132,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/041076.png",
+    "imageIcon": "/Images/124081.png",
     "numAchievements": 95,
     "numLeaderboards": 0,
     "points": 1270,
@@ -21835,13 +23104,29 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/048256.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "numAchievements": 189,
+    "numLeaderboards": 6,
+    "points": 2803,
+    "dateModified": "2026-10-05 20:36:26",
+    "forumTopicId": 36836,
     "hashes": [
-      "be17c311c125c722134a83e5458c1773"
+      "be17c311c125c722134a83e5458c1773",
+      "e8d25ff18656b8152cab32a071d40ce6"
+    ]
+  },
+  {
+    "title": "Yu-Gi-Oh! GX Tag Force 3 [Subset - Tier 3 Partner Stories]",
+    "id": 49885,
+    "consoleId": 41,
+    "consoleName": "PlayStation Portable",
+    "imageIcon": "/Images/173241.png",
+    "numAchievements": 81,
+    "numLeaderboards": 0,
+    "points": 810,
+    "dateModified": "2026-11-28 14:58:08",
+    "forumTopicId": 38573,
+    "hashes": [
+      "420a5c435ef094430828a0cacce96b77"
     ]
   },
   {
@@ -21927,7 +23212,7 @@
     "id": 22530,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/130733.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -21988,17 +23273,17 @@
     "consoleId": 41,
     "consoleName": "PlayStation Portable",
     "imageIcon": "/Images/120859.png",
-    "numAchievements": 0,
+    "numAchievements": 69,
     "numLeaderboards": 27,
-    "points": 0,
-    "dateModified": "2025-12-10 01:21:31",
+    "points": 583,
+    "dateModified": "2026-03-18 14:17:28",
     "forumTopicId": 33262,
     "hashes": [
       "aaac7e2a0a8ba79031d8451f31d50201"
     ]
   },
   {
-    "title": "Zwei",
+    "title": "Zwei: The Arges Adventure",
     "id": 6023,
     "consoleId": 41,
     "consoleName": "PlayStation Portable",

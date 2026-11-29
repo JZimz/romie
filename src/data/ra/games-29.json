@@ -1471,6 +1471,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ Jäästä",
+    "id": 34170,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "3011353cf07a2977d5bdcbb22137e92e"
+    ]
+  },
+  {
     "title": "~Homebrew~ Kiwi Khaos",
     "id": 24094,
     "consoleId": 29,
@@ -1671,12 +1686,12 @@
     "id": 33952,
     "consoleId": 29,
     "consoleName": "MSX",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/130154.png",
+    "numAchievements": 6,
+    "numLeaderboards": 2,
+    "points": 38,
+    "dateModified": "2026-06-03 05:28:05",
+    "forumTopicId": 36152,
     "hashes": [
       "6309b4f93b799f0464ad0f13c81dd426"
     ]
@@ -2393,7 +2408,7 @@
     "id": 28436,
     "consoleId": 29,
     "consoleName": "MSX",
-    "imageIcon": "/Images/093393.png",
+    "imageIcon": "/Images/169624.png",
     "numAchievements": 14,
     "numLeaderboards": 0,
     "points": 121,
@@ -2882,14 +2897,29 @@
     "id": 22502,
     "consoleId": 29,
     "consoleName": "MSX",
-    "imageIcon": "/Images/072171.png",
-    "numAchievements": 0,
+    "imageIcon": "/Images/166436.png",
+    "numAchievements": 19,
     "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "points": 175,
+    "dateModified": "2026-10-16 23:14:43",
+    "forumTopicId": 37885,
     "hashes": [
       "8862fece2e199eecb0d8f68e0f9dee70"
+    ]
+  },
+  {
+    "title": "~Homebrew~ Sorcerer Kid Adventure",
+    "id": 38200,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/126365.png",
+    "numAchievements": 11,
+    "numLeaderboards": 1,
+    "points": 193,
+    "dateModified": "2026-04-06 18:12:39",
+    "forumTopicId": 35133,
+    "hashes": [
+      "068a853a664c81d95576f53c85ce4464"
     ]
   },
   {
@@ -3426,9 +3456,9 @@
     "id": 34905,
     "consoleId": 29,
     "consoleName": "MSX",
-    "imageIcon": "/Images/118642.png",
+    "imageIcon": "/Images/166092.png",
     "numAchievements": 28,
-    "numLeaderboards": 16,
+    "numLeaderboards": 17,
     "points": 143,
     "dateModified": "2025-10-17 16:57:12",
     "forumTopicId": 32555,
@@ -3685,6 +3715,21 @@
     ]
   },
   {
+    "title": "~Homebrew~ X-Spelunker 2",
+    "id": 49814,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": 38551,
+    "hashes": [
+      "2bb0422b5a996597714ee66ec8af2ea5"
+    ]
+  },
+  {
     "title": "~Homebrew~ Xelden Ring",
     "id": 33898,
     "consoleId": 29,
@@ -3825,21 +3870,6 @@
     ]
   },
   {
-    "title": "~Homebrew~Jäästä",
-    "id": 34170,
-    "consoleId": 29,
-    "consoleName": "MSX",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
-    "hashes": [
-      "3011353cf07a2977d5bdcbb22137e92e"
-    ]
-  },
-  {
     "title": "~Unlicensed~ Bubble Bobble",
     "id": 33974,
     "consoleId": 29,
@@ -3938,7 +3968,7 @@
     "imageIcon": "/Images/077342.png",
     "numAchievements": 14,
     "numLeaderboards": 0,
-    "points": 109,
+    "points": 201,
     "dateModified": "2024-10-02 02:32:43",
     "forumTopicId": 22568,
     "hashes": [
@@ -4304,6 +4334,37 @@
     ]
   },
   {
+    "title": "Altered Beast",
+    "id": 38363,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d3d611b7ea98357520e1338977ed036f",
+      "d933b99a18bfd8a913fee2caa50074cb"
+    ]
+  },
+  {
+    "title": "Animal Land",
+    "id": 38616,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/129892.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "8a8cbe37e5bd6633fd0e6798d7936a75"
+    ]
+  },
+  {
     "title": "Antarctic Adventure",
     "id": 18099,
     "consoleId": 29,
@@ -4354,7 +4415,7 @@
     ]
   },
   {
-    "title": "Arkanoid II - Revenge of Doh",
+    "title": "Arkanoid II: Revenge of Doh",
     "id": 33994,
     "consoleId": 29,
     "consoleName": "MSX",
@@ -4479,6 +4540,21 @@
     ]
   },
   {
+    "title": "Back to the Future (MSX2)",
+    "id": 38615,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "da76de121aafe422654f0d43789cbeb8"
+    ]
+  },
+  {
     "title": "Batman",
     "id": 33973,
     "consoleId": 29,
@@ -4528,7 +4604,7 @@
     "id": 33460,
     "consoleId": 29,
     "consoleName": "MSX",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/172062.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
@@ -4786,9 +4862,9 @@
     "consoleId": 29,
     "consoleName": "MSX",
     "imageIcon": "/Images/124100.png",
-    "numAchievements": 0,
+    "numAchievements": 17,
     "numLeaderboards": 0,
-    "points": 0,
+    "points": 175,
     "dateModified": "2026-02-09 04:38:16",
     "forumTopicId": 32027,
     "hashes": [
@@ -4824,6 +4900,22 @@
     "forumTopicId": null,
     "hashes": [
       "4180cc41bf2efb3033c2e7ef867cc87e"
+    ]
+  },
+  {
+    "title": "Chaos Angels",
+    "id": 38451,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "4b0344da6815448ce20122efeec1e500",
+      "d8751bcc476dedc60179bbc36f0b7f56"
     ]
   },
   {
@@ -5076,6 +5168,42 @@
     ]
   },
   {
+    "title": "Devil's Heaven",
+    "id": 38585,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "d79662571a44ddc6a4f9e2803b6ab554"
+    ]
+  },
+  {
+    "title": "Digan no Maseki",
+    "id": 38394,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "fe45ea329a78ed51aa1592e6dbd2d4b3",
+      "37ce83171e7b45ddaa3f5cc353937df2",
+      "e5fc71f896fb84672a3292925e665876",
+      "8d36bad445234ef38698eb903acc5a2a",
+      "a07383e7719c0dd8c24c25b56d32f8ff",
+      "617e98b4bf79b6fd4975e0d14d233965",
+      "e69a43dc8403d6cd9bb844e41daf97aa"
+    ]
+  },
+  {
     "title": "Digital Devil Monogatari: Megami Tensei",
     "id": 4024,
     "consoleId": 29,
@@ -5192,9 +5320,9 @@
     "consoleId": 29,
     "consoleName": "MSX",
     "imageIcon": "/Images/082859.png",
-    "numAchievements": 57,
+    "numAchievements": 54,
     "numLeaderboards": 0,
-    "points": 520,
+    "points": 320,
     "dateModified": "2025-11-22 19:48:29",
     "forumTopicId": 22305,
     "hashes": [
@@ -5360,7 +5488,7 @@
     ]
   },
   {
-    "title": "Eggbert",
+    "title": "Eggbert in Eggciting Adventure",
     "id": 32360,
     "consoleId": 29,
     "consoleName": "MSX",
@@ -5507,7 +5635,8 @@
     "forumTopicId": 20573,
     "hashes": [
       "8d5579c594f69858514f8b8d9fc793fc",
-      "d280e5d6e58ab80430dafd57b515ec81"
+      "d280e5d6e58ab80430dafd57b515ec81",
+      "927b105b5326a0362678af363801753d"
     ]
   },
   {
@@ -5827,9 +5956,9 @@
     "consoleId": 29,
     "consoleName": "MSX",
     "imageIcon": "/Images/124490.png",
-    "numAchievements": 0,
+    "numAchievements": 20,
     "numLeaderboards": 2,
-    "points": 0,
+    "points": 118,
     "dateModified": "2026-02-25 04:30:27",
     "forumTopicId": 34454,
     "hashes": [
@@ -5856,7 +5985,7 @@
     "id": 3263,
     "consoleId": 29,
     "consoleName": "MSX",
-    "imageIcon": "/Images/116430.png",
+    "imageIcon": "/Images/163566.png",
     "numAchievements": 27,
     "numLeaderboards": 2,
     "points": 165,
@@ -5956,6 +6085,21 @@
     "forumTopicId": null,
     "hashes": [
       "9e21b956d02cdf275baa501837aca094"
+    ]
+  },
+  {
+    "title": "Guido's Lost in Plantinus",
+    "id": 41152,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/146594.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": "2026-10-14 17:34:59",
+    "forumTopicId": 36686,
+    "hashes": [
+      "2f8f6cb4da41dcc96373f6990375f5c5"
     ]
   },
   {
@@ -6160,6 +6304,32 @@
     ]
   },
   {
+    "title": "Illusion City: Gen'ei Toshi",
+    "id": 38515,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "7abef4370e8068f13cd32f494144278d",
+      "53bbe5f2dcb5e5126eb8b398721f2ab6",
+      "18e464821cf4779825b1afc8cc7a28d4",
+      "b9bfa71a227bb6fee64b0d09d9acfa1f",
+      "8a4a552880fe6da56502ebd5d2c958ce",
+      "106c8b56ff44f96263a61a36f53979f4",
+      "e3c34c05904bb90830b50c2a3d9945aa",
+      "cd23806488d25ecac8a3ff4bace1f62c",
+      "ea1fd814730ce22cbec7be19be1dad74",
+      "5d99cb327a66f48af8e2dee65b356bcc",
+      "a1498dab2f2e07f3943cd98fbc7c37fe",
+      "bbf56389eaf521ab31bc1df27097abbe"
+    ]
+  },
+  {
     "title": "Indiana Jones and the Last Crusade",
     "id": 32277,
     "consoleId": 29,
@@ -6245,7 +6415,7 @@
     "imageIcon": "/Images/105639.png",
     "numAchievements": 9,
     "numLeaderboards": 1,
-    "points": 142,
+    "points": 232,
     "dateModified": "2024-12-12 06:34:33",
     "forumTopicId": 29050,
     "hashes": [
@@ -6273,7 +6443,7 @@
     "id": 25625,
     "consoleId": 29,
     "consoleName": "MSX",
-    "imageIcon": "/Images/115062.png",
+    "imageIcon": "/Images/127930.png",
     "numAchievements": 59,
     "numLeaderboards": 3,
     "points": 255,
@@ -6307,7 +6477,7 @@
     "imageIcon": "/Images/060842.png",
     "numAchievements": 22,
     "numLeaderboards": 3,
-    "points": 200,
+    "points": 240,
     "dateModified": "2022-08-17 04:22:10",
     "forumTopicId": 17685,
     "hashes": [
@@ -6429,7 +6599,7 @@
     "numLeaderboards": 0,
     "points": 0,
     "dateModified": null,
-    "forumTopicId": null,
+    "forumTopicId": 35250,
     "hashes": [
       "9352eca87ee56a2e1e5db813fd686b91"
     ]
@@ -6625,12 +6795,12 @@
     "id": 4016,
     "consoleId": 29,
     "consoleName": "MSX",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/148691.png",
+    "numAchievements": 37,
+    "numLeaderboards": 1,
+    "points": 300,
+    "dateModified": "2026-08-05 23:36:02",
+    "forumTopicId": 36783,
     "hashes": [
       "ee9fe57e172b4e734847b95cdb57e9d5",
       "74d9cae80d15ae5d02ee32893d195ac0"
@@ -6842,7 +7012,7 @@
     "id": 10504,
     "consoleId": 29,
     "consoleName": "MSX",
-    "imageIcon": "/Images/034744.png",
+    "imageIcon": "/Images/165391.png",
     "numAchievements": 58,
     "numLeaderboards": 1,
     "points": 800,
@@ -6924,6 +7094,21 @@
     "hashes": [
       "2d2f5b2ea8bea2f6daa765efffcf6a4b",
       "7b7b3b05da23b65f35dbd572e60e6411"
+    ]
+  },
+  {
+    "title": "Mobile Suit Gundam: Last Shooting",
+    "id": 38431,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/128434.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "1c494b6738dbe37efaa9250bb0fb5bce"
     ]
   },
   {
@@ -7629,7 +7814,7 @@
     "id": 32667,
     "consoleId": 29,
     "consoleName": "MSX",
-    "imageIcon": "/Images/116353.png",
+    "imageIcon": "/Images/171012.png",
     "numAchievements": 14,
     "numLeaderboards": 0,
     "points": 147,
@@ -7929,6 +8114,21 @@
     "forumTopicId": 21542,
     "hashes": [
       "cf7cde41848c71a012cd31a33ba10a5e"
+    ]
+  },
+  {
+    "title": "Royal Blood",
+    "id": 42848,
+    "consoleId": 29,
+    "consoleName": "MSX",
+    "imageIcon": "/Images/000001.png",
+    "numAchievements": 0,
+    "numLeaderboards": 0,
+    "points": 0,
+    "dateModified": null,
+    "forumTopicId": null,
+    "hashes": [
+      "6a1571a643e6c34837535a3240f85ef2"
     ]
   },
   {
@@ -8347,7 +8547,7 @@
     ]
   },
   {
-    "title": "Super Shanghai - Dragon's Eye",
+    "title": "Super Shanghai: Dragon's Eye",
     "id": 33575,
     "consoleId": 29,
     "consoleName": "MSX",
@@ -8398,12 +8598,12 @@
     "id": 11060,
     "consoleId": 29,
     "consoleName": "MSX",
-    "imageIcon": "/Images/000001.png",
-    "numAchievements": 0,
-    "numLeaderboards": 0,
-    "points": 0,
-    "dateModified": null,
-    "forumTopicId": null,
+    "imageIcon": "/Images/128659.png",
+    "numAchievements": 16,
+    "numLeaderboards": 1,
+    "points": 120,
+    "dateModified": "2026-06-02 04:39:16",
+    "forumTopicId": 35661,
     "hashes": [
       "363ed5de9bd5d701d122c770d473e6c8"
     ]
@@ -8825,7 +9025,7 @@
     "id": 34025,
     "consoleId": 29,
     "consoleName": "MSX",
-    "imageIcon": "/Images/000001.png",
+    "imageIcon": "/Images/168092.png",
     "numAchievements": 0,
     "numLeaderboards": 0,
     "points": 0,
