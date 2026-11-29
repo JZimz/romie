@@ -153,11 +153,14 @@ jobs:
         shell: bash
         run: echo "RELEASE_VERSION=${GITHUB_REF_NAME#v}" >> $GITHUB_ENV
 
+      # cliff.toml ignores -rc tags, so `--latest` on a pre-release would print the
+      # previous stable release's notes. Pre-releases instead list everything since
+      # that stable release, under the pre-release's own version.
       - name: Generate release notes with git-cliff
         uses: orhun/git-cliff-action@v4
         with:
           config: cliff.toml
-          args: --latest --strip header
+          args: ${{ needs.build.outputs.is_prerelease == 'true' && format('--unreleased --tag {0}', github.ref_name) || '--latest' }} --strip header
         env:
           OUTPUT: CHANGELOG.md
 
