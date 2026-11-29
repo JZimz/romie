@@ -4,6 +4,7 @@ import si from 'systeminformation';
 import fs from 'fs/promises';
 import { addDevice, addDeviceProfile } from '@main/roms/romDatabase';
 import { devices } from '@main/db/queries';
+import { isDeviceSyncing } from '@main/ipc/sync';
 import { AppError } from '@/errors';
 
 import type { Device, StorageDevice } from '@/types/device';
@@ -58,8 +59,26 @@ export async function createDevice(data: Device): Promise<Device> {
   }
 }
 
-export async function removeDevice(id: string): Promise<void> {
-  log.warn('deviceService.removeDevice() is not implemented', id);
+export async function removeDevice(id: string): Promise<ApiResult<void>> {
+  if (isDeviceSyncing(id)) {
+    return {
+      success: false,
+      error: `Device ${id} is syncing`,
+      userMessage: 'Wait for the sync to finish before deleting this device.',
+    };
+  }
+
+  // eslint-disable-next-line drizzle/enforce-delete-with-where -- query helper, not a raw drizzle delete
+  if (!devices.delete(id)) {
+    return {
+      success: false,
+      error: `Device ${id} not found`,
+      userMessage: 'This device no longer exists.',
+    };
+  }
+
+  log.info(`Removed device ${id}`);
+  return { success: true, data: undefined };
 }
 
 export async function updateDevice(id: string, data: Partial<Device>): Promise<void> {

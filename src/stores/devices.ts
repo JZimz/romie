@@ -59,5 +59,12 @@ export const useDeviceStore = defineStore('devices', {
         this.loading = false;
       }
     },
+    async removeDevice(id: string) {
+      const result = await window.device.remove(id);
+      if (result.success) {
+        this.devices = this.devices.filter((d) => d.id !== id);
+      }
+      return result;
+    },
   },
 });
