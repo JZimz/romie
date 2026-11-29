@@ -55,7 +55,7 @@ export interface DeviceApi {
   listProfiles(): Promise<DeviceProfile[]>;
   create(data: Omit<Device, 'id' | 'createdAt' | 'updatedAt'>): Promise<Device>;
   update(id: string, deviceUpdate: Partial<Device>): Promise<Device>;
-  remove(id: string): Promise<void>;
+  remove(id: string): Promise<ApiResult<void>>;
   checkDeviceMount(deviceId: string): Promise<DeviceMountStatus>;
   uploadProfile(): Promise<ApiResult<DeviceProfile>>;
 }

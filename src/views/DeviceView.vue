@@ -56,6 +56,17 @@
               <span class="device-status__value">{{ deviceStatus?.freeSpace }}</span>
             </div>
           </div>
+          <div class="device-view__delete-row">
+            <Button
+              label="Delete device"
+              icon="pi pi-trash"
+              severity="danger"
+              text
+              size="small"
+              :disabled="isSyncing"
+              @click="handleDeleteDevice"
+            />
+          </div>
         </template>
       </Card>
 
@@ -177,7 +188,8 @@
 </template>
 
 <script setup lang="ts">
-import { ref, computed, watchEffect } from 'vue';
+import { ref, computed, watch } from 'vue';
+import log from 'electron-log/renderer';
 import PageLayout from '@/layouts/PageLayout.vue';
 import Card from 'primevue/card';
 import Chip from 'primevue/chip';
@@ -186,6 +198,9 @@ import MultiSelect from 'primevue/multiselect';
 import Popover from 'primevue/popover';
 import Checkbox from 'primevue/checkbox';
 import Button from 'primevue/button';
+import { useConfirm } from 'primevue/useconfirm';
+import { useToast } from 'primevue/usetoast';
+import { useRouter } from 'vue-router';
 import { useDeviceStore, useRomStore } from '@/stores';
 import { useSyncLogic } from '@/composables/useSyncLogic';
 import SyncProgress from '@/components/device/SyncProgress.vue';
@@ -204,6 +219,9 @@ const props = defineProps<{
 }>();
 
 const op = ref();
+const confirm = useConfirm();
+const toast = useToast();
+const router = useRouter();
 const deviceStore = useDeviceStore();
 const romStore = useRomStore();
 const device = ref<Device | null>(null);
@@ -226,13 +244,21 @@ const {
   cancelSync,
 } = useSyncLogic(props.deviceId);
 
-watchEffect(async () => {
-  device.value = await deviceStore.loadDeviceById(props.deviceId);
-  deviceStatus.value = await window.device.checkDeviceMount(props.deviceId);
-  deviceStore.loadDeviceProfiles();
-});
+// Keyed on the id only, so changes to the store's device list don't reload the page.
+watch(
+  () => props.deviceId,
+  async (deviceId) => {
+    device.value = await deviceStore.loadDeviceById(deviceId);
+    deviceStatus.value = await window.device.checkDeviceMount(deviceId);
+    deviceStore.loadDeviceProfiles();
+  },
+  { immediate: true }
+);
 
 // Computed properties
+const isSyncing = computed(() =>
+  ['preparing', 'copying', 'verifying'].includes(syncStatus.value.phase)
+);
 const deviceProfile = computed(() => {
   const profile = deviceStore.profiles.find(({ id }) => id === device.value?.profileId);
 
@@ -300,6 +326,38 @@ async function startSync() {
 function unselectTag(tagId: string) {
   selectedTags.value = selectedTags.value.filter(({ tag }) => tag !== tagId);
 }
+
+function handleDeleteDevice() {
+  const deviceId = props.deviceId;
+  const name = device.value ? `"${device.value.name}"` : 'this device';
+
+  confirm.require({
+    message: `Delete ${name}? This will remove it from ROMie. Your SD card files won't be affected.`,
+    header: 'Delete Device',
+    icon: 'pi pi-exclamation-triangle',
+    rejectLabel: 'Cancel',
+    acceptLabel: 'Delete',
+    acceptProps: { severity: 'danger' },
+    accept: async () => {
+      const result = await deviceStore.removeDevice(deviceId).catch((error: unknown) => {
+        log.error('Failed to remove device:', error);
+        return null;
+      });
+
+      if (result?.success) {
+        router.push({ name: 'library' });
+        return;
+      }
+
+      toast.add({
+        severity: 'error',
+        summary: 'Failed to delete device',
+        detail: result?.userMessage,
+        life: 4000,
+      });
+    },
+  });
+}
 </script>
 
 <style lang="less" scoped>
@@ -319,6 +377,13 @@ function unselectTag(tagId: string) {
   }
   &__profile {
     cursor: pointer;
+  }
+  &__delete-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--p-content-border-color);
   }
 }
 

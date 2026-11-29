@@ -16,6 +16,7 @@ type SyncNotifier = ReturnType<typeof createSyncNotifier>;
 
 const log = logger.scope('sync');
 let syncCancelled = false;
+let syncingDeviceId: string | null = null;
 
 function toErrorMessage(error: unknown): string {
   return error instanceof Error ? error.message : String(error);
@@ -29,6 +30,10 @@ export function registerSyncIpc() {
   ipcMain.handle('sync:cancel', cancelSync);
 }
 
+export function isDeviceSyncing(deviceId: string): boolean {
+  return syncingDeviceId === deviceId;
+}
+
 //=== HANDLERS ===
 async function startSync(
   tagIds: string[],
@@ -36,6 +41,7 @@ async function startSync(
   options: SyncOptions
 ): Promise<SyncStatus> {
   syncCancelled = false;
+  syncingDeviceId = deviceId;
   const startTime = Date.now();
   const syncStatus = createSyncNotifier();
 
@@ -100,6 +106,8 @@ async function startSync(
     syncStatus.setError(syncError).setCurrentFile('').notify();
 
     throw syncError;
+  } finally {
+    syncingDeviceId = null;
   }
 
   return syncStatus.status;

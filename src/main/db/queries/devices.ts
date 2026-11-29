@@ -25,7 +25,7 @@ export const devicesQueries = {
       .run();
   },
 
-  delete(id: string) {
-    db.delete(schema.devices).where(eq(schema.devices.id, id)).run();
+  delete(id: string): boolean {
+    return db.delete(schema.devices).where(eq(schema.devices.id, id)).run().changes > 0;
   },
 };
