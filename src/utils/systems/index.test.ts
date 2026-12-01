@@ -36,6 +36,15 @@ describe('determineSystem', () => {
     ).toBe('gba');
   });
 
+  it('uses the parent folder when an extension is shared by several systems', () => {
+    expect(
+      determineSystem({ sourcePath: '/roms/DS/game.nds', romFilename: 'game.nds' } as RomFile)
+    ).toBe('nds');
+    expect(
+      determineSystem({ sourcePath: '/roms/DSi/game.nds', romFilename: 'game.nds' } as RomFile)
+    ).toBe('ndsi');
+  });
+
   it('throws for unsupported extension', () => {
     expect(() =>
       determineSystem({ sourcePath: '/roms/game.txt', romFilename: 'game.txt' } as RomFile)
