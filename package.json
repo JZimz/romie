@@ -118,7 +118,7 @@
     "node-7z": "^3.0.0",
     "node-rcheevos": "^1.0.2",
     "pinia": "^3.0.4",
-    "primeicons": "^7.0.0",
+    "primeicons": "^8.0.2",
     "primevue": "^4.5.5",
     "systeminformation": "^5.31.4",
     "update-electron-app": "^3.2.0",
