@@ -40,7 +40,7 @@ ROMie keeps your library in a local database on your machine. Your ROM files and
 
 - **RetroAchievements API**: game metadata and achievements, only if you've set that up
 - **romie.jzimz.com**: checking for and downloading app updates (macOS and Windows)
-- **Sentry**: crash and error reports, plus performance data, so bugs can be found and fixed. Reports include technical details about the error and your system, your IP address, and a random ID generated for your install. If a file path or game name is part of the error, it can show up in the report, but your library and ROM files are never uploaded.
+- **Sentry**: crash and error reports, plus performance data, so bugs can be found and fixed. Reports include technical details about the error and your system, your IP address, and a random ID generated for your install. If a file path or game name is part of the error, it can show up in the report, but your library and ROM files are never uploaded. You can turn this off in **Settings** under **Privacy** with **Send crash reports**; it takes effect the next time ROMie starts.
 
 ## ROMie won't start / something is broken
 

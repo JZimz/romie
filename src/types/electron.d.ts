@@ -23,5 +23,6 @@ declare global {
     darkMode: DarkModeApi;
     util: UtilApi;
     update: UpdateApi;
+    crashReporting: { enabled: boolean };
   }
 }
