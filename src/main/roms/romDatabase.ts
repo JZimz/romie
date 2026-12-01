@@ -1,4 +1,3 @@
-import { safeStorage } from 'electron';
 import fs from 'node:fs/promises';
 import logger from 'electron-log/main';
 import { isSystemCode } from '@/utils/systems';
@@ -231,13 +230,7 @@ export async function addRetroAchievementsConfig(config: RetroAchievementsConfig
   if (!apiKey.trim() || apiKey.includes(' ') || apiKey.length < 10) {
     throw new Error('API key format appears invalid');
   }
-  if (!safeStorage.isEncryptionAvailable()) {
-    log.error('Secure storage not available on this system');
-    throw new Error(
-      'Secure storage is not available. Please ensure your system supports encryption.'
-    );
-  }
 
-  integrations.setRetroAchievements(config);
+  await integrations.setRetroAchievements(config);
   log.info(`RetroAchievements config added for user: ${username}`);
 }

@@ -65,7 +65,7 @@ export async function getGameInfoAndUserProgress(romHash: string) {
 //= Internal helpers =//
 
 async function getAuth() {
-  const config = integrations.getRetroAchievements();
+  const config = await integrations.getRetroAchievements();
   if (!config) {
     throw new Error('RetroAchievements config not set');
   }
