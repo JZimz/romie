@@ -36,7 +36,8 @@ export function useSyncLogic(deviceId: string) {
     const fileExists = skippedByReason.file_exists || 0;
     const unsupportedSystem = skippedByReason.unsupported_system || 0;
     const unsupportedFormat = skippedByReason.unsupported_format || 0;
-    const totalSkipped = fileExists + unsupportedSystem + unsupportedFormat;
+    const driveDisconnected = skippedByReason.volume_unreachable || 0;
+    const totalSkipped = fileExists + unsupportedSystem + unsupportedFormat + driveDisconnected;
     const copied = total - totalSkipped - failed;
 
     if (total === 0) {
@@ -116,6 +117,13 @@ export function useSyncLogic(deviceId: string) {
       });
     }
 
+    if (driveDisconnected > 0) {
+      messages.push({
+        icon: 'pi pi-ban',
+        text: `Skipped ${driveDisconnected} (drive not connected)`,
+      });
+    }
+
     // Show failed files if any
     if (failed > 0) {
       messages.push({
@@ -130,9 +138,16 @@ export function useSyncLogic(deviceId: string) {
         messages.push({
           text: 'All files copied successfully',
         });
-      } else if (fileExists > 0 && unsupportedSystem + unsupportedFormat === 0) {
+      } else if (
+        fileExists > 0 &&
+        unsupportedSystem + unsupportedFormat + driveDisconnected === 0
+      ) {
         messages.push({
           text: 'All files processed successfully',
+        });
+      } else if (driveDisconnected > 0) {
+        messages.push({
+          text: 'Reconnect the drive and sync again to copy the rest',
         });
       } else if (unsupportedSystem + unsupportedFormat > 0) {
         messages.push({
