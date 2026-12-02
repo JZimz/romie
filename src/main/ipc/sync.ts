@@ -70,7 +70,7 @@ async function startSync(
     syncStatus.setTotal(filteredRoms.length + syncStatus.status.filesSkipped.length).notify();
 
     if (filteredRoms.length === 0) {
-      log.warn(`No ROMs found matching criteria`);
+      log.warn(`No ROMs to copy (${syncStatus.status.filesSkipped.length} skipped)`);
       syncStatus.setPhase('done').setCurrentFile('').notify();
       return syncStatus.status;
     }
