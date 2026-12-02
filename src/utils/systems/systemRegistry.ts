@@ -100,7 +100,7 @@ export const SYSTEM_REGISTRY: Partial<Record<SystemCode, SystemInfo>> = {
     fullName: 'Nintendo DS',
     type: 'handheld',
     extensions: ['.nds'],
-    aliases: ['nds', 'nintendods', 'nintendo ds'],
+    aliases: ['nds', 'ds', 'nintendods', 'nintendo ds'],
     requiresBios: false,
     manufacturer: 'Nintendo',
     releaseYear: 2004,
