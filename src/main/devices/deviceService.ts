@@ -55,7 +55,7 @@ export async function createDevice(data: Device): Promise<Device> {
     return await addDevice(data);
   } catch (err) {
     const reason = err instanceof Error ? err.message : 'Unknown error';
-    throw new Error(`Failed to create device: ${reason}`);
+    throw new Error(`Failed to create device: ${reason}`, { cause: err });
   }
 }
 

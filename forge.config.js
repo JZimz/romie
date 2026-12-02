@@ -106,7 +106,9 @@ export default {
 
         pruneForeignPrebuilds(buildPath, platform, arch);
       } catch (error) {
-        throw new Error(`Failed to install native modules during packaging: ${error.message}`);
+        throw new Error(`Failed to install native modules during packaging: ${error.message}`, {
+          cause: error,
+        });
       }
     },
   },
