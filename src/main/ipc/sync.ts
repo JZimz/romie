@@ -66,10 +66,11 @@ async function startSync(
     log.debug(`Loading ROM database`);
     const allRoms = await listRoms();
     const filteredRoms = filterRomsForSync(allRoms, tagIds, profile, syncStatus);
-    syncStatus.setTotal(filteredRoms.length).notify();
+    // ROMs skipped while filtering were selected too, and already count as processed
+    syncStatus.setTotal(filteredRoms.length + syncStatus.status.filesSkipped.length).notify();
 
     if (filteredRoms.length === 0) {
-      log.warn(`No ROMs found matching criteria`);
+      log.warn(`No ROMs to copy (${syncStatus.status.filesSkipped.length} skipped)`);
       syncStatus.setPhase('done').setCurrentFile('').notify();
       return syncStatus.status;
     }
@@ -176,7 +177,7 @@ async function cleanDestination(device: Device, profile: DeviceProfile): Promise
   }
 }
 
-function filterRomsForSync(
+export function filterRomsForSync(
   allRoms: Rom[],
   tagIds: string[],
   profile: DeviceProfile,
@@ -185,6 +186,11 @@ function filterRomsForSync(
   log.debug(`Filtering ${allRoms.length} ROMs for tags: ${tagIds.join(', ')}`);
 
   const filteredRoms = allRoms.filter((rom) => {
+    // Check if ROM has any of the target tags
+    if (!rom.tags?.some((tag) => tagIds.includes(tag))) {
+      return false;
+    }
+
     // Skip ROMs on disconnected volumes — they can't be copied right now
     if (rom.volumeDisconnected) {
       syncStatus
@@ -194,11 +200,6 @@ function filterRomsForSync(
           details: 'ROM is on a disconnected drive',
         })
         .incrementProcessed();
-      return false;
-    }
-
-    // Check if ROM has any of the target tags
-    if (!rom.tags?.some((tag) => tagIds.includes(tag))) {
       return false;
     }
 
@@ -456,7 +457,7 @@ function emitProgress(progress: SyncStatus) {
   mainWindow?.webContents.send('sync:progress', progress);
 }
 
-function createSyncNotifier() {
+export function createSyncNotifier() {
   const syncStatus: SyncStatus = {
     phase: 'idle',
     totalFiles: 0,
