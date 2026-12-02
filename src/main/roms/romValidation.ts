@@ -1,4 +1,4 @@
-import { access, constants } from 'node:fs/promises';
+import { access, constants, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import logger from 'electron-log/main';
 import { roms } from '@/main/db/queries';
@@ -22,7 +22,7 @@ const volumeCache = new Map<string, boolean>();
  * Covers common OS mount conventions:
  *   macOS:   /Volumes/<name>
  *   Windows: any drive root (C:\, D:\, F:\, etc.)
- *   Linux:   /mnt/<name>, /run/media/<user>/<name>
+ *   Linux:   /mnt/<name>, /media/<user>/<name>, /run/media/<user>/<name>
  *
  * Tradeoff: Simplicity over total accuracy. Volumes mounted outside these
  * conventions are treated as local, so if they disconnect they will show as
@@ -39,8 +39,9 @@ export function getVolumeRoot(filePath: string, platform = process.platform): st
 
   // Linux: common mount locations
   // /mnt/<name>              — manual mounts
-  // /run/media/<user>/<name> — udisks2 automount (Arch, Fedora, modern Ubuntu)
-  const linux = filePath.match(/^\/(mnt\/[^/]+|run\/media\/[^/]+\/[^/]+)/);
+  // /media/<user>/<name>     — udisks2 automount (Ubuntu, Debian, Mint)
+  // /run/media/<user>/<name> — udisks2 automount (Arch, Fedora)
+  const linux = filePath.match(/^\/(mnt\/[^/]+|(?:run\/)?media\/[^/]+\/[^/]+)/);
   if (linux) return '/' + linux[1];
 
   return null;
@@ -50,12 +51,37 @@ async function isVolumeAccessible(volumeRoot: string): Promise<boolean> {
   const cached = volumeCache.get(volumeRoot);
   if (cached !== undefined) return cached;
 
+  const accessible = await checkVolume(volumeRoot);
+  volumeCache.set(volumeRoot, accessible);
+  return accessible;
+}
+
+async function checkVolume(volumeRoot: string): Promise<boolean> {
   try {
     await access(volumeRoot, constants.R_OK);
-    volumeCache.set(volumeRoot, true);
-    return true;
   } catch {
-    volumeCache.set(volumeRoot, false);
+    return false;
+  }
+
+  // A drive letter disappears when unplugged, so there's nothing more to check
+  if (process.platform === 'win32') return true;
+
+  return !(await isUnmountedMountPoint(volumeRoot));
+}
+
+/**
+ * Mount points like /mnt/<name> (from fstab) often stay behind as an empty
+ * folder after the drive is unmounted, so the folder existing isn't enough.
+ * Nothing is mounted there if it's on the same device as its parent. Only an
+ * empty folder counts, so a plain folder that holds ROMs is never flagged.
+ */
+export async function isUnmountedMountPoint(dir: string): Promise<boolean> {
+  try {
+    const [self, parent] = await Promise.all([stat(dir), stat(path.dirname(dir))]);
+    if (self.dev !== parent.dev) return false;
+
+    return (await readdir(dir)).length === 0;
+  } catch {
     return false;
   }
 }
