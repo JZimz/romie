@@ -1,10 +1,7 @@
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { afterEach, beforeEach, describe, it, expect, vi } from 'vitest';
-
-vi.mock('electron-log/main', () => ({ default: { scope: () => ({ info: vi.fn() }) } }));
-vi.mock('@/main/db/queries', () => ({ roms: { list: () => [] } }));
+import { afterEach, beforeEach, describe, it, expect } from 'vitest';
 
 import { getVolumeRoot, isUnmountedMountPoint } from './romValidation';
 
