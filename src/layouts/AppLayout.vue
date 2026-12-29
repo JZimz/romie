@@ -9,7 +9,7 @@
       state-key="r_sidebar_size"
       state-storage="local"
     >
-      <SplitterPanel class="app-layout__main-sidebar" :size="0" :min-size="18">
+      <SplitterPanel class="app-layout__main-sidebar" :size="0">
         <AppSidebar />
       </SplitterPanel>
       <SplitterPanel>
@@ -52,6 +52,9 @@ import AppSidebar from '@/components/AppSidebar.vue';
     overflow: hidden;
 
     &-sidebar {
+      // Not SplitterPanel's min-size: it's a percentage, so on wide windows it
+      // meets the pixel max-width and leaves no room to drag.
+      min-width: 160px;
       max-width: 350px;
     }
   }
