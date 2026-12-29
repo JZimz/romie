@@ -16,6 +16,7 @@ export default [
       'out/',
       'dist/',
       '.vite/',
+      '.romie/',
       'build/',
       'drizzle/',
       '**/*.min.js',

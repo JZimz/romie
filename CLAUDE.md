@@ -53,6 +53,13 @@ npm test
 npm run build:game-db
 ```
 
+## Testing the app as an agent
+
+- Run `npm run start:debug` in the background. It starts ROMie with remote control turned on.
+- Connect over CDP: the app's page is on port 9333, and the main process is on 9229. DevTools also shows up as a page on 9333, so skip the `devtools://` one.
+- The dev database is `.romie/` in the directory you start from. A separate profile doesn't change that, so use a git worktree for a clean one. Only delete it if you created it.
+- If mouse input hangs, the window is probably hidden. Call `webContents.setBackgroundThrottling(false)` from the main process.
+
 ## Project Structure
 
 ```
