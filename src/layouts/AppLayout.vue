@@ -57,6 +57,18 @@ import AppSidebar from '@/components/AppSidebar.vue';
       min-width: 160px;
       max-width: 350px;
     }
+
+    // Invisible hit target around the 2px gutter. It reaches less to the left
+    // so it doesn't cover much of the sidebar's scrollbar.
+    > :deep(.p-splitter-gutter) {
+      position: relative;
+
+      &::before {
+        content: '';
+        position: absolute;
+        inset: 0 -6px 0 -2px;
+      }
+    }
   }
 
   &__main-content {
