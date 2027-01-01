@@ -78,7 +78,7 @@
     "@eslint/js": "^10.0.1",
     "@reforged/maker-appimage": "^6.0.0",
     "@sentry/vite-plugin": "^11.20.0",
-    "@types/better-sqlite3": "^7.6.13",
+    "@types/better-sqlite3": "^9.6.0",
     "@types/node-7z": "^2.1.11",
     "@types/yauzl": "^2.10.3",
     "@typescript-eslint/eslint-plugin": "^8.59.1",
