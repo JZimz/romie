@@ -115,7 +115,7 @@
     "crc-32": "^1.2.2",
     "dotenv": "^18.0.10",
     "drizzle-orm": "^0.45.2",
-    "electron-log": "^5.4.1",
+    "electron-log": "^5.5.0",
     "electron-squirrel-startup": "^1.0.1",
     "lowdb": "^7.0.1",
     "node-7z": "^3.0.0",
@@ -126,8 +126,8 @@
     "systeminformation": "^5.31.4",
     "update-electron-app": "^3.2.0",
     "uuid": "^14.0.0",
-    "vue": "^3.5.33",
-    "vue-router": "^5.0.6",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7",
     "vuedraggable": "^4.1.0",
     "yauzl": "^3.3.0"
   }
